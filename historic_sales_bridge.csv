@@ -1,1497 +1,1510 @@
 Date,Region,Type,Value,Lat,Lon
-2026-11-29,CAN,sales_revenue,468.31,,
-2026-11-29,CAN,sales_units,7.0,,
-2026-11-29,UK,sales_revenue,96.92,,
-2026-11-29,UK,sales_units,2.0,,
-2026-11-29,US,sales_revenue,60867.84999999999,,
-2026-11-29,US,sales_units,1211.0,,
 2026-11-30,CAN,sales_revenue,487.51000000000005,,
 2026-11-30,CAN,sales_units,7.0,,
 2026-11-30,UK,sales_revenue,78.47,,
 2026-11-30,UK,sales_units,1.0,,
-2026-11-30,US,sales_revenue,90568.51,,
-2026-11-30,US,sales_units,1808.0,,
+2026-11-30,US,sales_revenue,90542.20999999999,,
+2026-11-30,US,sales_units,1807.0,,
 2026-12-01,CAN,sales_revenue,510.83,,
 2026-12-01,CAN,sales_units,9.0,,
 2026-12-01,UK,sales_revenue,212.14,,
 2026-12-01,UK,sales_units,4.0,,
-2026-12-01,US,sales_revenue,45939.71,,
-2026-12-01,US,sales_units,1217.0,,
+2026-12-01,US,sales_revenue,45792.090000000004,,
+2026-12-01,US,sales_units,1215.0,,
 2026-12-02,CAN,sales_revenue,415.68999999999994,,
 2026-12-02,CAN,sales_units,8.0,,
 2026-12-02,UK,sales_revenue,78.07,,
 2026-12-02,UK,sales_units,1.0,,
-2026-12-02,US,sales_revenue,26654.559999999994,,
+2026-12-02,US,sales_revenue,26635.919999999995,,
 2026-12-02,US,sales_units,2296.0,,
 2026-12-03,CAN,sales_revenue,644.5699999999999,,
 2026-12-03,CAN,sales_units,10.0,,
-2026-12-03,US,sales_revenue,17427.79,,
+2026-12-03,US,sales_revenue,17417.4,,
 2026-12-03,US,sales_units,370.0,,
 2026-12-04,CAN,sales_revenue,273.53,,
 2026-12-04,CAN,sales_units,4.0,,
-2026-12-04,US,sales_revenue,18124.57,,
+2026-12-04,US,sales_revenue,18098.280000000002,,
 2026-12-04,US,sales_units,291.0,,
-2026-12-05,CAN,actual_action,Scale Umbrellas,,
-2026-12-05,CAN,actual_action,Scale Umbrellas,,
-2026-12-05,CAN,sales_revenue,141.26,,
-2026-12-05,CAN,sales_units,2.0,,
-2026-12-05,CAN,suggested_strategy,Baseline,51.0501,-114.0853
-2026-12-05,CAN,suggested_strategy,Baseline,53.5501,-113.4687
-2026-12-05,CAN,suggested_strategy,Baseline,53.6334,-113.6353
-2026-12-05,CAN,suggested_strategy,Baseline,52.8348,-110.8534
-2026-12-05,CAN,suggested_strategy,Baseline,54.7502,-113.5688
-2026-12-05,CAN,suggested_strategy,Baseline,49.2497,-123.1193
-2026-12-05,CAN,suggested_strategy,Baseline,48.4359,-123.3516
-2026-12-05,CAN,suggested_strategy,Baseline,49.1063,-122.8251
-2026-12-05,CAN,suggested_strategy,Baseline,49.2664,-122.9526
-2026-12-05,CAN,suggested_strategy,Baseline,49.3164,-123.0693
-2026-12-05,CAN,suggested_strategy,Baseline,49.8753,-97.409
-2026-12-05,CAN,suggested_strategy,Baseline,49.8844,-97.147
-2026-12-05,CAN,suggested_strategy,Baseline,49.8469,-99.9531
-2026-12-05,CAN,suggested_strategy,Baseline,49.5258,-96.6845
-2026-12-05,CAN,suggested_strategy,Baseline,55.7435,-97.8558
-2026-12-05,CAN,suggested_strategy,Scale Umbrellas,46.0945,-64.7965
-2026-12-05,CAN,suggested_strategy,Baseline,45.2708,-66.0562
-2026-12-05,CAN,suggested_strategy,Baseline,45.9454,-66.6656
-2026-12-05,CAN,suggested_strategy,Scale Umbrellas,46.0784,-64.6873
-2026-12-05,CAN,suggested_strategy,Baseline,47.029,-65.5019
-2026-12-05,CAN,suggested_strategy,Baseline,47.5649,-52.7093
-2026-12-05,CAN,suggested_strategy,Baseline,47.5166,-52.7814
-2026-12-05,CAN,suggested_strategy,Baseline,48.95,-57.952
-2026-12-05,CAN,suggested_strategy,Scale Umbrellas,44.6427,-63.5769
-2026-12-05,CAN,suggested_strategy,Scale Umbrellas,44.6713,-63.5772
-2026-12-05,CAN,suggested_strategy,Baseline,46.1351,-60.1831
-2026-12-05,CAN,suggested_strategy,Scale Umbrellas,45.3668,-63.2654
-2026-12-05,CAN,suggested_strategy,Scale Umbrellas,45.5834,-62.6486
-2026-12-05,CAN,suggested_strategy,Baseline,62.4541,-114.3725
-2026-12-05,CAN,suggested_strategy,Baseline,60.8156,-115.7999
-2026-12-05,CAN,suggested_strategy,Baseline,68.3617,-133.7282
-2026-12-05,CAN,suggested_strategy,Baseline,60.0044,-111.8887
-2026-12-05,CAN,suggested_strategy,Baseline,62.8025,-116.0464
-2026-12-05,CAN,suggested_strategy,Baseline,63.747,-68.5173
-2026-12-05,CAN,suggested_strategy,Baseline,62.8091,-92.0853
-2026-12-05,CAN,suggested_strategy,Scale Umbrellas,61.1088,-94.0585
-2026-12-05,CAN,suggested_strategy,Baseline,64.3201,-96.0212
-2026-12-05,CAN,suggested_strategy,Baseline,69.1149,-105.0548
-2026-12-05,CAN,suggested_strategy,Baseline,43.7064,-79.3986
-2026-12-05,CAN,suggested_strategy,Baseline,45.4112,-75.6981
-2026-12-05,CAN,suggested_strategy,Baseline,44.2298,-76.481
-2026-12-05,CAN,suggested_strategy,Baseline,43.5459,-80.256
-2026-12-05,CAN,suggested_strategy,Baseline,43.8668,-79.2663
-2026-12-05,CAN,suggested_strategy,Scale Umbrellas,46.2346,-63.1256
-2026-12-05,CAN,suggested_strategy,Scale Umbrellas,46.3912,-63.7887
-2026-12-05,CAN,suggested_strategy,Scale Umbrellas,46.2265,-63.2181
-2026-12-05,CAN,suggested_strategy,Scale Umbrellas,46.1668,-62.6487
-2026-12-05,CAN,suggested_strategy,Baseline,45.5088,-73.5878
-2026-12-05,CAN,suggested_strategy,Baseline,45.4473,-73.7533
-2026-12-05,CAN,suggested_strategy,Baseline,45.6668,-73.8825
-2026-12-05,CAN,suggested_strategy,Baseline,45.4501,-73.4658
-2026-12-05,CAN,suggested_strategy,Baseline,45.4654,-73.6659
-2026-12-05,CAN,suggested_strategy,Baseline,52.1324,-106.6689
-2026-12-05,CAN,suggested_strategy,Baseline,49.8001,-104.1678
-2026-12-05,CAN,suggested_strategy,Baseline,50.4501,-104.6178
-2026-12-05,CAN,suggested_strategy,Baseline,53.2001,-105.7677
-2026-12-05,CAN,suggested_strategy,Baseline,50.4001,-105.5345
-2026-12-05,CAN,suggested_strategy,Baseline,60.7161,-135.0538
-2026-12-05,CAN,suggested_strategy,Baseline,64.0601,-139.4333
-2026-12-05,CAN,suggested_strategy,Baseline,60.0635,-128.7089
-2026-12-05,CAN,suggested_strategy,Scale Umbrellas,60.7522,-137.5108
-2026-12-05,CAN,suggested_strategy,Baseline,63.5927,-135.8998
-2026-12-05,CAN,suggested_strategy,Baseline,48.9332,-55.6649
-2026-12-05,CAN,suggested_strategy,Baseline,47.5333,-52.9667
-2026-12-05,CAN,suggested_strategy,Scale Umbrellas,46.2153,-63.0866
-2026-12-05,CAN,weather_rain,0.0,51.0501,-114.0853
-2026-12-05,CAN,weather_rain,0.0,53.5501,-113.4687
-2026-12-05,CAN,weather_rain,0.0,53.6334,-113.6353
-2026-12-05,CAN,weather_rain,0.0,52.8348,-110.8534
-2026-12-05,CAN,weather_rain,0.0,54.7502,-113.5688
-2026-12-05,CAN,weather_rain,0.0,49.2497,-123.1193
-2026-12-05,CAN,weather_rain,0.0,48.4359,-123.3516
-2026-12-05,CAN,weather_rain,0.0,49.1063,-122.8251
-2026-12-05,CAN,weather_rain,0.0,49.2664,-122.9526
-2026-12-05,CAN,weather_rain,0.0,49.3164,-123.0693
-2026-12-05,CAN,weather_rain,0.071,49.8753,-97.409
-2026-12-05,CAN,weather_rain,0.075,49.8844,-97.147
-2026-12-05,CAN,weather_rain,0.016,49.8469,-99.9531
-2026-12-05,CAN,weather_rain,0.087,49.5258,-96.6845
-2026-12-05,CAN,weather_rain,0.016,55.7435,-97.8558
-2026-12-05,CAN,weather_rain,0.311,46.0945,-64.7965
-2026-12-05,CAN,weather_rain,0.169,45.2708,-66.0562
-2026-12-05,CAN,weather_rain,0.0,45.9454,-66.6656
-2026-12-05,CAN,weather_rain,0.311,46.0784,-64.6873
-2026-12-05,CAN,weather_rain,0.059,47.029,-65.5019
-2026-12-05,CAN,weather_rain,0.0,47.5649,-52.7093
-2026-12-05,CAN,weather_rain,0.004,47.5166,-52.7814
-2026-12-05,CAN,weather_rain,0.094,48.95,-57.952
-2026-12-05,CAN,weather_rain,0.768,44.6427,-63.5769
-2026-12-05,CAN,weather_rain,0.839,44.6713,-63.5772
-2026-12-05,CAN,weather_rain,0.102,46.1351,-60.1831
-2026-12-05,CAN,weather_rain,0.697,45.3668,-63.2654
-2026-12-05,CAN,weather_rain,0.567,45.5834,-62.6486
-2026-12-05,CAN,weather_rain,0.0,62.4541,-114.3725
-2026-12-05,CAN,weather_rain,0.0,60.8156,-115.7999
-2026-12-05,CAN,weather_rain,0.0,68.3617,-133.7282
-2026-12-05,CAN,weather_rain,0.0,60.0044,-111.8887
-2026-12-05,CAN,weather_rain,0.0,62.8025,-116.0464
-2026-12-05,CAN,weather_rain,0.087,63.747,-68.5173
-2026-12-05,CAN,weather_rain,0.043,62.8091,-92.0853
-2026-12-05,CAN,weather_rain,0.224,61.1088,-94.0585
-2026-12-05,CAN,weather_rain,0.004,64.3201,-96.0212
-2026-12-05,CAN,weather_rain,0.0,69.1149,-105.0548
-2026-12-05,CAN,weather_rain,0.0,43.7064,-79.3986
-2026-12-05,CAN,weather_rain,0.0,45.4112,-75.6981
-2026-12-05,CAN,weather_rain,0.0,44.2298,-76.481
-2026-12-05,CAN,weather_rain,0.0,43.5459,-80.256
-2026-12-05,CAN,weather_rain,0.0,43.8668,-79.2663
-2026-12-05,CAN,weather_rain,0.606,46.2346,-63.1256
-2026-12-05,CAN,weather_rain,0.531,46.3912,-63.7887
-2026-12-05,CAN,weather_rain,0.591,46.2265,-63.2181
-2026-12-05,CAN,weather_rain,0.626,46.1668,-62.6487
-2026-12-05,CAN,weather_rain,0.0,45.5088,-73.5878
-2026-12-05,CAN,weather_rain,0.0,45.4473,-73.7533
-2026-12-05,CAN,weather_rain,0.0,45.6668,-73.8825
-2026-12-05,CAN,weather_rain,0.0,45.4501,-73.4658
-2026-12-05,CAN,weather_rain,0.0,45.4654,-73.6659
-2026-12-05,CAN,weather_rain,0.0,52.1324,-106.6689
-2026-12-05,CAN,weather_rain,0.016,49.8001,-104.1678
-2026-12-05,CAN,weather_rain,0.016,50.4501,-104.6178
-2026-12-05,CAN,weather_rain,0.0,53.2001,-105.7677
-2026-12-05,CAN,weather_rain,0.0,50.4001,-105.5345
-2026-12-05,CAN,weather_rain,0.13,60.7161,-135.0538
-2026-12-05,CAN,weather_rain,0.157,64.0601,-139.4333
-2026-12-05,CAN,weather_rain,0.083,60.0635,-128.7089
-2026-12-05,CAN,weather_rain,0.252,60.7522,-137.5108
-2026-12-05,CAN,weather_rain,0.071,63.5927,-135.8998
-2026-12-05,CAN,weather_rain,0.0,48.9332,-55.6649
-2026-12-05,CAN,weather_rain,0.004,47.5333,-52.9667
-2026-12-05,CAN,weather_rain,0.579,46.2153,-63.0866
-2026-12-05,CAN,weather_uv,1.55,51.0501,-114.0853
-2026-12-05,CAN,weather_uv,1.1,53.5501,-113.4687
-2026-12-05,CAN,weather_uv,1.1,53.6334,-113.6353
-2026-12-05,CAN,weather_uv,1.25,52.8348,-110.8534
-2026-12-05,CAN,weather_uv,0.95,54.7502,-113.5688
-2026-12-05,CAN,weather_uv,1.1,49.2497,-123.1193
-2026-12-05,CAN,weather_uv,1.3,48.4359,-123.3516
-2026-12-05,CAN,weather_uv,0.95,49.1063,-122.8251
-2026-12-05,CAN,weather_uv,0.95,49.2664,-122.9526
-2026-12-05,CAN,weather_uv,1.05,49.3164,-123.0693
-2026-12-05,CAN,weather_uv,1.15,49.8753,-97.409
-2026-12-05,CAN,weather_uv,1.15,49.8844,-97.147
-2026-12-05,CAN,weather_uv,1.25,49.8469,-99.9531
-2026-12-05,CAN,weather_uv,1.2,49.5258,-96.6845
-2026-12-05,CAN,weather_uv,0.65,55.7435,-97.8558
-2026-12-05,CAN,weather_uv,0.75,46.0945,-64.7965
-2026-12-05,CAN,weather_uv,0.25,45.2708,-66.0562
-2026-12-05,CAN,weather_uv,0.15,45.9454,-66.6656
-2026-12-05,CAN,weather_uv,0.75,46.0784,-64.6873
-2026-12-05,CAN,weather_uv,0.5,47.029,-65.5019
-2026-12-05,CAN,weather_uv,1.7,47.5649,-52.7093
-2026-12-05,CAN,weather_uv,1.75,47.5166,-52.7814
-2026-12-05,CAN,weather_uv,1.55,48.95,-57.952
-2026-12-05,CAN,weather_uv,1.1,44.6427,-63.5769
-2026-12-05,CAN,weather_uv,1.1,44.6713,-63.5772
-2026-12-05,CAN,weather_uv,1.8,46.1351,-60.1831
-2026-12-05,CAN,weather_uv,1.0,45.3668,-63.2654
-2026-12-05,CAN,weather_uv,0.95,45.5834,-62.6486
-2026-12-05,CAN,weather_uv,0.25,62.4541,-114.3725
-2026-12-05,CAN,weather_uv,0.4,60.8156,-115.7999
-2026-12-05,CAN,weather_uv,0.0,68.3617,-133.7282
-2026-12-05,CAN,weather_uv,0.4,60.0044,-111.8887
-2026-12-05,CAN,weather_uv,0.25,62.8025,-116.0464
-2026-12-05,CAN,weather_uv,0.15,63.747,-68.5173
-2026-12-05,CAN,weather_uv,0.3,62.8091,-92.0853
-2026-12-05,CAN,weather_uv,0.35,61.1088,-94.0585
-2026-12-05,CAN,weather_uv,0.15,64.3201,-96.0212
-2026-12-05,CAN,weather_uv,0.0,69.1149,-105.0548
-2026-12-05,CAN,weather_uv,2.1,43.7064,-79.3986
-2026-12-05,CAN,weather_uv,1.35,45.4112,-75.6981
-2026-12-05,CAN,weather_uv,1.95,44.2298,-76.481
-2026-12-05,CAN,weather_uv,1.85,43.5459,-80.256
-2026-12-05,CAN,weather_uv,2.1,43.8668,-79.2663
-2026-12-05,CAN,weather_uv,1.15,46.2346,-63.1256
-2026-12-05,CAN,weather_uv,0.9,46.3912,-63.7887
-2026-12-05,CAN,weather_uv,1.15,46.2265,-63.2181
-2026-12-05,CAN,weather_uv,1.3,46.1668,-62.6487
-2026-12-05,CAN,weather_uv,1.6,45.5088,-73.5878
-2026-12-05,CAN,weather_uv,1.8,45.4473,-73.7533
-2026-12-05,CAN,weather_uv,1.5,45.6668,-73.8825
-2026-12-05,CAN,weather_uv,0.85,45.4501,-73.4658
-2026-12-05,CAN,weather_uv,1.8,45.4654,-73.6659
-2026-12-05,CAN,weather_uv,1.35,52.1324,-106.6689
-2026-12-05,CAN,weather_uv,1.3,49.8001,-104.1678
-2026-12-05,CAN,weather_uv,0.85,50.4501,-104.6178
-2026-12-05,CAN,weather_uv,1.25,53.2001,-105.7677
-2026-12-05,CAN,weather_uv,1.0,50.4001,-105.5345
-2026-12-05,CAN,weather_uv,0.3,60.7161,-135.0538
-2026-12-05,CAN,weather_uv,0.15,64.0601,-139.4333
-2026-12-05,CAN,weather_uv,0.3,60.0635,-128.7089
-2026-12-05,CAN,weather_uv,0.25,60.7522,-137.5108
-2026-12-05,CAN,weather_uv,0.15,63.5927,-135.8998
-2026-12-05,CAN,weather_uv,1.65,48.9332,-55.6649
-2026-12-05,CAN,weather_uv,1.65,47.5333,-52.9667
-2026-12-05,CAN,weather_uv,1.05,46.2153,-63.0866
-2026-12-05,CAN,weather_yesterday_rain,0.016,51.0501,-114.0853
-2026-12-05,CAN,weather_yesterday_rain,0.0,53.5501,-113.4687
-2026-12-05,CAN,weather_yesterday_rain,0.0,53.6334,-113.6353
-2026-12-05,CAN,weather_yesterday_rain,0.0,52.8348,-110.8534
-2026-12-05,CAN,weather_yesterday_rain,0.0,54.7502,-113.5688
-2026-12-05,CAN,weather_yesterday_rain,0.047,49.2497,-123.1193
-2026-12-05,CAN,weather_yesterday_rain,0.165,48.4359,-123.3516
-2026-12-05,CAN,weather_yesterday_rain,0.035,49.1063,-122.8251
-2026-12-05,CAN,weather_yesterday_rain,0.012,49.2664,-122.9526
-2026-12-05,CAN,weather_yesterday_rain,0.031,49.3164,-123.0693
-2026-12-05,CAN,weather_yesterday_rain,0.0,49.8753,-97.409
-2026-12-05,CAN,weather_yesterday_rain,0.0,49.8844,-97.147
-2026-12-05,CAN,weather_yesterday_rain,0.0,49.8469,-99.9531
-2026-12-05,CAN,weather_yesterday_rain,0.0,49.5258,-96.6845
-2026-12-05,CAN,weather_yesterday_rain,0.142,55.7435,-97.8558
-2026-12-05,CAN,weather_yesterday_rain,0.055,46.0945,-64.7965
-2026-12-05,CAN,weather_yesterday_rain,0.083,45.2708,-66.0562
-2026-12-05,CAN,weather_yesterday_rain,0.039,45.9454,-66.6656
-2026-12-05,CAN,weather_yesterday_rain,0.051,46.0784,-64.6873
-2026-12-05,CAN,weather_yesterday_rain,0.15,47.029,-65.5019
-2026-12-05,CAN,weather_yesterday_rain,0.457,47.5649,-52.7093
-2026-12-05,CAN,weather_yesterday_rain,0.457,47.5166,-52.7814
-2026-12-05,CAN,weather_yesterday_rain,0.469,48.95,-57.952
-2026-12-05,CAN,weather_yesterday_rain,0.028,44.6427,-63.5769
-2026-12-05,CAN,weather_yesterday_rain,0.043,44.6713,-63.5772
-2026-12-05,CAN,weather_yesterday_rain,0.15,46.1351,-60.1831
-2026-12-05,CAN,weather_yesterday_rain,0.11,45.3668,-63.2654
-2026-12-05,CAN,weather_yesterday_rain,0.146,45.5834,-62.6486
-2026-12-05,CAN,weather_yesterday_rain,0.0,62.4541,-114.3725
-2026-12-05,CAN,weather_yesterday_rain,0.0,60.8156,-115.7999
-2026-12-05,CAN,weather_yesterday_rain,0.0,68.3617,-133.7282
-2026-12-05,CAN,weather_yesterday_rain,0.0,60.0044,-111.8887
-2026-12-05,CAN,weather_yesterday_rain,0.004,62.8025,-116.0464
-2026-12-05,CAN,weather_yesterday_rain,0.024,63.747,-68.5173
-2026-12-05,CAN,weather_yesterday_rain,0.012,62.8091,-92.0853
-2026-12-05,CAN,weather_yesterday_rain,0.0,61.1088,-94.0585
-2026-12-05,CAN,weather_yesterday_rain,0.0,64.3201,-96.0212
-2026-12-05,CAN,weather_yesterday_rain,0.02,69.1149,-105.0548
-2026-12-05,CAN,weather_yesterday_rain,0.138,43.7064,-79.3986
-2026-12-05,CAN,weather_yesterday_rain,0.0,45.4112,-75.6981
-2026-12-05,CAN,weather_yesterday_rain,0.016,44.2298,-76.481
-2026-12-05,CAN,weather_yesterday_rain,0.154,43.5459,-80.256
-2026-12-05,CAN,weather_yesterday_rain,0.138,43.8668,-79.2663
-2026-12-05,CAN,weather_yesterday_rain,0.11,46.2346,-63.1256
-2026-12-05,CAN,weather_yesterday_rain,0.098,46.3912,-63.7887
-2026-12-05,CAN,weather_yesterday_rain,0.11,46.2265,-63.2181
-2026-12-05,CAN,weather_yesterday_rain,0.146,46.1668,-62.6487
-2026-12-05,CAN,weather_yesterday_rain,0.0,45.5088,-73.5878
-2026-12-05,CAN,weather_yesterday_rain,0.0,45.4473,-73.7533
-2026-12-05,CAN,weather_yesterday_rain,0.0,45.6668,-73.8825
-2026-12-05,CAN,weather_yesterday_rain,0.0,45.4501,-73.4658
-2026-12-05,CAN,weather_yesterday_rain,0.0,45.4654,-73.6659
-2026-12-05,CAN,weather_yesterday_rain,0.0,52.1324,-106.6689
-2026-12-05,CAN,weather_yesterday_rain,0.0,49.8001,-104.1678
-2026-12-05,CAN,weather_yesterday_rain,0.0,50.4501,-104.6178
-2026-12-05,CAN,weather_yesterday_rain,0.0,53.2001,-105.7677
-2026-12-05,CAN,weather_yesterday_rain,0.0,50.4001,-105.5345
-2026-12-05,CAN,weather_yesterday_rain,0.118,60.7161,-135.0538
-2026-12-05,CAN,weather_yesterday_rain,0.004,64.0601,-139.4333
-2026-12-05,CAN,weather_yesterday_rain,0.0,60.0635,-128.7089
-2026-12-05,CAN,weather_yesterday_rain,0.374,60.7522,-137.5108
-2026-12-05,CAN,weather_yesterday_rain,0.067,63.5927,-135.8998
-2026-12-05,CAN,weather_yesterday_rain,0.217,48.9332,-55.6649
-2026-12-05,CAN,weather_yesterday_rain,0.453,47.5333,-52.9667
-2026-12-05,CAN,weather_yesterday_rain,0.11,46.2153,-63.0866
-2026-12-05,UK,actual_action,Baseline,,
+2026-12-05,CAN,sales_revenue,490.15000000000003,,
+2026-12-05,CAN,sales_units,7.0,,
 2026-12-05,UK,sales_revenue,69.0,,
 2026-12-05,UK,sales_units,1.0,,
-2026-12-05,UK,suggested_strategy,Baseline,51.5085,-0.1257
-2026-12-05,UK,suggested_strategy,Baseline,51.4552,-2.5966
-2026-12-05,UK,suggested_strategy,Baseline,53.383,-1.4659
-2026-12-05,UK,suggested_strategy,Baseline,51.558,-1.7812
-2026-12-05,UK,suggested_strategy,Baseline,52.4814,-1.8998
-2026-12-05,UK,suggested_strategy,Baseline,50.8284,-0.1395
-2026-12-05,UK,suggested_strategy,Baseline,50.8309,-0.1672
-2026-12-05,UK,suggested_strategy,Baseline,53.4809,-2.2374
-2026-12-05,UK,suggested_strategy,Baseline,55.8651,-4.2576
-2026-12-05,UK,suggested_strategy,Baseline,55.9521,-3.1965
-2026-12-05,UK,suggested_strategy,Baseline,57.1437,-2.0981
-2026-12-05,UK,suggested_strategy,Baseline,56.0716,-3.4589
-2026-12-05,UK,suggested_strategy,Baseline,57.0755,-2.7802
-2026-12-05,UK,suggested_strategy,Baseline,55.8844,-3.3397
-2026-12-05,UK,suggested_strategy,Baseline,57.0517,-2.4882
-2026-12-05,UK,suggested_strategy,Baseline,55.7992,-4.3929
-2026-12-05,UK,suggested_strategy,Baseline,51.48,-3.18
-2026-12-05,UK,suggested_strategy,Baseline,51.7144,-3.4492
-2026-12-05,UK,suggested_strategy,Baseline,51.8514,-4.8806
-2026-12-05,UK,suggested_strategy,Baseline,51.6545,-3.0228
-2026-12-05,UK,suggested_strategy,Baseline,52.4498,-3.54
-2026-12-05,UK,suggested_strategy,Baseline,51.7479,-3.3778
-2026-12-05,UK,suggested_strategy,Baseline,51.5924,-3.7802
-2026-12-05,UK,suggested_strategy,Baseline,54.1784,-6.3374
-2026-12-05,UK,suggested_strategy,Baseline,54.5968,-5.9254
-2026-12-05,UK,suggested_strategy,Baseline,54.4471,-6.387
-2026-12-05,UK,suggested_strategy,Baseline,54.3667,-6.0167
-2026-12-05,UK,suggested_strategy,Baseline,54.9981,-7.3093
-2026-12-05,UK,suggested_strategy,Baseline,54.5234,-6.0353
-2026-12-05,UK,suggested_strategy,Baseline,54.6608,-5.668
-2026-12-05,UK,suggested_strategy,Baseline,51.6214,-3.9436
-2026-12-05,UK,weather_rain,0.0,51.5085,-0.1257
-2026-12-05,UK,weather_rain,0.0,51.4552,-2.5966
-2026-12-05,UK,weather_rain,0.039,53.383,-1.4659
-2026-12-05,UK,weather_rain,0.0,51.558,-1.7812
-2026-12-05,UK,weather_rain,0.0,52.4814,-1.8998
-2026-12-05,UK,weather_rain,0.0,50.8284,-0.1395
-2026-12-05,UK,weather_rain,0.0,50.8309,-0.1672
-2026-12-05,UK,weather_rain,0.016,53.4809,-2.2374
-2026-12-05,UK,weather_rain,0.0,55.8651,-4.2576
-2026-12-05,UK,weather_rain,0.0,55.9521,-3.1965
-2026-12-05,UK,weather_rain,0.0,57.1437,-2.0981
-2026-12-05,UK,weather_rain,0.0,56.0716,-3.4589
-2026-12-05,UK,weather_rain,0.0,57.0755,-2.7802
-2026-12-05,UK,weather_rain,0.0,55.8844,-3.3397
-2026-12-05,UK,weather_rain,0.0,57.0517,-2.4882
-2026-12-05,UK,weather_rain,0.0,55.7992,-4.3929
-2026-12-05,UK,weather_rain,0.0,51.48,-3.18
-2026-12-05,UK,weather_rain,0.012,51.7144,-3.4492
-2026-12-05,UK,weather_rain,0.004,51.8514,-4.8806
-2026-12-05,UK,weather_rain,0.0,51.6545,-3.0228
-2026-12-05,UK,weather_rain,0.0,52.4498,-3.54
-2026-12-05,UK,weather_rain,0.008,51.7479,-3.3778
-2026-12-05,UK,weather_rain,0.0,51.5924,-3.7802
-2026-12-05,UK,weather_rain,0.0,54.1784,-6.3374
-2026-12-05,UK,weather_rain,0.031,54.5968,-5.9254
-2026-12-05,UK,weather_rain,0.016,54.4471,-6.387
-2026-12-05,UK,weather_rain,0.004,54.3667,-6.0167
-2026-12-05,UK,weather_rain,0.031,54.9981,-7.3093
-2026-12-05,UK,weather_rain,0.008,54.5234,-6.0353
-2026-12-05,UK,weather_rain,0.035,54.6608,-5.668
-2026-12-05,UK,weather_rain,0.0,51.6214,-3.9436
-2026-12-05,UK,weather_uv,0.15,51.5085,-0.1257
-2026-12-05,UK,weather_uv,0.2,51.4552,-2.5966
-2026-12-05,UK,weather_uv,0.15,53.383,-1.4659
-2026-12-05,UK,weather_uv,0.25,51.558,-1.7812
-2026-12-05,UK,weather_uv,0.15,52.4814,-1.8998
-2026-12-05,UK,weather_uv,0.25,50.8284,-0.1395
-2026-12-05,UK,weather_uv,0.25,50.8309,-0.1672
-2026-12-05,UK,weather_uv,0.15,53.4809,-2.2374
-2026-12-05,UK,weather_uv,0.15,55.8651,-4.2576
-2026-12-05,UK,weather_uv,0.15,55.9521,-3.1965
-2026-12-05,UK,weather_uv,0.0,57.1437,-2.0981
-2026-12-05,UK,weather_uv,0.0,56.0716,-3.4589
-2026-12-05,UK,weather_uv,0.0,57.0755,-2.7802
-2026-12-05,UK,weather_uv,0.1,55.8844,-3.3397
-2026-12-05,UK,weather_uv,0.0,57.0517,-2.4882
-2026-12-05,UK,weather_uv,0.15,55.7992,-4.3929
-2026-12-05,UK,weather_uv,0.25,51.48,-3.18
-2026-12-05,UK,weather_uv,0.15,51.7144,-3.4492
-2026-12-05,UK,weather_uv,0.25,51.8514,-4.8806
-2026-12-05,UK,weather_uv,0.15,51.6545,-3.0228
-2026-12-05,UK,weather_uv,0.15,52.4498,-3.54
-2026-12-05,UK,weather_uv,0.15,51.7479,-3.3778
-2026-12-05,UK,weather_uv,0.15,51.5924,-3.7802
-2026-12-05,UK,weather_uv,0.0,54.1784,-6.3374
-2026-12-05,UK,weather_uv,0.15,54.5968,-5.9254
-2026-12-05,UK,weather_uv,0.15,54.4471,-6.387
-2026-12-05,UK,weather_uv,0.0,54.3667,-6.0167
-2026-12-05,UK,weather_uv,0.15,54.9981,-7.3093
-2026-12-05,UK,weather_uv,0.15,54.5234,-6.0353
-2026-12-05,UK,weather_uv,0.15,54.6608,-5.668
-2026-12-05,UK,weather_uv,0.15,51.6214,-3.9436
-2026-12-05,UK,weather_yesterday_rain,0.024,51.5085,-0.1257
-2026-12-05,UK,weather_yesterday_rain,0.0,51.4552,-2.5966
-2026-12-05,UK,weather_yesterday_rain,0.051,53.383,-1.4659
-2026-12-05,UK,weather_yesterday_rain,0.0,51.558,-1.7812
-2026-12-05,UK,weather_yesterday_rain,0.028,52.4814,-1.8998
-2026-12-05,UK,weather_yesterday_rain,0.091,50.8284,-0.1395
-2026-12-05,UK,weather_yesterday_rain,0.091,50.8309,-0.1672
-2026-12-05,UK,weather_yesterday_rain,0.02,53.4809,-2.2374
-2026-12-05,UK,weather_yesterday_rain,0.004,55.8651,-4.2576
-2026-12-05,UK,weather_yesterday_rain,0.0,55.9521,-3.1965
-2026-12-05,UK,weather_yesterday_rain,0.0,57.1437,-2.0981
-2026-12-05,UK,weather_yesterday_rain,0.031,56.0716,-3.4589
-2026-12-05,UK,weather_yesterday_rain,0.0,57.0755,-2.7802
-2026-12-05,UK,weather_yesterday_rain,0.0,55.8844,-3.3397
-2026-12-05,UK,weather_yesterday_rain,0.0,57.0517,-2.4882
-2026-12-05,UK,weather_yesterday_rain,0.004,55.7992,-4.3929
-2026-12-05,UK,weather_yesterday_rain,0.024,51.48,-3.18
-2026-12-05,UK,weather_yesterday_rain,0.028,51.7144,-3.4492
-2026-12-05,UK,weather_yesterday_rain,0.02,51.8514,-4.8806
-2026-12-05,UK,weather_yesterday_rain,0.031,51.6545,-3.0228
-2026-12-05,UK,weather_yesterday_rain,0.0,52.4498,-3.54
-2026-12-05,UK,weather_yesterday_rain,0.028,51.7479,-3.3778
-2026-12-05,UK,weather_yesterday_rain,0.055,51.5924,-3.7802
-2026-12-05,UK,weather_yesterday_rain,0.028,54.1784,-6.3374
-2026-12-05,UK,weather_yesterday_rain,0.024,54.5968,-5.9254
-2026-12-05,UK,weather_yesterday_rain,0.008,54.4471,-6.387
-2026-12-05,UK,weather_yesterday_rain,0.016,54.3667,-6.0167
-2026-12-05,UK,weather_yesterday_rain,0.008,54.9981,-7.3093
-2026-12-05,UK,weather_yesterday_rain,0.059,54.5234,-6.0353
-2026-12-05,UK,weather_yesterday_rain,0.02,54.6608,-5.668
-2026-12-05,UK,weather_yesterday_rain,0.051,51.6214,-3.9436
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,actual_action,Scale Umbrellas (Residual Demand),,
-2026-12-05,US,sales_revenue,9410.7,,
-2026-12-05,US,sales_units,155.0,,
-2026-12-05,US,suggested_strategy,Baseline,61.2181,-149.9003
-2026-12-05,US,suggested_strategy,Baseline,64.8378,-147.7164
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),57.0532,-135.3309
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),60.5432,-145.7587
-2026-12-05,US,suggested_strategy,Baseline,61.5809,-149.4415
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),33.5207,-86.8025
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),34.7304,-86.5859
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),30.6944,-88.043
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),34.6993,-86.7483
-2026-12-05,US,suggested_strategy,Baseline,30.523,-87.9033
-2026-12-05,US,suggested_strategy,Scale Umbrellas,34.7465,-92.2896
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),35.8423,-90.7043
-2026-12-05,US,suggested_strategy,Scale Umbrellas,36.3728,-94.2088
-2026-12-05,US,suggested_strategy,Scale Umbrellas,36.0626,-94.1574
-2026-12-05,US,suggested_strategy,Baseline,36.332,-94.1185
-2026-12-05,US,suggested_strategy,Baseline,33.4484,-112.074
-2026-12-05,US,suggested_strategy,Baseline,32.2217,-110.9265
-2026-12-05,US,suggested_strategy,Baseline,33.5092,-111.899
-2026-12-05,US,suggested_strategy,Baseline,33.3528,-111.789
-2026-12-05,US,suggested_strategy,Baseline,33.4223,-111.8226
-2026-12-05,US,suggested_strategy,Baseline,34.0522,-118.2437
-2026-12-05,US,suggested_strategy,Baseline,37.7749,-122.4194
-2026-12-05,US,suggested_strategy,Baseline,32.7157,-117.1647
-2026-12-05,US,suggested_strategy,Baseline,37.3394,-121.895
-2026-12-05,US,suggested_strategy,Baseline,37.8044,-122.2708
-2026-12-05,US,suggested_strategy,Scale Umbrellas,39.7392,-104.9847
-2026-12-05,US,suggested_strategy,Baseline,38.8339,-104.8214
-2026-12-05,US,suggested_strategy,Scale Umbrellas,39.6133,-105.0166
-2026-12-05,US,suggested_strategy,Scale Umbrellas,39.7294,-104.8319
-2026-12-05,US,suggested_strategy,Baseline,40.5853,-105.0844
-2026-12-05,US,suggested_strategy,Baseline,41.1176,-73.4079
-2026-12-05,US,suggested_strategy,Baseline,41.0265,-73.6285
-2026-12-05,US,suggested_strategy,Baseline,41.0534,-73.5387
-2026-12-05,US,suggested_strategy,Baseline,41.1412,-73.2637
-2026-12-05,US,suggested_strategy,Baseline,41.1468,-73.4948
-2026-12-05,US,suggested_strategy,Baseline,39.746,-75.5466
-2026-12-05,US,suggested_strategy,Baseline,39.6595,-75.5636
-2026-12-05,US,suggested_strategy,Baseline,38.7746,-75.1393
-2026-12-05,US,suggested_strategy,Baseline,39.6837,-75.7497
-2026-12-05,US,suggested_strategy,Baseline,39.4496,-75.7163
-2026-12-05,US,suggested_strategy,Baseline,25.7743,-80.1937
-2026-12-05,US,suggested_strategy,Baseline,28.5383,-81.3792
-2026-12-05,US,suggested_strategy,Baseline,26.1423,-81.796
-2026-12-05,US,suggested_strategy,Baseline,27.9475,-82.4584
-2026-12-05,US,suggested_strategy,Baseline,26.3587,-80.0831
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),33.749,-84.388
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),33.9526,-84.5499
-2026-12-05,US,suggested_strategy,Baseline,32.0835,-81.0998
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),34.0754,-84.2941
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),33.7748,-84.2963
-2026-12-05,US,suggested_strategy,Baseline,21.3069,-157.8583
-2026-12-05,US,suggested_strategy,Baseline,21.4504,-158.015
-2026-12-05,US,suggested_strategy,Baseline,21.3156,-158.0072
-2026-12-05,US,suggested_strategy,Scale Umbrellas,21.4024,-157.7405
-2026-12-05,US,suggested_strategy,Scale Umbrellas,21.3999,-157.7989
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),42.0083,-91.6441
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),41.6611,-91.5302
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),41.6005,-93.6091
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),42.0347,-93.6199
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),41.5772,-93.7113
-2026-12-05,US,suggested_strategy,Baseline,43.6135,-116.2035
-2026-12-05,US,suggested_strategy,Baseline,43.6121,-116.3915
-2026-12-05,US,suggested_strategy,Baseline,43.6954,-116.354
-2026-12-05,US,suggested_strategy,Baseline,43.4918,-116.4201
-2026-12-05,US,suggested_strategy,Scale Umbrellas,41.85,-87.65
-2026-12-05,US,suggested_strategy,Scale Umbrellas,41.7859,-88.1473
-2026-12-05,US,suggested_strategy,Scale Umbrellas,42.0411,-87.6901
-2026-12-05,US,suggested_strategy,Scale Umbrellas,42.0722,-87.7228
-2026-12-05,US,suggested_strategy,Scale Umbrellas,41.8089,-88.0112
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),39.7684,-86.158
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),39.9784,-86.118
-2026-12-05,US,suggested_strategy,Scale Umbrellas,41.1306,-85.1289
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),39.1653,-86.5264
-2026-12-05,US,suggested_strategy,Scale Umbrellas,40.4259,-86.9081
-2026-12-05,US,suggested_strategy,Scale Umbrellas,37.6922,-97.3375
-2026-12-05,US,suggested_strategy,Scale Umbrellas,38.9822,-94.6708
-2026-12-05,US,suggested_strategy,Scale Umbrellas,38.8814,-94.8191
-2026-12-05,US,suggested_strategy,Scale Umbrellas,38.9717,-95.2352
-2026-12-05,US,suggested_strategy,Scale Umbrellas,38.9667,-94.6169
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),38.2542,-85.7594
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),37.9887,-84.4777
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),36.9903,-86.4436
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),37.0834,-88.6
-2026-12-05,US,suggested_strategy,Scale Umbrellas,36.6084,-83.7166
-2026-12-05,US,suggested_strategy,Baseline,30.4433,-91.1875
-2026-12-05,US,suggested_strategy,Baseline,29.9547,-90.0751
-2026-12-05,US,suggested_strategy,Baseline,30.2241,-92.0198
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),32.5251,-93.7502
-2026-12-05,US,suggested_strategy,Baseline,29.9841,-90.1529
-2026-12-05,US,suggested_strategy,Baseline,42.5256,-71.0953
-2026-12-05,US,suggested_strategy,Baseline,42.3584,-71.0598
-2026-12-05,US,suggested_strategy,Baseline,42.3751,-71.1056
-2026-12-05,US,suggested_strategy,Baseline,41.8459,-71.0828
-2026-12-05,US,suggested_strategy,Baseline,42.3876,-71.0995
-2026-12-05,US,suggested_strategy,Baseline,39.2904,-76.6122
-2026-12-05,US,suggested_strategy,Baseline,38.9807,-77.1003
-2026-12-05,US,suggested_strategy,Baseline,38.9907,-77.0261
-2026-12-05,US,suggested_strategy,Baseline,39.084,-77.1528
-2026-12-05,US,suggested_strategy,Baseline,38.9786,-76.4918
-2026-12-05,US,suggested_strategy,Baseline,43.6574,-70.2589
-2026-12-05,US,suggested_strategy,Baseline,43.5781,-70.3217
-2026-12-05,US,suggested_strategy,Baseline,43.7295,-70.242
-2026-12-05,US,suggested_strategy,Baseline,44.7988,-68.7726
-2026-12-05,US,suggested_strategy,Baseline,43.1531,-70.8001
-2026-12-05,US,suggested_strategy,Baseline,42.2776,-83.7409
-2026-12-05,US,suggested_strategy,Scale Umbrellas,42.9634,-85.6681
-2026-12-05,US,suggested_strategy,Baseline,42.5836,-83.2455
-2026-12-05,US,suggested_strategy,Baseline,42.3714,-83.4702
-2026-12-05,US,suggested_strategy,Baseline,42.7009,-82.9591
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),44.98,-93.2638
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),44.9444,-93.0933
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),45.0105,-93.4555
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),44.9133,-93.5033
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),44.8547,-93.4708
-2026-12-05,US,suggested_strategy,Scale Umbrellas,38.6517,-90.2053
-2026-12-05,US,suggested_strategy,Scale Umbrellas,39.0997,-94.5786
-2026-12-05,US,suggested_strategy,Scale Umbrellas,38.6631,-90.5771
-2026-12-05,US,suggested_strategy,Baseline,38.7839,-90.4812
-2026-12-05,US,suggested_strategy,Scale Umbrellas,37.2153,-93.2982
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),32.4618,-90.1154
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),30.3674,-89.0928
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),31.3271,-89.2903
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),32.2988,-90.1848
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),34.989,-90.0126
-2026-12-05,US,suggested_strategy,Baseline,45.6797,-111.0386
-2026-12-05,US,suggested_strategy,Baseline,45.7833,-108.5007
-2026-12-05,US,suggested_strategy,Baseline,47.5002,-111.3008
-2026-12-05,US,suggested_strategy,Baseline,46.8721,-113.994
-2026-12-05,US,suggested_strategy,Baseline,48.1958,-114.3129
-2026-12-05,US,suggested_strategy,Baseline,35.2271,-80.8431
-2026-12-05,US,suggested_strategy,Baseline,35.7721,-78.6386
-2026-12-05,US,suggested_strategy,Baseline,35.994,-78.8986
-2026-12-05,US,suggested_strategy,Baseline,34.2356,-77.946
-2026-12-05,US,suggested_strategy,Baseline,35.9132,-79.0558
-2026-12-05,US,suggested_strategy,Baseline,46.8772,-96.7898
-2026-12-05,US,suggested_strategy,Baseline,46.875,-96.9004
-2026-12-05,US,suggested_strategy,Baseline,46.8083,-100.7837
-2026-12-05,US,suggested_strategy,Baseline,46.8792,-102.7896
-2026-12-05,US,suggested_strategy,Scale Umbrellas,47.9253,-97.0328
-2026-12-05,US,suggested_strategy,Scale Umbrellas,41.2563,-95.9404
-2026-12-05,US,suggested_strategy,Scale Umbrellas,40.8,-96.667
-2026-12-05,US,suggested_strategy,Scale Umbrellas,41.345,-96.256
-2026-12-05,US,suggested_strategy,Scale Umbrellas,41.1367,-95.8908
-2026-12-05,US,suggested_strategy,Scale Umbrellas,41.1544,-96.0422
-2026-12-05,US,suggested_strategy,Baseline,42.9956,-71.4548
-2026-12-05,US,suggested_strategy,Baseline,42.7654,-71.4676
-2026-12-05,US,suggested_strategy,Baseline,42.9376,-70.8389
-2026-12-05,US,suggested_strategy,Baseline,43.077,-70.7577
-2026-12-05,US,suggested_strategy,Baseline,42.9815,-70.9478
-2026-12-05,US,suggested_strategy,Baseline,40.7282,-74.0776
-2026-12-05,US,suggested_strategy,Baseline,40.744,-74.0324
-2026-12-05,US,suggested_strategy,Baseline,40.7968,-74.4815
-2026-12-05,US,suggested_strategy,Baseline,40.659,-74.3474
-2026-12-05,US,suggested_strategy,Baseline,40.3487,-74.659
-2026-12-05,US,suggested_strategy,Baseline,35.0845,-106.6511
-2026-12-05,US,suggested_strategy,Baseline,35.687,-105.9378
-2026-12-05,US,suggested_strategy,Baseline,32.3123,-106.7783
-2026-12-05,US,suggested_strategy,Baseline,35.0809,-106.3881
-2026-12-05,US,suggested_strategy,Baseline,35.8881,-106.307
-2026-12-05,US,suggested_strategy,Baseline,36.0397,-114.9819
-2026-12-05,US,suggested_strategy,Baseline,36.175,-115.1372
-2026-12-05,US,suggested_strategy,Baseline,39.5296,-119.8138
-2026-12-05,US,suggested_strategy,Baseline,39.1638,-119.7674
-2026-12-05,US,suggested_strategy,Baseline,36.1989,-115.1175
-2026-12-05,US,suggested_strategy,Baseline,40.7143,-74.006
-2026-12-05,US,suggested_strategy,Baseline,40.6501,-73.9496
-2026-12-05,US,suggested_strategy,Baseline,40.8499,-73.8664
-2026-12-05,US,suggested_strategy,Baseline,40.5623,-74.1399
-2026-12-05,US,suggested_strategy,Baseline,40.7721,-73.9301
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),39.1271,-84.5144
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),39.9612,-82.9988
-2026-12-05,US,suggested_strategy,Scale Umbrellas,39.7589,-84.1916
-2026-12-05,US,suggested_strategy,Scale Umbrellas,40.0992,-83.1141
-2026-12-05,US,suggested_strategy,Baseline,41.4995,-81.6954
-2026-12-05,US,suggested_strategy,Scale Umbrellas,35.6528,-97.4781
-2026-12-05,US,suggested_strategy,Scale Umbrellas,36.154,-95.9928
-2026-12-05,US,suggested_strategy,Scale Umbrellas,35.4676,-97.5164
-2026-12-05,US,suggested_strategy,Scale Umbrellas,35.2226,-97.4395
-2026-12-05,US,suggested_strategy,Scale Umbrellas,36.0526,-95.7908
-2026-12-05,US,suggested_strategy,Baseline,45.5234,-122.6762
-2026-12-05,US,suggested_strategy,Baseline,45.4207,-122.6706
-2026-12-05,US,suggested_strategy,Baseline,45.4871,-122.8037
-2026-12-05,US,suggested_strategy,Baseline,44.0521,-123.0867
-2026-12-05,US,suggested_strategy,Baseline,44.9429,-123.0351
-2026-12-05,US,suggested_strategy,Baseline,39.9524,-75.1636
-2026-12-05,US,suggested_strategy,Baseline,40.4406,-79.9959
-2026-12-05,US,suggested_strategy,Baseline,40.0379,-76.3055
-2026-12-05,US,suggested_strategy,Baseline,39.961,-75.608
-2026-12-05,US,suggested_strategy,Baseline,40.3101,-75.1299
-2026-12-05,US,suggested_strategy,Baseline,41.824,-71.4128
-2026-12-05,US,suggested_strategy,Baseline,41.7407,-71.3087
-2026-12-05,US,suggested_strategy,Baseline,41.7798,-71.4373
-2026-12-05,US,suggested_strategy,Baseline,41.7001,-71.4162
-2026-12-05,US,suggested_strategy,Baseline,41.6604,-71.4559
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),34.8526,-82.394
-2026-12-05,US,suggested_strategy,Baseline,32.7763,-79.9327
-2026-12-05,US,suggested_strategy,Baseline,32.7941,-79.8626
-2026-12-05,US,suggested_strategy,Baseline,34.0007,-81.0348
-2026-12-05,US,suggested_strategy,Baseline,33.6891,-78.8867
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),43.55,-96.7003
-2026-12-05,US,suggested_strategy,Scale Umbrellas,44.0805,-103.231
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),43.3541,-96.892
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),44.0061,-97.114
-2026-12-05,US,suggested_strategy,Baseline,45.4647,-98.4865
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),36.1659,-86.7844
-2026-12-05,US,suggested_strategy,Baseline,35.9606,-83.9207
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),35.1495,-90.049
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),35.9251,-86.8689
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),35.0456,-85.3097
-2026-12-05,US,suggested_strategy,Scale Umbrellas,29.7633,-95.3633
-2026-12-05,US,suggested_strategy,Baseline,30.2672,-97.7431
-2026-12-05,US,suggested_strategy,Baseline,32.7831,-96.8067
-2026-12-05,US,suggested_strategy,Baseline,29.4241,-98.4936
-2026-12-05,US,suggested_strategy,Baseline,32.7254,-97.3208
-2026-12-05,US,suggested_strategy,Baseline,40.7608,-111.8911
-2026-12-05,US,suggested_strategy,Baseline,40.5622,-111.9297
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),40.6461,-111.498
-2026-12-05,US,suggested_strategy,Baseline,40.5916,-111.8841
-2026-12-05,US,suggested_strategy,Baseline,38.8048,-77.0469
-2026-12-05,US,suggested_strategy,Baseline,38.881,-77.1043
-2026-12-05,US,suggested_strategy,Baseline,36.8529,-75.978
-2026-12-05,US,suggested_strategy,Baseline,37.5538,-77.4603
-2026-12-05,US,suggested_strategy,Baseline,38.8462,-77.3064
-2026-12-05,US,suggested_strategy,Baseline,44.4759,-73.2121
-2026-12-05,US,suggested_strategy,Baseline,44.4906,-73.111
-2026-12-05,US,suggested_strategy,Baseline,44.5939,-72.6165
-2026-12-05,US,suggested_strategy,Baseline,44.467,-73.171
-2026-12-05,US,suggested_strategy,Baseline,44.4653,-72.6846
-2026-12-05,US,suggested_strategy,Baseline,47.6062,-122.3321
-2026-12-05,US,suggested_strategy,Baseline,47.6104,-122.2007
-2026-12-05,US,suggested_strategy,Baseline,45.6387,-122.6615
-2026-12-05,US,suggested_strategy,Baseline,47.2529,-122.4443
-2026-12-05,US,suggested_strategy,Scale Umbrellas,43.0389,-87.9065
-2026-12-05,US,suggested_strategy,Scale Umbrellas (Residual Demand),43.0731,-89.4012
-2026-12-05,US,suggested_strategy,Baseline,43.0117,-88.2315
-2026-12-05,US,suggested_strategy,Baseline,43.1133,-87.9001
-2026-12-05,US,suggested_strategy,Baseline,44.2619,-88.4154
-2026-12-05,US,suggested_strategy,Baseline,39.6295,-79.9559
-2026-12-05,US,suggested_strategy,Baseline,38.4192,-82.4451
-2026-12-05,US,suggested_strategy,Baseline,38.3498,-81.6326
-2026-12-05,US,suggested_strategy,Baseline,40.064,-80.7209
-2026-12-05,US,suggested_strategy,Baseline,38.4326,-82.0201
-2026-12-05,US,suggested_strategy,Baseline,41.14,-104.8203
-2026-12-05,US,suggested_strategy,Baseline,44.7972,-106.9562
-2026-12-05,US,suggested_strategy,Scale Umbrellas,41.5875,-109.2029
-2026-12-05,US,suggested_strategy,Baseline,44.5263,-109.0565
-2026-12-05,US,suggested_strategy,Baseline,42.8666,-106.3131
-2026-12-05,US,suggested_strategy,Baseline,38.8951,-77.0364
-2026-12-05,US,suggested_strategy,Baseline,47.6777,-116.7805
-2026-12-05,US,suggested_strategy,Baseline,40.3144,-111.9849
-2026-12-05,US,suggested_strategy,Baseline,47.6569,-117.425
-2026-12-05,US,weather_rain,0.0,61.2181,-149.9003
-2026-12-05,US,weather_rain,0.0,64.8378,-147.7164
-2026-12-05,US,weather_rain,0.819,57.0532,-135.3309
-2026-12-05,US,weather_rain,0.248,60.5432,-145.7587
-2026-12-05,US,weather_rain,0.0,61.5809,-149.4415
-2026-12-05,US,weather_rain,0.016,33.5207,-86.8025
-2026-12-05,US,weather_rain,0.201,34.7304,-86.5859
-2026-12-05,US,weather_rain,0.551,30.6944,-88.043
-2026-12-05,US,weather_rain,0.201,34.6993,-86.7483
-2026-12-05,US,weather_rain,0.0,30.523,-87.9033
-2026-12-05,US,weather_rain,1.134,34.7465,-92.2896
-2026-12-05,US,weather_rain,1.862,35.8423,-90.7043
-2026-12-05,US,weather_rain,0.327,36.3728,-94.2088
-2026-12-05,US,weather_rain,2.78,36.0626,-94.1574
-2026-12-05,US,weather_rain,0.031,36.332,-94.1185
-2026-12-05,US,weather_rain,0.0,33.4484,-112.074
-2026-12-05,US,weather_rain,0.0,32.2217,-110.9265
-2026-12-05,US,weather_rain,0.0,33.5092,-111.899
-2026-12-05,US,weather_rain,0.0,33.3528,-111.789
-2026-12-05,US,weather_rain,0.0,33.4223,-111.8226
-2026-12-05,US,weather_rain,0.0,34.0522,-118.2437
-2026-12-05,US,weather_rain,0.0,37.7749,-122.4194
-2026-12-05,US,weather_rain,0.0,32.7157,-117.1647
-2026-12-05,US,weather_rain,0.0,37.3394,-121.895
-2026-12-05,US,weather_rain,0.0,37.8044,-122.2708
-2026-12-05,US,weather_rain,0.287,39.7392,-104.9847
-2026-12-05,US,weather_rain,0.047,38.8339,-104.8214
-2026-12-05,US,weather_rain,0.409,39.6133,-105.0166
-2026-12-05,US,weather_rain,0.276,39.7294,-104.8319
-2026-12-05,US,weather_rain,0.047,40.5853,-105.0844
-2026-12-05,US,weather_rain,0.0,41.1176,-73.4079
-2026-12-05,US,weather_rain,0.0,41.0265,-73.6285
-2026-12-05,US,weather_rain,0.0,41.0534,-73.5387
-2026-12-05,US,weather_rain,0.0,41.1412,-73.2637
-2026-12-05,US,weather_rain,0.0,41.1468,-73.4948
-2026-12-05,US,weather_rain,0.0,39.746,-75.5466
-2026-12-05,US,weather_rain,0.0,39.6595,-75.5636
-2026-12-05,US,weather_rain,0.0,38.7746,-75.1393
-2026-12-05,US,weather_rain,0.0,39.6837,-75.7497
-2026-12-05,US,weather_rain,0.0,39.4496,-75.7163
-2026-12-05,US,weather_rain,0.0,25.7743,-80.1937
-2026-12-05,US,weather_rain,0.0,28.5383,-81.3792
-2026-12-05,US,weather_rain,0.043,26.1423,-81.796
-2026-12-05,US,weather_rain,0.0,27.9475,-82.4584
-2026-12-05,US,weather_rain,0.0,26.3587,-80.0831
-2026-12-05,US,weather_rain,0.0,33.749,-84.388
-2026-12-05,US,weather_rain,0.0,33.9526,-84.5499
-2026-12-05,US,weather_rain,0.0,32.0835,-81.0998
-2026-12-05,US,weather_rain,0.028,34.0754,-84.2941
-2026-12-05,US,weather_rain,0.0,33.7748,-84.2963
-2026-12-05,US,weather_rain,0.031,21.3069,-157.8583
-2026-12-05,US,weather_rain,0.02,21.4504,-158.015
-2026-12-05,US,weather_rain,0.0,21.3156,-158.0072
-2026-12-05,US,weather_rain,0.209,21.4024,-157.7405
-2026-12-05,US,weather_rain,0.209,21.3999,-157.7989
-2026-12-05,US,weather_rain,0.409,42.0083,-91.6441
-2026-12-05,US,weather_rain,0.472,41.6611,-91.5302
-2026-12-05,US,weather_rain,0.287,41.6005,-93.6091
-2026-12-05,US,weather_rain,0.169,42.0347,-93.6199
-2026-12-05,US,weather_rain,0.378,41.5772,-93.7113
-2026-12-05,US,weather_rain,0.0,43.6135,-116.2035
-2026-12-05,US,weather_rain,0.0,43.6121,-116.3915
-2026-12-05,US,weather_rain,0.0,43.6954,-116.354
-2026-12-05,US,weather_rain,0.0,43.4918,-116.4201
-2026-12-05,US,weather_rain,0.327,41.85,-87.65
-2026-12-05,US,weather_rain,0.358,41.7859,-88.1473
-2026-12-05,US,weather_rain,0.283,42.0411,-87.6901
-2026-12-05,US,weather_rain,0.311,42.0722,-87.7228
-2026-12-05,US,weather_rain,0.327,41.8089,-88.0112
-2026-12-05,US,weather_rain,0.665,39.7684,-86.158
-2026-12-05,US,weather_rain,0.638,39.9784,-86.118
-2026-12-05,US,weather_rain,0.228,41.1306,-85.1289
-2026-12-05,US,weather_rain,0.996,39.1653,-86.5264
-2026-12-05,US,weather_rain,0.307,40.4259,-86.9081
-2026-12-05,US,weather_rain,2.331,37.6922,-97.3375
-2026-12-05,US,weather_rain,0.709,38.9822,-94.6708
-2026-12-05,US,weather_rain,0.594,38.8814,-94.8191
-2026-12-05,US,weather_rain,1.094,38.9717,-95.2352
-2026-12-05,US,weather_rain,0.78,38.9667,-94.6169
-2026-12-05,US,weather_rain,1.374,38.2542,-85.7594
-2026-12-05,US,weather_rain,0.378,37.9887,-84.4777
-2026-12-05,US,weather_rain,2.811,36.9903,-86.4436
-2026-12-05,US,weather_rain,6.48,37.0834,-88.6
-2026-12-05,US,weather_rain,0.339,36.6084,-83.7166
-2026-12-05,US,weather_rain,0.0,30.4433,-91.1875
-2026-12-05,US,weather_rain,0.0,29.9547,-90.0751
-2026-12-05,US,weather_rain,0.126,30.2241,-92.0198
-2026-12-05,US,weather_rain,0.539,32.5251,-93.7502
-2026-12-05,US,weather_rain,0.0,29.9841,-90.1529
-2026-12-05,US,weather_rain,0.0,42.5256,-71.0953
-2026-12-05,US,weather_rain,0.0,42.3584,-71.0598
-2026-12-05,US,weather_rain,0.016,42.3751,-71.1056
-2026-12-05,US,weather_rain,0.0,41.8459,-71.0828
-2026-12-05,US,weather_rain,0.016,42.3876,-71.0995
-2026-12-05,US,weather_rain,0.0,39.2904,-76.6122
-2026-12-05,US,weather_rain,0.0,38.9807,-77.1003
-2026-12-05,US,weather_rain,0.0,38.9907,-77.0261
-2026-12-05,US,weather_rain,0.0,39.084,-77.1528
-2026-12-05,US,weather_rain,0.0,38.9786,-76.4918
-2026-12-05,US,weather_rain,0.0,43.6574,-70.2589
-2026-12-05,US,weather_rain,0.0,43.5781,-70.3217
-2026-12-05,US,weather_rain,0.0,43.7295,-70.242
-2026-12-05,US,weather_rain,0.0,44.7988,-68.7726
-2026-12-05,US,weather_rain,0.0,43.1531,-70.8001
-2026-12-05,US,weather_rain,0.134,42.2776,-83.7409
-2026-12-05,US,weather_rain,0.205,42.9634,-85.6681
-2026-12-05,US,weather_rain,0.043,42.5836,-83.2455
-2026-12-05,US,weather_rain,0.055,42.3714,-83.4702
-2026-12-05,US,weather_rain,0.0,42.7009,-82.9591
-2026-12-05,US,weather_rain,0.055,44.98,-93.2638
-2026-12-05,US,weather_rain,0.059,44.9444,-93.0933
-2026-12-05,US,weather_rain,0.031,45.0105,-93.4555
-2026-12-05,US,weather_rain,0.047,44.9133,-93.5033
-2026-12-05,US,weather_rain,0.043,44.8547,-93.4708
-2026-12-05,US,weather_rain,0.713,38.6517,-90.2053
-2026-12-05,US,weather_rain,0.913,39.0997,-94.5786
-2026-12-05,US,weather_rain,0.339,38.6631,-90.5771
-2026-12-05,US,weather_rain,0.185,38.7839,-90.4812
-2026-12-05,US,weather_rain,0.232,37.2153,-93.2982
-2026-12-05,US,weather_rain,0.071,32.4618,-90.1154
-2026-12-05,US,weather_rain,0.0,30.3674,-89.0928
-2026-12-05,US,weather_rain,0.016,31.3271,-89.2903
-2026-12-05,US,weather_rain,0.114,32.2988,-90.1848
-2026-12-05,US,weather_rain,1.63,34.989,-90.0126
-2026-12-05,US,weather_rain,0.0,45.6797,-111.0386
-2026-12-05,US,weather_rain,0.0,45.7833,-108.5007
-2026-12-05,US,weather_rain,0.0,47.5002,-111.3008
-2026-12-05,US,weather_rain,0.0,46.8721,-113.994
-2026-12-05,US,weather_rain,0.0,48.1958,-114.3129
-2026-12-05,US,weather_rain,0.0,35.2271,-80.8431
-2026-12-05,US,weather_rain,0.0,35.7721,-78.6386
-2026-12-05,US,weather_rain,0.0,35.994,-78.8986
-2026-12-05,US,weather_rain,0.0,34.2356,-77.946
-2026-12-05,US,weather_rain,0.0,35.9132,-79.0558
-2026-12-05,US,weather_rain,0.126,46.8772,-96.7898
-2026-12-05,US,weather_rain,0.154,46.875,-96.9004
-2026-12-05,US,weather_rain,0.071,46.8083,-100.7837
-2026-12-05,US,weather_rain,0.0,46.8792,-102.7896
-2026-12-05,US,weather_rain,0.248,47.9253,-97.0328
-2026-12-05,US,weather_rain,0.681,41.2563,-95.9404
-2026-12-05,US,weather_rain,0.583,40.8,-96.667
-2026-12-05,US,weather_rain,0.72,41.345,-96.256
-2026-12-05,US,weather_rain,0.587,41.1367,-95.8908
-2026-12-05,US,weather_rain,0.752,41.1544,-96.0422
-2026-12-05,US,weather_rain,0.0,42.9956,-71.4548
-2026-12-05,US,weather_rain,0.028,42.7654,-71.4676
-2026-12-05,US,weather_rain,0.0,42.9376,-70.8389
-2026-12-05,US,weather_rain,0.0,43.077,-70.7577
-2026-12-05,US,weather_rain,0.016,42.9815,-70.9478
-2026-12-05,US,weather_rain,0.0,40.7282,-74.0776
-2026-12-05,US,weather_rain,0.0,40.744,-74.0324
-2026-12-05,US,weather_rain,0.0,40.7968,-74.4815
-2026-12-05,US,weather_rain,0.0,40.659,-74.3474
-2026-12-05,US,weather_rain,0.0,40.3487,-74.659
-2026-12-05,US,weather_rain,0.043,35.0845,-106.6511
-2026-12-05,US,weather_rain,0.114,35.687,-105.9378
-2026-12-05,US,weather_rain,0.043,32.3123,-106.7783
-2026-12-05,US,weather_rain,0.126,35.0809,-106.3881
-2026-12-05,US,weather_rain,0.043,35.8881,-106.307
-2026-12-05,US,weather_rain,0.0,36.0397,-114.9819
-2026-12-05,US,weather_rain,0.0,36.175,-115.1372
-2026-12-05,US,weather_rain,0.0,39.5296,-119.8138
-2026-12-05,US,weather_rain,0.0,39.1638,-119.7674
-2026-12-05,US,weather_rain,0.0,36.1989,-115.1175
-2026-12-05,US,weather_rain,0.0,40.7143,-74.006
-2026-12-05,US,weather_rain,0.0,40.6501,-73.9496
-2026-12-05,US,weather_rain,0.0,40.8499,-73.8664
-2026-12-05,US,weather_rain,0.0,40.5623,-74.1399
-2026-12-05,US,weather_rain,0.0,40.7721,-73.9301
-2026-12-05,US,weather_rain,1.067,39.1271,-84.5144
-2026-12-05,US,weather_rain,0.409,39.9612,-82.9988
-2026-12-05,US,weather_rain,0.736,39.7589,-84.1916
-2026-12-05,US,weather_rain,0.382,40.0992,-83.1141
-2026-12-05,US,weather_rain,0.028,41.4995,-81.6954
-2026-12-05,US,weather_rain,0.354,35.6528,-97.4781
-2026-12-05,US,weather_rain,2.453,36.154,-95.9928
-2026-12-05,US,weather_rain,0.74,35.4676,-97.5164
-2026-12-05,US,weather_rain,6.535,35.2226,-97.4395
-2026-12-05,US,weather_rain,0.752,36.0526,-95.7908
-2026-12-05,US,weather_rain,0.0,45.5234,-122.6762
-2026-12-05,US,weather_rain,0.0,45.4207,-122.6706
-2026-12-05,US,weather_rain,0.0,45.4871,-122.8037
-2026-12-05,US,weather_rain,0.0,44.0521,-123.0867
-2026-12-05,US,weather_rain,0.0,44.9429,-123.0351
-2026-12-05,US,weather_rain,0.0,39.9524,-75.1636
-2026-12-05,US,weather_rain,0.0,40.4406,-79.9959
-2026-12-05,US,weather_rain,0.0,40.0379,-76.3055
-2026-12-05,US,weather_rain,0.0,39.961,-75.608
-2026-12-05,US,weather_rain,0.0,40.3101,-75.1299
-2026-12-05,US,weather_rain,0.0,41.824,-71.4128
-2026-12-05,US,weather_rain,0.0,41.7407,-71.3087
-2026-12-05,US,weather_rain,0.0,41.7798,-71.4373
-2026-12-05,US,weather_rain,0.0,41.7001,-71.4162
-2026-12-05,US,weather_rain,0.0,41.6604,-71.4559
-2026-12-05,US,weather_rain,0.0,34.8526,-82.394
-2026-12-05,US,weather_rain,0.016,32.7763,-79.9327
-2026-12-05,US,weather_rain,0.043,32.7941,-79.8626
-2026-12-05,US,weather_rain,0.0,34.0007,-81.0348
-2026-12-05,US,weather_rain,0.055,33.6891,-78.8867
-2026-12-05,US,weather_rain,0.0,43.55,-96.7003
-2026-12-05,US,weather_rain,0.232,44.0805,-103.231
-2026-12-05,US,weather_rain,0.0,43.3541,-96.892
-2026-12-05,US,weather_rain,0.028,44.0061,-97.114
-2026-12-05,US,weather_rain,0.0,45.4647,-98.4865
-2026-12-05,US,weather_rain,1.803,36.1659,-86.7844
-2026-12-05,US,weather_rain,0.043,35.9606,-83.9207
-2026-12-05,US,weather_rain,0.0,35.1495,-90.049
-2026-12-05,US,weather_rain,1.11,35.9251,-86.8689
-2026-12-05,US,weather_rain,0.315,35.0456,-85.3097
-2026-12-05,US,weather_rain,2.555,29.7633,-95.3633
-2026-12-05,US,weather_rain,0.016,30.2672,-97.7431
-2026-12-05,US,weather_rain,0.071,32.7831,-96.8067
-2026-12-05,US,weather_rain,0.0,29.4241,-98.4936
-2026-12-05,US,weather_rain,0.087,32.7254,-97.3208
-2026-12-05,US,weather_rain,0.138,40.7608,-111.8911
-2026-12-05,US,weather_rain,0.122,40.5622,-111.9297
-2026-12-05,US,weather_rain,0.0,40.6461,-111.498
-2026-12-05,US,weather_rain,0.177,40.5916,-111.8841
-2026-12-05,US,weather_rain,0.0,38.8048,-77.0469
-2026-12-05,US,weather_rain,0.0,38.881,-77.1043
-2026-12-05,US,weather_rain,0.043,36.8529,-75.978
-2026-12-05,US,weather_rain,0.0,37.5538,-77.4603
-2026-12-05,US,weather_rain,0.0,38.8462,-77.3064
-2026-12-05,US,weather_rain,0.0,44.4759,-73.2121
-2026-12-05,US,weather_rain,0.0,44.4906,-73.111
-2026-12-05,US,weather_rain,0.059,44.5939,-72.6165
-2026-12-05,US,weather_rain,0.0,44.467,-73.171
-2026-12-05,US,weather_rain,0.063,44.4653,-72.6846
-2026-12-05,US,weather_rain,0.0,47.6062,-122.3321
-2026-12-05,US,weather_rain,0.0,47.6104,-122.2007
-2026-12-05,US,weather_rain,0.0,45.6387,-122.6615
-2026-12-05,US,weather_rain,0.0,47.2529,-122.4443
-2026-12-05,US,weather_rain,0.248,43.0389,-87.9065
-2026-12-05,US,weather_rain,0.11,43.0731,-89.4012
-2026-12-05,US,weather_rain,0.047,43.0117,-88.2315
-2026-12-05,US,weather_rain,0.122,43.1133,-87.9001
-2026-12-05,US,weather_rain,0.165,44.2619,-88.4154
-2026-12-05,US,weather_rain,0.0,39.6295,-79.9559
-2026-12-05,US,weather_rain,0.0,38.4192,-82.4451
-2026-12-05,US,weather_rain,0.0,38.3498,-81.6326
-2026-12-05,US,weather_rain,0.0,40.064,-80.7209
-2026-12-05,US,weather_rain,0.0,38.4326,-82.0201
-2026-12-05,US,weather_rain,0.106,41.14,-104.8203
-2026-12-05,US,weather_rain,0.028,44.7972,-106.9562
-2026-12-05,US,weather_rain,0.445,41.5875,-109.2029
-2026-12-05,US,weather_rain,0.0,44.5263,-109.0565
-2026-12-05,US,weather_rain,0.106,42.8666,-106.3131
-2026-12-05,US,weather_rain,0.0,38.8951,-77.0364
-2026-12-05,US,weather_rain,0.0,47.6777,-116.7805
-2026-12-05,US,weather_rain,0.031,40.3144,-111.9849
-2026-12-05,US,weather_rain,0.0,47.6569,-117.425
-2026-12-05,US,weather_uv,0.35,61.2181,-149.9003
-2026-12-05,US,weather_uv,0.1,64.8378,-147.7164
-2026-12-05,US,weather_uv,0.15,57.0532,-135.3309
-2026-12-05,US,weather_uv,0.15,60.5432,-145.7587
-2026-12-05,US,weather_uv,0.25,61.5809,-149.4415
-2026-12-05,US,weather_uv,1.7,33.5207,-86.8025
-2026-12-05,US,weather_uv,3.15,34.7304,-86.5859
-2026-12-05,US,weather_uv,4.3,30.6944,-88.043
-2026-12-05,US,weather_uv,3.2,34.6993,-86.7483
-2026-12-05,US,weather_uv,4.4,30.523,-87.9033
-2026-12-05,US,weather_uv,3.15,34.7465,-92.2896
-2026-12-05,US,weather_uv,2.8,35.8423,-90.7043
-2026-12-05,US,weather_uv,3.1,36.3728,-94.2088
-2026-12-05,US,weather_uv,3.15,36.0626,-94.1574
-2026-12-05,US,weather_uv,3.1,36.332,-94.1185
-2026-12-05,US,weather_uv,4.0,33.4484,-112.074
-2026-12-05,US,weather_uv,4.3,32.2217,-110.9265
-2026-12-05,US,weather_uv,4.0,33.5092,-111.899
-2026-12-05,US,weather_uv,4.05,33.3528,-111.789
-2026-12-05,US,weather_uv,4.0,33.4223,-111.8226
-2026-12-05,US,weather_uv,3.8,34.0522,-118.2437
-2026-12-05,US,weather_uv,3.1,37.7749,-122.4194
-2026-12-05,US,weather_uv,4.05,32.7157,-117.1647
-2026-12-05,US,weather_uv,3.2,37.3394,-121.895
-2026-12-05,US,weather_uv,3.1,37.8044,-122.2708
-2026-12-05,US,weather_uv,2.25,39.7392,-104.9847
-2026-12-05,US,weather_uv,2.5,38.8339,-104.8214
-2026-12-05,US,weather_uv,2.75,39.6133,-105.0166
-2026-12-05,US,weather_uv,2.35,39.7294,-104.8319
-2026-12-05,US,weather_uv,0.85,40.5853,-105.0844
-2026-12-05,US,weather_uv,2.6,41.1176,-73.4079
-2026-12-05,US,weather_uv,2.6,41.0265,-73.6285
-2026-12-05,US,weather_uv,2.6,41.0534,-73.5387
-2026-12-05,US,weather_uv,2.6,41.1412,-73.2637
-2026-12-05,US,weather_uv,2.6,41.1468,-73.4948
-2026-12-05,US,weather_uv,2.5,39.746,-75.5466
-2026-12-05,US,weather_uv,2.5,39.6595,-75.5636
-2026-12-05,US,weather_uv,2.8,38.7746,-75.1393
-2026-12-05,US,weather_uv,2.5,39.6837,-75.7497
-2026-12-05,US,weather_uv,2.6,39.4496,-75.7163
-2026-12-05,US,weather_uv,5.15,25.7743,-80.1937
-2026-12-05,US,weather_uv,4.75,28.5383,-81.3792
-2026-12-05,US,weather_uv,5.15,26.1423,-81.796
-2026-12-05,US,weather_uv,4.8,27.9475,-82.4584
-2026-12-05,US,weather_uv,5.1,26.3587,-80.0831
-2026-12-05,US,weather_uv,2.3,33.749,-84.388
-2026-12-05,US,weather_uv,2.0,33.9526,-84.5499
-2026-12-05,US,weather_uv,3.95,32.0835,-81.0998
-2026-12-05,US,weather_uv,1.95,34.0754,-84.2941
-2026-12-05,US,weather_uv,2.2,33.7748,-84.2963
-2026-12-05,US,weather_uv,5.9,21.3069,-157.8583
-2026-12-05,US,weather_uv,5.9,21.4504,-158.015
-2026-12-05,US,weather_uv,5.9,21.3156,-158.0072
-2026-12-05,US,weather_uv,5.9,21.4024,-157.7405
-2026-12-05,US,weather_uv,5.9,21.3999,-157.7989
-2026-12-05,US,weather_uv,0.65,42.0083,-91.6441
-2026-12-05,US,weather_uv,0.9,41.6611,-91.5302
-2026-12-05,US,weather_uv,2.0,41.6005,-93.6091
-2026-12-05,US,weather_uv,1.6,42.0347,-93.6199
-2026-12-05,US,weather_uv,1.65,41.5772,-93.7113
-2026-12-05,US,weather_uv,2.35,43.6135,-116.2035
-2026-12-05,US,weather_uv,2.3,43.6121,-116.3915
-2026-12-05,US,weather_uv,2.3,43.6954,-116.354
-2026-12-05,US,weather_uv,2.35,43.4918,-116.4201
-2026-12-05,US,weather_uv,0.65,41.85,-87.65
-2026-12-05,US,weather_uv,0.3,41.7859,-88.1473
-2026-12-05,US,weather_uv,0.55,42.0411,-87.6901
-2026-12-05,US,weather_uv,0.35,42.0722,-87.7228
-2026-12-05,US,weather_uv,0.35,41.8089,-88.0112
-2026-12-05,US,weather_uv,1.9,39.7684,-86.158
-2026-12-05,US,weather_uv,2.0,39.9784,-86.118
-2026-12-05,US,weather_uv,2.1,41.1306,-85.1289
-2026-12-05,US,weather_uv,1.8,39.1653,-86.5264
-2026-12-05,US,weather_uv,1.95,40.4259,-86.9081
-2026-12-05,US,weather_uv,2.05,37.6922,-97.3375
-2026-12-05,US,weather_uv,2.4,38.9822,-94.6708
-2026-12-05,US,weather_uv,2.45,38.8814,-94.8191
-2026-12-05,US,weather_uv,2.05,38.9717,-95.2352
-2026-12-05,US,weather_uv,2.4,38.9667,-94.6169
-2026-12-05,US,weather_uv,2.5,38.2542,-85.7594
-2026-12-05,US,weather_uv,2.65,37.9887,-84.4777
-2026-12-05,US,weather_uv,2.6,36.9903,-86.4436
-2026-12-05,US,weather_uv,2.5,37.0834,-88.6
-2026-12-05,US,weather_uv,3.2,36.6084,-83.7166
-2026-12-05,US,weather_uv,4.35,30.4433,-91.1875
-2026-12-05,US,weather_uv,4.5,29.9547,-90.0751
-2026-12-05,US,weather_uv,4.35,30.2241,-92.0198
-2026-12-05,US,weather_uv,3.6,32.5251,-93.7502
-2026-12-05,US,weather_uv,4.5,29.9841,-90.1529
-2026-12-05,US,weather_uv,2.4,42.5256,-71.0953
-2026-12-05,US,weather_uv,2.3,42.3584,-71.0598
-2026-12-05,US,weather_uv,2.3,42.3751,-71.1056
-2026-12-05,US,weather_uv,2.5,41.8459,-71.0828
-2026-12-05,US,weather_uv,2.3,42.3876,-71.0995
-2026-12-05,US,weather_uv,2.45,39.2904,-76.6122
-2026-12-05,US,weather_uv,2.4,38.9807,-77.1003
-2026-12-05,US,weather_uv,2.55,38.9907,-77.0261
-2026-12-05,US,weather_uv,2.4,39.084,-77.1528
-2026-12-05,US,weather_uv,2.35,38.9786,-76.4918
-2026-12-05,US,weather_uv,2.1,43.6574,-70.2589
-2026-12-05,US,weather_uv,2.1,43.5781,-70.3217
-2026-12-05,US,weather_uv,1.7,43.7295,-70.242
-2026-12-05,US,weather_uv,0.5,44.7988,-68.7726
-2026-12-05,US,weather_uv,2.15,43.1531,-70.8001
-2026-12-05,US,weather_uv,0.85,42.2776,-83.7409
-2026-12-05,US,weather_uv,0.3,42.9634,-85.6681
-2026-12-05,US,weather_uv,1.75,42.5836,-83.2455
-2026-12-05,US,weather_uv,1.45,42.3714,-83.4702
-2026-12-05,US,weather_uv,2.0,42.7009,-82.9591
-2026-12-05,US,weather_uv,0.95,44.98,-93.2638
-2026-12-05,US,weather_uv,0.9,44.9444,-93.0933
-2026-12-05,US,weather_uv,1.1,45.0105,-93.4555
-2026-12-05,US,weather_uv,1.05,44.9133,-93.5033
-2026-12-05,US,weather_uv,1.15,44.8547,-93.4708
-2026-12-05,US,weather_uv,2.55,38.6517,-90.2053
-2026-12-05,US,weather_uv,2.05,39.0997,-94.5786
-2026-12-05,US,weather_uv,2.6,38.6631,-90.5771
-2026-12-05,US,weather_uv,2.55,38.7839,-90.4812
-2026-12-05,US,weather_uv,3.0,37.2153,-93.2982
-2026-12-05,US,weather_uv,4.0,32.4618,-90.1154
-2026-12-05,US,weather_uv,4.3,30.3674,-89.0928
-2026-12-05,US,weather_uv,4.2,31.3271,-89.2903
-2026-12-05,US,weather_uv,4.05,32.2988,-90.1848
-2026-12-05,US,weather_uv,3.2,34.989,-90.0126
-2026-12-05,US,weather_uv,1.3,45.6797,-111.0386
-2026-12-05,US,weather_uv,1.4,45.7833,-108.5007
-2026-12-05,US,weather_uv,1.95,47.5002,-111.3008
-2026-12-05,US,weather_uv,1.75,46.8721,-113.994
-2026-12-05,US,weather_uv,1.65,48.1958,-114.3129
-2026-12-05,US,weather_uv,3.35,35.2271,-80.8431
-2026-12-05,US,weather_uv,3.35,35.7721,-78.6386
-2026-12-05,US,weather_uv,3.3,35.994,-78.8986
-2026-12-05,US,weather_uv,3.45,34.2356,-77.946
-2026-12-05,US,weather_uv,3.4,35.9132,-79.0558
-2026-12-05,US,weather_uv,1.15,46.8772,-96.7898
-2026-12-05,US,weather_uv,1.15,46.875,-96.9004
-2026-12-05,US,weather_uv,0.35,46.8083,-100.7837
-2026-12-05,US,weather_uv,0.5,46.8792,-102.7896
-2026-12-05,US,weather_uv,1.25,47.9253,-97.0328
-2026-12-05,US,weather_uv,2.15,41.2563,-95.9404
-2026-12-05,US,weather_uv,2.5,40.8,-96.667
-2026-12-05,US,weather_uv,2.4,41.345,-96.256
-2026-12-05,US,weather_uv,2.15,41.1367,-95.8908
-2026-12-05,US,weather_uv,2.35,41.1544,-96.0422
-2026-12-05,US,weather_uv,2.2,42.9956,-71.4548
-2026-12-05,US,weather_uv,2.4,42.7654,-71.4676
-2026-12-05,US,weather_uv,2.2,42.9376,-70.8389
-2026-12-05,US,weather_uv,2.2,43.077,-70.7577
-2026-12-05,US,weather_uv,2.25,42.9815,-70.9478
-2026-12-05,US,weather_uv,2.65,40.7282,-74.0776
-2026-12-05,US,weather_uv,2.65,40.744,-74.0324
-2026-12-05,US,weather_uv,2.6,40.7968,-74.4815
-2026-12-05,US,weather_uv,2.6,40.659,-74.3474
-2026-12-05,US,weather_uv,2.65,40.3487,-74.659
-2026-12-05,US,weather_uv,1.4,35.0845,-106.6511
-2026-12-05,US,weather_uv,1.15,35.687,-105.9378
-2026-12-05,US,weather_uv,3.5,32.3123,-106.7783
-2026-12-05,US,weather_uv,1.9,35.0809,-106.3881
-2026-12-05,US,weather_uv,1.75,35.8881,-106.307
-2026-12-05,US,weather_uv,3.5,36.0397,-114.9819
-2026-12-05,US,weather_uv,3.6,36.175,-115.1372
-2026-12-05,US,weather_uv,3.1,39.5296,-119.8138
-2026-12-05,US,weather_uv,3.2,39.1638,-119.7674
-2026-12-05,US,weather_uv,3.6,36.1989,-115.1175
-2026-12-05,US,weather_uv,2.65,40.7143,-74.006
-2026-12-05,US,weather_uv,2.65,40.6501,-73.9496
-2026-12-05,US,weather_uv,2.6,40.8499,-73.8664
-2026-12-05,US,weather_uv,2.65,40.5623,-74.1399
-2026-12-05,US,weather_uv,2.6,40.7721,-73.9301
-2026-12-05,US,weather_uv,2.25,39.1271,-84.5144
-2026-12-05,US,weather_uv,2.35,39.9612,-82.9988
-2026-12-05,US,weather_uv,1.9,39.7589,-84.1916
-2026-12-05,US,weather_uv,2.6,40.0992,-83.1141
-2026-12-05,US,weather_uv,0.85,41.4995,-81.6954
-2026-12-05,US,weather_uv,3.15,35.6528,-97.4781
-2026-12-05,US,weather_uv,3.05,36.154,-95.9928
-2026-12-05,US,weather_uv,3.2,35.4676,-97.5164
-2026-12-05,US,weather_uv,3.35,35.2226,-97.4395
-2026-12-05,US,weather_uv,3.0,36.0526,-95.7908
-2026-12-05,US,weather_uv,1.7,45.5234,-122.6762
-2026-12-05,US,weather_uv,1.7,45.4207,-122.6706
-2026-12-05,US,weather_uv,1.65,45.4871,-122.8037
-2026-12-05,US,weather_uv,1.95,44.0521,-123.0867
-2026-12-05,US,weather_uv,1.65,44.9429,-123.0351
-2026-12-05,US,weather_uv,2.5,39.9524,-75.1636
-2026-12-05,US,weather_uv,1.4,40.4406,-79.9959
-2026-12-05,US,weather_uv,2.35,40.0379,-76.3055
-2026-12-05,US,weather_uv,2.35,39.961,-75.608
-2026-12-05,US,weather_uv,2.5,40.3101,-75.1299
-2026-12-05,US,weather_uv,2.5,41.824,-71.4128
-2026-12-05,US,weather_uv,2.55,41.7407,-71.3087
-2026-12-05,US,weather_uv,2.55,41.7798,-71.4373
-2026-12-05,US,weather_uv,2.55,41.7001,-71.4162
-2026-12-05,US,weather_uv,2.55,41.6604,-71.4559
-2026-12-05,US,weather_uv,3.65,34.8526,-82.394
-2026-12-05,US,weather_uv,3.95,32.7763,-79.9327
-2026-12-05,US,weather_uv,3.95,32.7941,-79.8626
-2026-12-05,US,weather_uv,3.45,34.0007,-81.0348
-2026-12-05,US,weather_uv,3.75,33.6891,-78.8867
-2026-12-05,US,weather_uv,0.25,43.55,-96.7003
-2026-12-05,US,weather_uv,2.05,44.0805,-103.231
-2026-12-05,US,weather_uv,0.35,43.3541,-96.892
-2026-12-05,US,weather_uv,0.2,44.0061,-97.114
-2026-12-05,US,weather_uv,1.0,45.4647,-98.4865
-2026-12-05,US,weather_uv,2.4,36.1659,-86.7844
-2026-12-05,US,weather_uv,3.3,35.9606,-83.9207
-2026-12-05,US,weather_uv,3.4,35.1495,-90.049
-2026-12-05,US,weather_uv,2.6,35.9251,-86.8689
-2026-12-05,US,weather_uv,3.15,35.0456,-85.3097
-2026-12-05,US,weather_uv,4.0,29.7633,-95.3633
-2026-12-05,US,weather_uv,4.0,30.2672,-97.7431
-2026-12-05,US,weather_uv,3.95,32.7831,-96.8067
-2026-12-05,US,weather_uv,2.15,29.4241,-98.4936
-2026-12-05,US,weather_uv,3.95,32.7254,-97.3208
-2026-12-05,US,weather_uv,1.95,40.7608,-111.8911
-2026-12-05,US,weather_uv,2.0,40.5622,-111.9297
-2026-12-05,US,weather_uv,1.95,40.6461,-111.498
-2026-12-05,US,weather_uv,2.0,40.5916,-111.8841
-2026-12-05,US,weather_uv,2.55,38.8048,-77.0469
-2026-12-05,US,weather_uv,2.6,38.881,-77.1043
-2026-12-05,US,weather_uv,3.25,36.8529,-75.978
-2026-12-05,US,weather_uv,3.1,37.5538,-77.4603
-2026-12-05,US,weather_uv,2.6,38.8462,-77.3064
-2026-12-05,US,weather_uv,0.3,44.4759,-73.2121
-2026-12-05,US,weather_uv,0.3,44.4906,-73.111
-2026-12-05,US,weather_uv,0.15,44.5939,-72.6165
-2026-12-05,US,weather_uv,0.3,44.467,-73.171
-2026-12-05,US,weather_uv,0.2,44.4653,-72.6846
-2026-12-05,US,weather_uv,1.5,47.6062,-122.3321
-2026-12-05,US,weather_uv,1.55,47.6104,-122.2007
-2026-12-05,US,weather_uv,1.65,45.6387,-122.6615
-2026-12-05,US,weather_uv,1.55,47.2529,-122.4443
-2026-12-05,US,weather_uv,0.55,43.0389,-87.9065
-2026-12-05,US,weather_uv,0.4,43.0731,-89.4012
-2026-12-05,US,weather_uv,0.55,43.0117,-88.2315
-2026-12-05,US,weather_uv,0.6,43.1133,-87.9001
-2026-12-05,US,weather_uv,1.2,44.2619,-88.4154
-2026-12-05,US,weather_uv,2.7,39.6295,-79.9559
-2026-12-05,US,weather_uv,2.7,38.4192,-82.4451
-2026-12-05,US,weather_uv,2.85,38.3498,-81.6326
-2026-12-05,US,weather_uv,2.4,40.064,-80.7209
-2026-12-05,US,weather_uv,2.7,38.4326,-82.0201
-2026-12-05,US,weather_uv,1.4,41.14,-104.8203
-2026-12-05,US,weather_uv,1.15,44.7972,-106.9562
-2026-12-05,US,weather_uv,1.3,41.5875,-109.2029
-2026-12-05,US,weather_uv,1.45,44.5263,-109.0565
-2026-12-05,US,weather_uv,2.3,42.8666,-106.3131
-2026-12-05,US,weather_uv,2.55,38.8951,-77.0364
-2026-12-05,US,weather_uv,0.85,47.6777,-116.7805
-2026-12-05,US,weather_uv,2.25,40.3144,-111.9849
-2026-12-05,US,weather_uv,1.35,47.6569,-117.425
-2026-12-05,US,weather_yesterday_rain,0.402,61.2181,-149.9003
-2026-12-05,US,weather_yesterday_rain,0.0,64.8378,-147.7164
-2026-12-05,US,weather_yesterday_rain,1.551,57.0532,-135.3309
-2026-12-05,US,weather_yesterday_rain,1.37,60.5432,-145.7587
-2026-12-05,US,weather_yesterday_rain,0.331,61.5809,-149.4415
-2026-12-05,US,weather_yesterday_rain,0.862,33.5207,-86.8025
-2026-12-05,US,weather_yesterday_rain,0.992,34.7304,-86.5859
-2026-12-05,US,weather_yesterday_rain,0.673,30.6944,-88.043
-2026-12-05,US,weather_yesterday_rain,0.768,34.6993,-86.7483
-2026-12-05,US,weather_yesterday_rain,0.37,30.523,-87.9033
-2026-12-05,US,weather_yesterday_rain,0.457,34.7465,-92.2896
-2026-12-05,US,weather_yesterday_rain,0.622,35.8423,-90.7043
-2026-12-05,US,weather_yesterday_rain,0.055,36.3728,-94.2088
-2026-12-05,US,weather_yesterday_rain,0.071,36.0626,-94.1574
-2026-12-05,US,weather_yesterday_rain,0.067,36.332,-94.1185
-2026-12-05,US,weather_yesterday_rain,0.177,33.4484,-112.074
-2026-12-05,US,weather_yesterday_rain,0.02,32.2217,-110.9265
-2026-12-05,US,weather_yesterday_rain,0.256,33.5092,-111.899
-2026-12-05,US,weather_yesterday_rain,0.11,33.3528,-111.789
-2026-12-05,US,weather_yesterday_rain,0.161,33.4223,-111.8226
-2026-12-05,US,weather_yesterday_rain,0.071,34.0522,-118.2437
-2026-12-05,US,weather_yesterday_rain,0.008,37.7749,-122.4194
-2026-12-05,US,weather_yesterday_rain,0.122,32.7157,-117.1647
-2026-12-05,US,weather_yesterday_rain,0.067,37.3394,-121.895
-2026-12-05,US,weather_yesterday_rain,0.0,37.8044,-122.2708
-2026-12-05,US,weather_yesterday_rain,0.0,39.7392,-104.9847
-2026-12-05,US,weather_yesterday_rain,0.0,38.8339,-104.8214
-2026-12-05,US,weather_yesterday_rain,0.0,39.6133,-105.0166
-2026-12-05,US,weather_yesterday_rain,0.0,39.7294,-104.8319
-2026-12-05,US,weather_yesterday_rain,0.0,40.5853,-105.0844
-2026-12-05,US,weather_yesterday_rain,0.0,41.1176,-73.4079
-2026-12-05,US,weather_yesterday_rain,0.0,41.0265,-73.6285
-2026-12-05,US,weather_yesterday_rain,0.0,41.0534,-73.5387
-2026-12-05,US,weather_yesterday_rain,0.0,41.1412,-73.2637
-2026-12-05,US,weather_yesterday_rain,0.0,41.1468,-73.4948
-2026-12-05,US,weather_yesterday_rain,0.0,39.746,-75.5466
-2026-12-05,US,weather_yesterday_rain,0.0,39.6595,-75.5636
-2026-12-05,US,weather_yesterday_rain,0.0,38.7746,-75.1393
-2026-12-05,US,weather_yesterday_rain,0.0,39.6837,-75.7497
-2026-12-05,US,weather_yesterday_rain,0.0,39.4496,-75.7163
-2026-12-05,US,weather_yesterday_rain,0.138,25.7743,-80.1937
-2026-12-05,US,weather_yesterday_rain,0.106,28.5383,-81.3792
-2026-12-05,US,weather_yesterday_rain,0.051,26.1423,-81.796
-2026-12-05,US,weather_yesterday_rain,0.039,27.9475,-82.4584
-2026-12-05,US,weather_yesterday_rain,0.094,26.3587,-80.0831
-2026-12-05,US,weather_yesterday_rain,0.579,33.749,-84.388
-2026-12-05,US,weather_yesterday_rain,0.512,33.9526,-84.5499
-2026-12-05,US,weather_yesterday_rain,0.051,32.0835,-81.0998
-2026-12-05,US,weather_yesterday_rain,0.701,34.0754,-84.2941
-2026-12-05,US,weather_yesterday_rain,0.783,33.7748,-84.2963
-2026-12-05,US,weather_yesterday_rain,0.13,21.3069,-157.8583
-2026-12-05,US,weather_yesterday_rain,0.063,21.4504,-158.015
-2026-12-05,US,weather_yesterday_rain,0.028,21.3156,-158.0072
-2026-12-05,US,weather_yesterday_rain,0.248,21.4024,-157.7405
-2026-12-05,US,weather_yesterday_rain,0.248,21.3999,-157.7989
-2026-12-05,US,weather_yesterday_rain,0.709,42.0083,-91.6441
-2026-12-05,US,weather_yesterday_rain,0.732,41.6611,-91.5302
-2026-12-05,US,weather_yesterday_rain,0.63,41.6005,-93.6091
-2026-12-05,US,weather_yesterday_rain,0.799,42.0347,-93.6199
-2026-12-05,US,weather_yesterday_rain,0.665,41.5772,-93.7113
-2026-12-05,US,weather_yesterday_rain,0.346,43.6135,-116.2035
-2026-12-05,US,weather_yesterday_rain,0.22,43.6121,-116.3915
-2026-12-05,US,weather_yesterday_rain,0.244,43.6954,-116.354
-2026-12-05,US,weather_yesterday_rain,0.24,43.4918,-116.4201
-2026-12-05,US,weather_yesterday_rain,0.39,41.85,-87.65
-2026-12-05,US,weather_yesterday_rain,0.437,41.7859,-88.1473
-2026-12-05,US,weather_yesterday_rain,0.406,42.0411,-87.6901
-2026-12-05,US,weather_yesterday_rain,0.406,42.0722,-87.7228
-2026-12-05,US,weather_yesterday_rain,0.449,41.8089,-88.0112
-2026-12-05,US,weather_yesterday_rain,0.693,39.7684,-86.158
-2026-12-05,US,weather_yesterday_rain,0.697,39.9784,-86.118
-2026-12-05,US,weather_yesterday_rain,0.5,41.1306,-85.1289
-2026-12-05,US,weather_yesterday_rain,0.677,39.1653,-86.5264
-2026-12-05,US,weather_yesterday_rain,0.366,40.4259,-86.9081
-2026-12-05,US,weather_yesterday_rain,0.059,37.6922,-97.3375
-2026-12-05,US,weather_yesterday_rain,0.13,38.9822,-94.6708
-2026-12-05,US,weather_yesterday_rain,0.122,38.8814,-94.8191
-2026-12-05,US,weather_yesterday_rain,0.11,38.9717,-95.2352
-2026-12-05,US,weather_yesterday_rain,0.114,38.9667,-94.6169
-2026-12-05,US,weather_yesterday_rain,1.173,38.2542,-85.7594
-2026-12-05,US,weather_yesterday_rain,0.783,37.9887,-84.4777
-2026-12-05,US,weather_yesterday_rain,1.374,36.9903,-86.4436
-2026-12-05,US,weather_yesterday_rain,1.283,37.0834,-88.6
-2026-12-05,US,weather_yesterday_rain,0.173,36.6084,-83.7166
-2026-12-05,US,weather_yesterday_rain,0.248,30.4433,-91.1875
-2026-12-05,US,weather_yesterday_rain,0.287,29.9547,-90.0751
-2026-12-05,US,weather_yesterday_rain,0.102,30.2241,-92.0198
-2026-12-05,US,weather_yesterday_rain,1.744,32.5251,-93.7502
-2026-12-05,US,weather_yesterday_rain,0.287,29.9841,-90.1529
-2026-12-05,US,weather_yesterday_rain,0.0,42.5256,-71.0953
-2026-12-05,US,weather_yesterday_rain,0.0,42.3584,-71.0598
-2026-12-05,US,weather_yesterday_rain,0.0,42.3751,-71.1056
-2026-12-05,US,weather_yesterday_rain,0.0,41.8459,-71.0828
-2026-12-05,US,weather_yesterday_rain,0.0,42.3876,-71.0995
-2026-12-05,US,weather_yesterday_rain,0.047,39.2904,-76.6122
-2026-12-05,US,weather_yesterday_rain,0.102,38.9807,-77.1003
-2026-12-05,US,weather_yesterday_rain,0.102,38.9907,-77.0261
-2026-12-05,US,weather_yesterday_rain,0.102,39.084,-77.1528
-2026-12-05,US,weather_yesterday_rain,0.063,38.9786,-76.4918
-2026-12-05,US,weather_yesterday_rain,0.0,43.6574,-70.2589
-2026-12-05,US,weather_yesterday_rain,0.0,43.5781,-70.3217
-2026-12-05,US,weather_yesterday_rain,0.0,43.7295,-70.242
-2026-12-05,US,weather_yesterday_rain,0.0,44.7988,-68.7726
-2026-12-05,US,weather_yesterday_rain,0.0,43.1531,-70.8001
-2026-12-05,US,weather_yesterday_rain,0.307,42.2776,-83.7409
-2026-12-05,US,weather_yesterday_rain,0.319,42.9634,-85.6681
-2026-12-05,US,weather_yesterday_rain,0.331,42.5836,-83.2455
-2026-12-05,US,weather_yesterday_rain,0.339,42.3714,-83.4702
-2026-12-05,US,weather_yesterday_rain,0.437,42.7009,-82.9591
-2026-12-05,US,weather_yesterday_rain,0.811,44.98,-93.2638
-2026-12-05,US,weather_yesterday_rain,0.815,44.9444,-93.0933
-2026-12-05,US,weather_yesterday_rain,0.764,45.0105,-93.4555
-2026-12-05,US,weather_yesterday_rain,0.906,44.9133,-93.5033
-2026-12-05,US,weather_yesterday_rain,0.906,44.8547,-93.4708
-2026-12-05,US,weather_yesterday_rain,0.291,38.6517,-90.2053
-2026-12-05,US,weather_yesterday_rain,0.087,39.0997,-94.5786
-2026-12-05,US,weather_yesterday_rain,0.406,38.6631,-90.5771
-2026-12-05,US,weather_yesterday_rain,0.354,38.7839,-90.4812
-2026-12-05,US,weather_yesterday_rain,0.165,37.2153,-93.2982
-2026-12-05,US,weather_yesterday_rain,0.669,32.4618,-90.1154
-2026-12-05,US,weather_yesterday_rain,1.988,30.3674,-89.0928
-2026-12-05,US,weather_yesterday_rain,0.591,31.3271,-89.2903
-2026-12-05,US,weather_yesterday_rain,0.614,32.2988,-90.1848
-2026-12-05,US,weather_yesterday_rain,1.059,34.989,-90.0126
-2026-12-05,US,weather_yesterday_rain,0.079,45.6797,-111.0386
-2026-12-05,US,weather_yesterday_rain,0.0,45.7833,-108.5007
-2026-12-05,US,weather_yesterday_rain,0.098,47.5002,-111.3008
-2026-12-05,US,weather_yesterday_rain,0.055,46.8721,-113.994
-2026-12-05,US,weather_yesterday_rain,0.091,48.1958,-114.3129
-2026-12-05,US,weather_yesterday_rain,0.055,35.2271,-80.8431
-2026-12-05,US,weather_yesterday_rain,0.0,35.7721,-78.6386
-2026-12-05,US,weather_yesterday_rain,0.004,35.994,-78.8986
-2026-12-05,US,weather_yesterday_rain,0.059,34.2356,-77.946
-2026-12-05,US,weather_yesterday_rain,0.031,35.9132,-79.0558
-2026-12-05,US,weather_yesterday_rain,0.0,46.8772,-96.7898
-2026-12-05,US,weather_yesterday_rain,0.0,46.875,-96.9004
-2026-12-05,US,weather_yesterday_rain,0.0,46.8083,-100.7837
-2026-12-05,US,weather_yesterday_rain,0.0,46.8792,-102.7896
-2026-12-05,US,weather_yesterday_rain,0.0,47.9253,-97.0328
-2026-12-05,US,weather_yesterday_rain,0.051,41.2563,-95.9404
-2026-12-05,US,weather_yesterday_rain,0.083,40.8,-96.667
-2026-12-05,US,weather_yesterday_rain,0.071,41.345,-96.256
-2026-12-05,US,weather_yesterday_rain,0.039,41.1367,-95.8908
-2026-12-05,US,weather_yesterday_rain,0.047,41.1544,-96.0422
-2026-12-05,US,weather_yesterday_rain,0.0,42.9956,-71.4548
-2026-12-05,US,weather_yesterday_rain,0.0,42.7654,-71.4676
-2026-12-05,US,weather_yesterday_rain,0.0,42.9376,-70.8389
-2026-12-05,US,weather_yesterday_rain,0.0,43.077,-70.7577
-2026-12-05,US,weather_yesterday_rain,0.0,42.9815,-70.9478
-2026-12-05,US,weather_yesterday_rain,0.0,40.7282,-74.0776
-2026-12-05,US,weather_yesterday_rain,0.0,40.744,-74.0324
-2026-12-05,US,weather_yesterday_rain,0.0,40.7968,-74.4815
-2026-12-05,US,weather_yesterday_rain,0.0,40.659,-74.3474
-2026-12-05,US,weather_yesterday_rain,0.0,40.3487,-74.659
-2026-12-05,US,weather_yesterday_rain,0.0,35.0845,-106.6511
-2026-12-05,US,weather_yesterday_rain,0.0,35.687,-105.9378
-2026-12-05,US,weather_yesterday_rain,0.0,32.3123,-106.7783
-2026-12-05,US,weather_yesterday_rain,0.0,35.0809,-106.3881
-2026-12-05,US,weather_yesterday_rain,0.0,35.8881,-106.307
-2026-12-05,US,weather_yesterday_rain,0.102,36.0397,-114.9819
-2026-12-05,US,weather_yesterday_rain,0.02,36.175,-115.1372
-2026-12-05,US,weather_yesterday_rain,0.118,39.5296,-119.8138
-2026-12-05,US,weather_yesterday_rain,0.083,39.1638,-119.7674
-2026-12-05,US,weather_yesterday_rain,0.02,36.1989,-115.1175
-2026-12-05,US,weather_yesterday_rain,0.0,40.7143,-74.006
-2026-12-05,US,weather_yesterday_rain,0.0,40.6501,-73.9496
-2026-12-05,US,weather_yesterday_rain,0.0,40.8499,-73.8664
-2026-12-05,US,weather_yesterday_rain,0.0,40.5623,-74.1399
-2026-12-05,US,weather_yesterday_rain,0.0,40.7721,-73.9301
-2026-12-05,US,weather_yesterday_rain,1.067,39.1271,-84.5144
-2026-12-05,US,weather_yesterday_rain,0.669,39.9612,-82.9988
-2026-12-05,US,weather_yesterday_rain,0.449,39.7589,-84.1916
-2026-12-05,US,weather_yesterday_rain,0.457,40.0992,-83.1141
-2026-12-05,US,weather_yesterday_rain,0.122,41.4995,-81.6954
-2026-12-05,US,weather_yesterday_rain,0.0,35.6528,-97.4781
-2026-12-05,US,weather_yesterday_rain,0.0,36.154,-95.9928
-2026-12-05,US,weather_yesterday_rain,0.0,35.4676,-97.5164
-2026-12-05,US,weather_yesterday_rain,0.0,35.2226,-97.4395
-2026-12-05,US,weather_yesterday_rain,0.0,36.0526,-95.7908
-2026-12-05,US,weather_yesterday_rain,0.0,45.5234,-122.6762
-2026-12-05,US,weather_yesterday_rain,0.0,45.4207,-122.6706
-2026-12-05,US,weather_yesterday_rain,0.004,45.4871,-122.8037
-2026-12-05,US,weather_yesterday_rain,0.02,44.0521,-123.0867
-2026-12-05,US,weather_yesterday_rain,0.0,44.9429,-123.0351
-2026-12-05,US,weather_yesterday_rain,0.0,39.9524,-75.1636
-2026-12-05,US,weather_yesterday_rain,0.106,40.4406,-79.9959
-2026-12-05,US,weather_yesterday_rain,0.024,40.0379,-76.3055
-2026-12-05,US,weather_yesterday_rain,0.0,39.961,-75.608
-2026-12-05,US,weather_yesterday_rain,0.0,40.3101,-75.1299
-2026-12-05,US,weather_yesterday_rain,0.0,41.824,-71.4128
-2026-12-05,US,weather_yesterday_rain,0.0,41.7407,-71.3087
-2026-12-05,US,weather_yesterday_rain,0.0,41.7798,-71.4373
-2026-12-05,US,weather_yesterday_rain,0.0,41.7001,-71.4162
-2026-12-05,US,weather_yesterday_rain,0.0,41.6604,-71.4559
-2026-12-05,US,weather_yesterday_rain,0.508,34.8526,-82.394
-2026-12-05,US,weather_yesterday_rain,0.039,32.7763,-79.9327
-2026-12-05,US,weather_yesterday_rain,0.039,32.7941,-79.8626
-2026-12-05,US,weather_yesterday_rain,0.035,34.0007,-81.0348
-2026-12-05,US,weather_yesterday_rain,0.047,33.6891,-78.8867
-2026-12-05,US,weather_yesterday_rain,0.5,43.55,-96.7003
-2026-12-05,US,weather_yesterday_rain,0.0,44.0805,-103.231
-2026-12-05,US,weather_yesterday_rain,0.524,43.3541,-96.892
-2026-12-05,US,weather_yesterday_rain,0.831,44.0061,-97.114
-2026-12-05,US,weather_yesterday_rain,0.0,45.4647,-98.4865
-2026-12-05,US,weather_yesterday_rain,1.02,36.1659,-86.7844
-2026-12-05,US,weather_yesterday_rain,0.402,35.9606,-83.9207
-2026-12-05,US,weather_yesterday_rain,0.835,35.1495,-90.049
-2026-12-05,US,weather_yesterday_rain,1.299,35.9251,-86.8689
-2026-12-05,US,weather_yesterday_rain,0.594,35.0456,-85.3097
-2026-12-05,US,weather_yesterday_rain,0.283,29.7633,-95.3633
-2026-12-05,US,weather_yesterday_rain,0.0,30.2672,-97.7431
-2026-12-05,US,weather_yesterday_rain,0.0,32.7831,-96.8067
-2026-12-05,US,weather_yesterday_rain,0.0,29.4241,-98.4936
-2026-12-05,US,weather_yesterday_rain,0.0,32.7254,-97.3208
-2026-12-05,US,weather_yesterday_rain,0.248,40.7608,-111.8911
-2026-12-05,US,weather_yesterday_rain,0.421,40.5622,-111.9297
-2026-12-05,US,weather_yesterday_rain,1.012,40.6461,-111.498
-2026-12-05,US,weather_yesterday_rain,0.421,40.5916,-111.8841
-2026-12-05,US,weather_yesterday_rain,0.122,38.8048,-77.0469
-2026-12-05,US,weather_yesterday_rain,0.126,38.881,-77.1043
-2026-12-05,US,weather_yesterday_rain,0.035,36.8529,-75.978
-2026-12-05,US,weather_yesterday_rain,0.098,37.5538,-77.4603
-2026-12-05,US,weather_yesterday_rain,0.157,38.8462,-77.3064
-2026-12-05,US,weather_yesterday_rain,0.008,44.4759,-73.2121
-2026-12-05,US,weather_yesterday_rain,0.012,44.4906,-73.111
-2026-12-05,US,weather_yesterday_rain,0.02,44.5939,-72.6165
-2026-12-05,US,weather_yesterday_rain,0.008,44.467,-73.171
-2026-12-05,US,weather_yesterday_rain,0.012,44.4653,-72.6846
-2026-12-05,US,weather_yesterday_rain,0.047,47.6062,-122.3321
-2026-12-05,US,weather_yesterday_rain,0.071,47.6104,-122.2007
-2026-12-05,US,weather_yesterday_rain,0.0,45.6387,-122.6615
-2026-12-05,US,weather_yesterday_rain,0.008,47.2529,-122.4443
-2026-12-05,US,weather_yesterday_rain,0.374,43.0389,-87.9065
-2026-12-05,US,weather_yesterday_rain,0.516,43.0731,-89.4012
-2026-12-05,US,weather_yesterday_rain,0.354,43.0117,-88.2315
-2026-12-05,US,weather_yesterday_rain,0.374,43.1133,-87.9001
-2026-12-05,US,weather_yesterday_rain,0.283,44.2619,-88.4154
-2026-12-05,US,weather_yesterday_rain,0.311,39.6295,-79.9559
-2026-12-05,US,weather_yesterday_rain,0.402,38.4192,-82.4451
-2026-12-05,US,weather_yesterday_rain,0.134,38.3498,-81.6326
-2026-12-05,US,weather_yesterday_rain,0.134,40.064,-80.7209
-2026-12-05,US,weather_yesterday_rain,0.217,38.4326,-82.0201
-2026-12-05,US,weather_yesterday_rain,0.016,41.14,-104.8203
-2026-12-05,US,weather_yesterday_rain,0.0,44.7972,-106.9562
-2026-12-05,US,weather_yesterday_rain,0.063,41.5875,-109.2029
-2026-12-05,US,weather_yesterday_rain,0.028,44.5263,-109.0565
-2026-12-05,US,weather_yesterday_rain,0.008,42.8666,-106.3131
-2026-12-05,US,weather_yesterday_rain,0.126,38.8951,-77.0364
-2026-12-05,US,weather_yesterday_rain,0.118,47.6777,-116.7805
-2026-12-05,US,weather_yesterday_rain,0.346,40.3144,-111.9849
-2026-12-05,US,weather_yesterday_rain,0.102,47.6569,-117.425
+2026-12-05,US,sales_revenue,19078.65,,
+2026-12-05,US,sales_units,297.0,,
+2026-12-06,CAN,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,CAN,sales_revenue,66.87,,
+2026-12-06,CAN,sales_units,1.0,,
+2026-12-06,CAN,suggested_strategy,Baseline,51.0501,-114.0853
+2026-12-06,CAN,suggested_strategy,Baseline,53.5501,-113.4687
+2026-12-06,CAN,suggested_strategy,Baseline,53.6334,-113.6353
+2026-12-06,CAN,suggested_strategy,Baseline,52.8348,-110.8534
+2026-12-06,CAN,suggested_strategy,Baseline,54.7502,-113.5688
+2026-12-06,CAN,suggested_strategy,Baseline,49.2497,-123.1193
+2026-12-06,CAN,suggested_strategy,Baseline,48.4359,-123.3516
+2026-12-06,CAN,suggested_strategy,Baseline,49.1063,-122.8251
+2026-12-06,CAN,suggested_strategy,Baseline,49.2664,-122.9526
+2026-12-06,CAN,suggested_strategy,Baseline,49.3164,-123.0693
+2026-12-06,CAN,suggested_strategy,Baseline,49.8753,-97.409
+2026-12-06,CAN,suggested_strategy,Baseline,49.8844,-97.147
+2026-12-06,CAN,suggested_strategy,Baseline,49.8469,-99.9531
+2026-12-06,CAN,suggested_strategy,Baseline,49.5258,-96.6845
+2026-12-06,CAN,suggested_strategy,Baseline,55.7435,-97.8558
+2026-12-06,CAN,suggested_strategy,Baseline,46.0945,-64.7965
+2026-12-06,CAN,suggested_strategy,Scale Umbrellas,45.2708,-66.0562
+2026-12-06,CAN,suggested_strategy,Scale Umbrellas,45.9454,-66.6656
+2026-12-06,CAN,suggested_strategy,Baseline,46.0784,-64.6873
+2026-12-06,CAN,suggested_strategy,Baseline,47.029,-65.5019
+2026-12-06,CAN,suggested_strategy,Baseline,47.5649,-52.7093
+2026-12-06,CAN,suggested_strategy,Baseline,47.5166,-52.7814
+2026-12-06,CAN,suggested_strategy,Baseline,48.95,-57.952
+2026-12-06,CAN,suggested_strategy,Scale Umbrellas (Residual Demand),44.6427,-63.5769
+2026-12-06,CAN,suggested_strategy,Scale Umbrellas (Residual Demand),44.6713,-63.5772
+2026-12-06,CAN,suggested_strategy,Baseline,46.1351,-60.1831
+2026-12-06,CAN,suggested_strategy,Baseline,45.3668,-63.2654
+2026-12-06,CAN,suggested_strategy,Baseline,45.5834,-62.6486
+2026-12-06,CAN,suggested_strategy,Baseline,62.4541,-114.3725
+2026-12-06,CAN,suggested_strategy,Baseline,60.8156,-115.7999
+2026-12-06,CAN,suggested_strategy,Baseline,68.3617,-133.7282
+2026-12-06,CAN,suggested_strategy,Baseline,60.0044,-111.8887
+2026-12-06,CAN,suggested_strategy,Baseline,62.8025,-116.0464
+2026-12-06,CAN,suggested_strategy,Baseline,63.747,-68.5173
+2026-12-06,CAN,suggested_strategy,Baseline,62.8091,-92.0853
+2026-12-06,CAN,suggested_strategy,Baseline,61.1088,-94.0585
+2026-12-06,CAN,suggested_strategy,Baseline,64.3201,-96.0212
+2026-12-06,CAN,suggested_strategy,Baseline,69.1149,-105.0548
+2026-12-06,CAN,suggested_strategy,Baseline,43.7064,-79.3986
+2026-12-06,CAN,suggested_strategy,Baseline,45.4112,-75.6981
+2026-12-06,CAN,suggested_strategy,Baseline,44.2298,-76.481
+2026-12-06,CAN,suggested_strategy,Baseline,43.5459,-80.256
+2026-12-06,CAN,suggested_strategy,Baseline,43.8668,-79.2663
+2026-12-06,CAN,suggested_strategy,Baseline,46.2346,-63.1256
+2026-12-06,CAN,suggested_strategy,Baseline,46.3912,-63.7887
+2026-12-06,CAN,suggested_strategy,Baseline,46.2265,-63.2181
+2026-12-06,CAN,suggested_strategy,Baseline,46.1668,-62.6487
+2026-12-06,CAN,suggested_strategy,Baseline,45.5088,-73.5878
+2026-12-06,CAN,suggested_strategy,Baseline,45.4473,-73.7533
+2026-12-06,CAN,suggested_strategy,Baseline,45.6668,-73.8825
+2026-12-06,CAN,suggested_strategy,Baseline,45.4501,-73.4658
+2026-12-06,CAN,suggested_strategy,Baseline,45.4654,-73.6659
+2026-12-06,CAN,suggested_strategy,Baseline,52.1324,-106.6689
+2026-12-06,CAN,suggested_strategy,Baseline,49.8001,-104.1678
+2026-12-06,CAN,suggested_strategy,Baseline,50.4501,-104.6178
+2026-12-06,CAN,suggested_strategy,Baseline,53.2001,-105.7677
+2026-12-06,CAN,suggested_strategy,Baseline,50.4001,-105.5345
+2026-12-06,CAN,suggested_strategy,Baseline,60.7161,-135.0538
+2026-12-06,CAN,suggested_strategy,Baseline,64.0601,-139.4333
+2026-12-06,CAN,suggested_strategy,Baseline,60.0635,-128.7089
+2026-12-06,CAN,suggested_strategy,Baseline,60.7522,-137.5108
+2026-12-06,CAN,suggested_strategy,Baseline,63.5927,-135.8998
+2026-12-06,CAN,suggested_strategy,Baseline,48.9332,-55.6649
+2026-12-06,CAN,suggested_strategy,Baseline,47.5333,-52.9667
+2026-12-06,CAN,suggested_strategy,Baseline,46.2153,-63.0866
+2026-12-06,CAN,weather_rain,0.0,51.0501,-114.0853
+2026-12-06,CAN,weather_rain,0.0,53.5501,-113.4687
+2026-12-06,CAN,weather_rain,0.0,53.6334,-113.6353
+2026-12-06,CAN,weather_rain,0.0,52.8348,-110.8534
+2026-12-06,CAN,weather_rain,0.0,54.7502,-113.5688
+2026-12-06,CAN,weather_rain,0.016,49.2497,-123.1193
+2026-12-06,CAN,weather_rain,0.0,48.4359,-123.3516
+2026-12-06,CAN,weather_rain,0.059,49.1063,-122.8251
+2026-12-06,CAN,weather_rain,0.142,49.2664,-122.9526
+2026-12-06,CAN,weather_rain,0.047,49.3164,-123.0693
+2026-12-06,CAN,weather_rain,0.0,49.8753,-97.409
+2026-12-06,CAN,weather_rain,0.0,49.8844,-97.147
+2026-12-06,CAN,weather_rain,0.0,49.8469,-99.9531
+2026-12-06,CAN,weather_rain,0.0,49.5258,-96.6845
+2026-12-06,CAN,weather_rain,0.02,55.7435,-97.8558
+2026-12-06,CAN,weather_rain,0.031,46.0945,-64.7965
+2026-12-06,CAN,weather_rain,0.358,45.2708,-66.0562
+2026-12-06,CAN,weather_rain,0.354,45.9454,-66.6656
+2026-12-06,CAN,weather_rain,0.043,46.0784,-64.6873
+2026-12-06,CAN,weather_rain,0.157,47.029,-65.5019
+2026-12-06,CAN,weather_rain,0.059,47.5649,-52.7093
+2026-12-06,CAN,weather_rain,0.051,47.5166,-52.7814
+2026-12-06,CAN,weather_rain,0.0,48.95,-57.952
+2026-12-06,CAN,weather_rain,0.016,44.6427,-63.5769
+2026-12-06,CAN,weather_rain,0.0,44.6713,-63.5772
+2026-12-06,CAN,weather_rain,0.0,46.1351,-60.1831
+2026-12-06,CAN,weather_rain,0.0,45.3668,-63.2654
+2026-12-06,CAN,weather_rain,0.0,45.5834,-62.6486
+2026-12-06,CAN,weather_rain,0.165,62.4541,-114.3725
+2026-12-06,CAN,weather_rain,0.016,60.8156,-115.7999
+2026-12-06,CAN,weather_rain,0.0,68.3617,-133.7282
+2026-12-06,CAN,weather_rain,0.067,60.0044,-111.8887
+2026-12-06,CAN,weather_rain,0.114,62.8025,-116.0464
+2026-12-06,CAN,weather_rain,0.114,63.747,-68.5173
+2026-12-06,CAN,weather_rain,0.0,62.8091,-92.0853
+2026-12-06,CAN,weather_rain,0.0,61.1088,-94.0585
+2026-12-06,CAN,weather_rain,0.0,64.3201,-96.0212
+2026-12-06,CAN,weather_rain,0.0,69.1149,-105.0548
+2026-12-06,CAN,weather_rain,0.0,43.7064,-79.3986
+2026-12-06,CAN,weather_rain,0.0,45.4112,-75.6981
+2026-12-06,CAN,weather_rain,0.0,44.2298,-76.481
+2026-12-06,CAN,weather_rain,0.0,43.5459,-80.256
+2026-12-06,CAN,weather_rain,0.0,43.8668,-79.2663
+2026-12-06,CAN,weather_rain,0.0,46.2346,-63.1256
+2026-12-06,CAN,weather_rain,0.0,46.3912,-63.7887
+2026-12-06,CAN,weather_rain,0.0,46.2265,-63.2181
+2026-12-06,CAN,weather_rain,0.0,46.1668,-62.6487
+2026-12-06,CAN,weather_rain,0.0,45.5088,-73.5878
+2026-12-06,CAN,weather_rain,0.0,45.4473,-73.7533
+2026-12-06,CAN,weather_rain,0.0,45.6668,-73.8825
+2026-12-06,CAN,weather_rain,0.0,45.4501,-73.4658
+2026-12-06,CAN,weather_rain,0.0,45.4654,-73.6659
+2026-12-06,CAN,weather_rain,0.0,52.1324,-106.6689
+2026-12-06,CAN,weather_rain,0.0,49.8001,-104.1678
+2026-12-06,CAN,weather_rain,0.0,50.4501,-104.6178
+2026-12-06,CAN,weather_rain,0.0,53.2001,-105.7677
+2026-12-06,CAN,weather_rain,0.0,50.4001,-105.5345
+2026-12-06,CAN,weather_rain,0.0,60.7161,-135.0538
+2026-12-06,CAN,weather_rain,0.0,64.0601,-139.4333
+2026-12-06,CAN,weather_rain,0.0,60.0635,-128.7089
+2026-12-06,CAN,weather_rain,0.0,60.7522,-137.5108
+2026-12-06,CAN,weather_rain,0.0,63.5927,-135.8998
+2026-12-06,CAN,weather_rain,0.0,48.9332,-55.6649
+2026-12-06,CAN,weather_rain,0.02,47.5333,-52.9667
+2026-12-06,CAN,weather_rain,0.0,46.2153,-63.0866
+2026-12-06,CAN,weather_uv,1.1,51.0501,-114.0853
+2026-12-06,CAN,weather_uv,1.0,53.5501,-113.4687
+2026-12-06,CAN,weather_uv,1.0,53.6334,-113.6353
+2026-12-06,CAN,weather_uv,1.1,52.8348,-110.8534
+2026-12-06,CAN,weather_uv,0.75,54.7502,-113.5688
+2026-12-06,CAN,weather_uv,0.6,49.2497,-123.1193
+2026-12-06,CAN,weather_uv,1.5,48.4359,-123.3516
+2026-12-06,CAN,weather_uv,1.0,49.1063,-122.8251
+2026-12-06,CAN,weather_uv,0.6,49.2664,-122.9526
+2026-12-06,CAN,weather_uv,0.6,49.3164,-123.0693
+2026-12-06,CAN,weather_uv,1.6,49.8753,-97.409
+2026-12-06,CAN,weather_uv,1.5,49.8844,-97.147
+2026-12-06,CAN,weather_uv,1.5,49.8469,-99.9531
+2026-12-06,CAN,weather_uv,1.6,49.5258,-96.6845
+2026-12-06,CAN,weather_uv,0.75,55.7435,-97.8558
+2026-12-06,CAN,weather_uv,1.95,46.0945,-64.7965
+2026-12-06,CAN,weather_uv,2.0,45.2708,-66.0562
+2026-12-06,CAN,weather_uv,1.85,45.9454,-66.6656
+2026-12-06,CAN,weather_uv,1.95,46.0784,-64.6873
+2026-12-06,CAN,weather_uv,0.0,47.029,-65.5019
+2026-12-06,CAN,weather_uv,0.0,47.5649,-52.7093
+2026-12-06,CAN,weather_uv,0.0,47.5166,-52.7814
+2026-12-06,CAN,weather_uv,0.0,48.95,-57.952
+2026-12-06,CAN,weather_uv,0.0,44.6427,-63.5769
+2026-12-06,CAN,weather_uv,0.0,44.6713,-63.5772
+2026-12-06,CAN,weather_uv,0.0,46.1351,-60.1831
+2026-12-06,CAN,weather_uv,0.0,45.3668,-63.2654
+2026-12-06,CAN,weather_uv,0.0,45.5834,-62.6486
+2026-12-06,CAN,weather_uv,0.0,62.4541,-114.3725
+2026-12-06,CAN,weather_uv,0.0,60.8156,-115.7999
+2026-12-06,CAN,weather_uv,0.0,68.3617,-133.7282
+2026-12-06,CAN,weather_uv,0.0,60.0044,-111.8887
+2026-12-06,CAN,weather_uv,0.0,62.8025,-116.0464
+2026-12-06,CAN,weather_uv,0.0,63.747,-68.5173
+2026-12-06,CAN,weather_uv,0.0,62.8091,-92.0853
+2026-12-06,CAN,weather_uv,0.0,61.1088,-94.0585
+2026-12-06,CAN,weather_uv,0.0,64.3201,-96.0212
+2026-12-06,CAN,weather_uv,0.0,69.1149,-105.0548
+2026-12-06,CAN,weather_uv,0.0,43.7064,-79.3986
+2026-12-06,CAN,weather_uv,0.0,45.4112,-75.6981
+2026-12-06,CAN,weather_uv,0.0,44.2298,-76.481
+2026-12-06,CAN,weather_uv,0.0,43.5459,-80.256
+2026-12-06,CAN,weather_uv,1.55,43.8668,-79.2663
+2026-12-06,CAN,weather_uv,0.0,46.2346,-63.1256
+2026-12-06,CAN,weather_uv,0.0,46.3912,-63.7887
+2026-12-06,CAN,weather_uv,0.0,46.2265,-63.2181
+2026-12-06,CAN,weather_uv,0.0,46.1668,-62.6487
+2026-12-06,CAN,weather_uv,0.0,45.5088,-73.5878
+2026-12-06,CAN,weather_uv,0.0,45.4473,-73.7533
+2026-12-06,CAN,weather_uv,0.0,45.6668,-73.8825
+2026-12-06,CAN,weather_uv,0.0,45.4501,-73.4658
+2026-12-06,CAN,weather_uv,0.0,45.4654,-73.6659
+2026-12-06,CAN,weather_uv,0.0,52.1324,-106.6689
+2026-12-06,CAN,weather_uv,0.0,49.8001,-104.1678
+2026-12-06,CAN,weather_uv,0.0,50.4501,-104.6178
+2026-12-06,CAN,weather_uv,0.0,53.2001,-105.7677
+2026-12-06,CAN,weather_uv,0.0,50.4001,-105.5345
+2026-12-06,CAN,weather_uv,0.35,60.7161,-135.0538
+2026-12-06,CAN,weather_uv,0.15,64.0601,-139.4333
+2026-12-06,CAN,weather_uv,0.35,60.0635,-128.7089
+2026-12-06,CAN,weather_uv,0.35,60.7522,-137.5108
+2026-12-06,CAN,weather_uv,0.15,63.5927,-135.8998
+2026-12-06,CAN,weather_uv,1.35,48.9332,-55.6649
+2026-12-06,CAN,weather_uv,0.9,47.5333,-52.9667
+2026-12-06,CAN,weather_uv,2.2,46.2153,-63.0866
+2026-12-06,CAN,weather_yesterday_rain,0.0,51.0501,-114.0853
+2026-12-06,CAN,weather_yesterday_rain,0.0,53.5501,-113.4687
+2026-12-06,CAN,weather_yesterday_rain,0.0,53.6334,-113.6353
+2026-12-06,CAN,weather_yesterday_rain,0.0,52.8348,-110.8534
+2026-12-06,CAN,weather_yesterday_rain,0.0,54.7502,-113.5688
+2026-12-06,CAN,weather_yesterday_rain,0.0,49.2497,-123.1193
+2026-12-06,CAN,weather_yesterday_rain,0.004,48.4359,-123.3516
+2026-12-06,CAN,weather_yesterday_rain,0.008,49.1063,-122.8251
+2026-12-06,CAN,weather_yesterday_rain,0.008,49.2664,-122.9526
+2026-12-06,CAN,weather_yesterday_rain,0.008,49.3164,-123.0693
+2026-12-06,CAN,weather_yesterday_rain,0.0,49.8753,-97.409
+2026-12-06,CAN,weather_yesterday_rain,0.0,49.8844,-97.147
+2026-12-06,CAN,weather_yesterday_rain,0.016,49.8469,-99.9531
+2026-12-06,CAN,weather_yesterday_rain,0.012,49.5258,-96.6845
+2026-12-06,CAN,weather_yesterday_rain,0.008,55.7435,-97.8558
+2026-12-06,CAN,weather_yesterday_rain,0.244,46.0945,-64.7965
+2026-12-06,CAN,weather_yesterday_rain,0.173,45.2708,-66.0562
+2026-12-06,CAN,weather_yesterday_rain,0.248,45.9454,-66.6656
+2026-12-06,CAN,weather_yesterday_rain,0.24,46.0784,-64.6873
+2026-12-06,CAN,weather_yesterday_rain,0.35,47.029,-65.5019
+2026-12-06,CAN,weather_yesterday_rain,0.138,47.5649,-52.7093
+2026-12-06,CAN,weather_yesterday_rain,0.13,47.5166,-52.7814
+2026-12-06,CAN,weather_yesterday_rain,0.004,48.95,-57.952
+2026-12-06,CAN,weather_yesterday_rain,0.571,44.6427,-63.5769
+2026-12-06,CAN,weather_yesterday_rain,0.575,44.6713,-63.5772
+2026-12-06,CAN,weather_yesterday_rain,0.004,46.1351,-60.1831
+2026-12-06,CAN,weather_yesterday_rain,0.299,45.3668,-63.2654
+2026-12-06,CAN,weather_yesterday_rain,0.165,45.5834,-62.6486
+2026-12-06,CAN,weather_yesterday_rain,0.0,62.4541,-114.3725
+2026-12-06,CAN,weather_yesterday_rain,0.0,60.8156,-115.7999
+2026-12-06,CAN,weather_yesterday_rain,0.0,68.3617,-133.7282
+2026-12-06,CAN,weather_yesterday_rain,0.0,60.0044,-111.8887
+2026-12-06,CAN,weather_yesterday_rain,0.0,62.8025,-116.0464
+2026-12-06,CAN,weather_yesterday_rain,0.094,63.747,-68.5173
+2026-12-06,CAN,weather_yesterday_rain,0.0,62.8091,-92.0853
+2026-12-06,CAN,weather_yesterday_rain,0.122,61.1088,-94.0585
+2026-12-06,CAN,weather_yesterday_rain,0.0,64.3201,-96.0212
+2026-12-06,CAN,weather_yesterday_rain,0.0,69.1149,-105.0548
+2026-12-06,CAN,weather_yesterday_rain,0.043,43.7064,-79.3986
+2026-12-06,CAN,weather_yesterday_rain,0.315,45.4112,-75.6981
+2026-12-06,CAN,weather_yesterday_rain,0.185,44.2298,-76.481
+2026-12-06,CAN,weather_yesterday_rain,0.059,43.5459,-80.256
+2026-12-06,CAN,weather_yesterday_rain,0.094,43.8668,-79.2663
+2026-12-06,CAN,weather_yesterday_rain,0.228,46.2346,-63.1256
+2026-12-06,CAN,weather_yesterday_rain,0.22,46.3912,-63.7887
+2026-12-06,CAN,weather_yesterday_rain,0.228,46.2265,-63.2181
+2026-12-06,CAN,weather_yesterday_rain,0.213,46.1668,-62.6487
+2026-12-06,CAN,weather_yesterday_rain,0.272,45.5088,-73.5878
+2026-12-06,CAN,weather_yesterday_rain,0.264,45.4473,-73.7533
+2026-12-06,CAN,weather_yesterday_rain,0.315,45.6668,-73.8825
+2026-12-06,CAN,weather_yesterday_rain,0.256,45.4501,-73.4658
+2026-12-06,CAN,weather_yesterday_rain,0.287,45.4654,-73.6659
+2026-12-06,CAN,weather_yesterday_rain,0.071,52.1324,-106.6689
+2026-12-06,CAN,weather_yesterday_rain,0.063,49.8001,-104.1678
+2026-12-06,CAN,weather_yesterday_rain,0.012,50.4501,-104.6178
+2026-12-06,CAN,weather_yesterday_rain,0.004,53.2001,-105.7677
+2026-12-06,CAN,weather_yesterday_rain,0.0,50.4001,-105.5345
+2026-12-06,CAN,weather_yesterday_rain,0.024,60.7161,-135.0538
+2026-12-06,CAN,weather_yesterday_rain,0.0,64.0601,-139.4333
+2026-12-06,CAN,weather_yesterday_rain,0.012,60.0635,-128.7089
+2026-12-06,CAN,weather_yesterday_rain,0.102,60.7522,-137.5108
+2026-12-06,CAN,weather_yesterday_rain,0.0,63.5927,-135.8998
+2026-12-06,CAN,weather_yesterday_rain,0.008,48.9332,-55.6649
+2026-12-06,CAN,weather_yesterday_rain,0.114,47.5333,-52.9667
+2026-12-06,CAN,weather_yesterday_rain,0.228,46.2153,-63.0866
+2026-12-06,UK,actual_action,Scale Umbrellas,,
+2026-12-06,UK,sales_revenue,77.93,,
+2026-12-06,UK,sales_units,1.0,,
+2026-12-06,UK,suggested_strategy,Baseline,51.5085,-0.1257
+2026-12-06,UK,suggested_strategy,Baseline,51.4552,-2.5966
+2026-12-06,UK,suggested_strategy,Baseline,53.383,-1.4659
+2026-12-06,UK,suggested_strategy,Baseline,51.558,-1.7812
+2026-12-06,UK,suggested_strategy,Baseline,52.4814,-1.8998
+2026-12-06,UK,suggested_strategy,Baseline,50.8284,-0.1395
+2026-12-06,UK,suggested_strategy,Baseline,50.8309,-0.1672
+2026-12-06,UK,suggested_strategy,Baseline,53.4809,-2.2374
+2026-12-06,UK,suggested_strategy,Baseline,55.8651,-4.2576
+2026-12-06,UK,suggested_strategy,Baseline,55.9521,-3.1965
+2026-12-06,UK,suggested_strategy,Scale Umbrellas,57.1437,-2.0981
+2026-12-06,UK,suggested_strategy,Baseline,56.0716,-3.4589
+2026-12-06,UK,suggested_strategy,Baseline,57.0755,-2.7802
+2026-12-06,UK,suggested_strategy,Baseline,55.8844,-3.3397
+2026-12-06,UK,suggested_strategy,Scale Umbrellas,57.0517,-2.4882
+2026-12-06,UK,suggested_strategy,Baseline,55.7992,-4.3929
+2026-12-06,UK,suggested_strategy,Baseline,51.48,-3.18
+2026-12-06,UK,suggested_strategy,Baseline,51.7144,-3.4492
+2026-12-06,UK,suggested_strategy,Baseline,51.8514,-4.8806
+2026-12-06,UK,suggested_strategy,Baseline,51.6545,-3.0228
+2026-12-06,UK,suggested_strategy,Baseline,52.4498,-3.54
+2026-12-06,UK,suggested_strategy,Baseline,51.7479,-3.3778
+2026-12-06,UK,suggested_strategy,Baseline,51.5924,-3.7802
+2026-12-06,UK,suggested_strategy,Baseline,54.1784,-6.3374
+2026-12-06,UK,suggested_strategy,Baseline,54.5968,-5.9254
+2026-12-06,UK,suggested_strategy,Baseline,54.4471,-6.387
+2026-12-06,UK,suggested_strategy,Baseline,54.3667,-6.0167
+2026-12-06,UK,suggested_strategy,Baseline,54.9981,-7.3093
+2026-12-06,UK,suggested_strategy,Baseline,54.5234,-6.0353
+2026-12-06,UK,suggested_strategy,Baseline,54.6608,-5.668
+2026-12-06,UK,suggested_strategy,Baseline,51.6214,-3.9436
+2026-12-06,UK,weather_rain,0.0,51.5085,-0.1257
+2026-12-06,UK,weather_rain,0.0,51.4552,-2.5966
+2026-12-06,UK,weather_rain,0.0,53.383,-1.4659
+2026-12-06,UK,weather_rain,0.0,51.558,-1.7812
+2026-12-06,UK,weather_rain,0.0,52.4814,-1.8998
+2026-12-06,UK,weather_rain,0.0,50.8284,-0.1395
+2026-12-06,UK,weather_rain,0.0,50.8309,-0.1672
+2026-12-06,UK,weather_rain,0.0,53.4809,-2.2374
+2026-12-06,UK,weather_rain,0.028,55.8651,-4.2576
+2026-12-06,UK,weather_rain,0.02,55.9521,-3.1965
+2026-12-06,UK,weather_rain,0.358,57.1437,-2.0981
+2026-12-06,UK,weather_rain,0.031,56.0716,-3.4589
+2026-12-06,UK,weather_rain,0.126,57.0755,-2.7802
+2026-12-06,UK,weather_rain,0.004,55.8844,-3.3397
+2026-12-06,UK,weather_rain,0.256,57.0517,-2.4882
+2026-12-06,UK,weather_rain,0.051,55.7992,-4.3929
+2026-12-06,UK,weather_rain,0.0,51.48,-3.18
+2026-12-06,UK,weather_rain,0.0,51.7144,-3.4492
+2026-12-06,UK,weather_rain,0.0,51.8514,-4.8806
+2026-12-06,UK,weather_rain,0.0,51.6545,-3.0228
+2026-12-06,UK,weather_rain,0.0,52.4498,-3.54
+2026-12-06,UK,weather_rain,0.0,51.7479,-3.3778
+2026-12-06,UK,weather_rain,0.0,51.5924,-3.7802
+2026-12-06,UK,weather_rain,0.0,54.1784,-6.3374
+2026-12-06,UK,weather_rain,0.0,54.5968,-5.9254
+2026-12-06,UK,weather_rain,0.0,54.4471,-6.387
+2026-12-06,UK,weather_rain,0.0,54.3667,-6.0167
+2026-12-06,UK,weather_rain,0.051,54.9981,-7.3093
+2026-12-06,UK,weather_rain,0.0,54.5234,-6.0353
+2026-12-06,UK,weather_rain,0.0,54.6608,-5.668
+2026-12-06,UK,weather_rain,0.0,51.6214,-3.9436
+2026-12-06,UK,weather_uv,0.15,51.5085,-0.1257
+2026-12-06,UK,weather_uv,0.15,51.4552,-2.5966
+2026-12-06,UK,weather_uv,0.0,53.383,-1.4659
+2026-12-06,UK,weather_uv,0.15,51.558,-1.7812
+2026-12-06,UK,weather_uv,0.15,52.4814,-1.8998
+2026-12-06,UK,weather_uv,0.2,50.8284,-0.1395
+2026-12-06,UK,weather_uv,0.0,50.8309,-0.1672
+2026-12-06,UK,weather_uv,0.15,53.4809,-2.2374
+2026-12-06,UK,weather_uv,0.15,55.8651,-4.2576
+2026-12-06,UK,weather_uv,0.0,55.9521,-3.1965
+2026-12-06,UK,weather_uv,0.0,57.1437,-2.0981
+2026-12-06,UK,weather_uv,0.15,56.0716,-3.4589
+2026-12-06,UK,weather_uv,0.15,57.0755,-2.7802
+2026-12-06,UK,weather_uv,0.15,55.8844,-3.3397
+2026-12-06,UK,weather_uv,0.15,57.0517,-2.4882
+2026-12-06,UK,weather_uv,0.15,55.7992,-4.3929
+2026-12-06,UK,weather_uv,0.15,51.48,-3.18
+2026-12-06,UK,weather_uv,0.15,51.7144,-3.4492
+2026-12-06,UK,weather_uv,0.15,51.8514,-4.8806
+2026-12-06,UK,weather_uv,0.15,51.6545,-3.0228
+2026-12-06,UK,weather_uv,0.15,52.4498,-3.54
+2026-12-06,UK,weather_uv,0.15,51.7479,-3.3778
+2026-12-06,UK,weather_uv,0.2,51.5924,-3.7802
+2026-12-06,UK,weather_uv,0.0,54.1784,-6.3374
+2026-12-06,UK,weather_uv,0.0,54.5968,-5.9254
+2026-12-06,UK,weather_uv,0.15,54.4471,-6.387
+2026-12-06,UK,weather_uv,0.0,54.3667,-6.0167
+2026-12-06,UK,weather_uv,0.15,54.9981,-7.3093
+2026-12-06,UK,weather_uv,0.0,54.5234,-6.0353
+2026-12-06,UK,weather_uv,0.0,54.6608,-5.668
+2026-12-06,UK,weather_uv,0.15,51.6214,-3.9436
+2026-12-06,UK,weather_yesterday_rain,0.0,51.5085,-0.1257
+2026-12-06,UK,weather_yesterday_rain,0.0,51.4552,-2.5966
+2026-12-06,UK,weather_yesterday_rain,0.0,53.383,-1.4659
+2026-12-06,UK,weather_yesterday_rain,0.0,51.558,-1.7812
+2026-12-06,UK,weather_yesterday_rain,0.0,52.4814,-1.8998
+2026-12-06,UK,weather_yesterday_rain,0.0,50.8284,-0.1395
+2026-12-06,UK,weather_yesterday_rain,0.0,50.8309,-0.1672
+2026-12-06,UK,weather_yesterday_rain,0.0,53.4809,-2.2374
+2026-12-06,UK,weather_yesterday_rain,0.067,55.8651,-4.2576
+2026-12-06,UK,weather_yesterday_rain,0.012,55.9521,-3.1965
+2026-12-06,UK,weather_yesterday_rain,0.028,57.1437,-2.0981
+2026-12-06,UK,weather_yesterday_rain,0.039,56.0716,-3.4589
+2026-12-06,UK,weather_yesterday_rain,0.067,57.0755,-2.7802
+2026-12-06,UK,weather_yesterday_rain,0.02,55.8844,-3.3397
+2026-12-06,UK,weather_yesterday_rain,0.071,57.0517,-2.4882
+2026-12-06,UK,weather_yesterday_rain,0.106,55.7992,-4.3929
+2026-12-06,UK,weather_yesterday_rain,0.016,51.48,-3.18
+2026-12-06,UK,weather_yesterday_rain,0.024,51.7144,-3.4492
+2026-12-06,UK,weather_yesterday_rain,0.012,51.8514,-4.8806
+2026-12-06,UK,weather_yesterday_rain,0.024,51.6545,-3.0228
+2026-12-06,UK,weather_yesterday_rain,0.0,52.4498,-3.54
+2026-12-06,UK,weather_yesterday_rain,0.024,51.7479,-3.3778
+2026-12-06,UK,weather_yesterday_rain,0.028,51.5924,-3.7802
+2026-12-06,UK,weather_yesterday_rain,0.079,54.1784,-6.3374
+2026-12-06,UK,weather_yesterday_rain,0.059,54.5968,-5.9254
+2026-12-06,UK,weather_yesterday_rain,0.063,54.4471,-6.387
+2026-12-06,UK,weather_yesterday_rain,0.055,54.3667,-6.0167
+2026-12-06,UK,weather_yesterday_rain,0.059,54.9981,-7.3093
+2026-12-06,UK,weather_yesterday_rain,0.071,54.5234,-6.0353
+2026-12-06,UK,weather_yesterday_rain,0.055,54.6608,-5.668
+2026-12-06,UK,weather_yesterday_rain,0.024,51.6214,-3.9436
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,actual_action,Scale Umbrellas (Residual Demand),,
+2026-12-06,US,sales_revenue,20682.410000000003,,
+2026-12-06,US,sales_units,288.0,,
+2026-12-06,US,suggested_strategy,Baseline,61.2181,-149.9003
+2026-12-06,US,suggested_strategy,Baseline,64.8378,-147.7164
+2026-12-06,US,suggested_strategy,Scale Umbrellas (Residual Demand),57.0532,-135.3309
+2026-12-06,US,suggested_strategy,Scale Umbrellas (Residual Demand),60.5432,-145.7587
+2026-12-06,US,suggested_strategy,Baseline,61.5809,-149.4415
+2026-12-06,US,suggested_strategy,Scale Umbrellas,33.5207,-86.8025
+2026-12-06,US,suggested_strategy,Scale Umbrellas,34.7304,-86.5859
+2026-12-06,US,suggested_strategy,Baseline,30.6944,-88.043
+2026-12-06,US,suggested_strategy,Scale Umbrellas,34.6993,-86.7483
+2026-12-06,US,suggested_strategy,Baseline,30.523,-87.9033
+2026-12-06,US,suggested_strategy,Scale Umbrellas (Residual Demand),34.7465,-92.2896
+2026-12-06,US,suggested_strategy,Baseline,35.8423,-90.7043
+2026-12-06,US,suggested_strategy,Baseline,36.3728,-94.2088
+2026-12-06,US,suggested_strategy,Baseline,36.0626,-94.1574
+2026-12-06,US,suggested_strategy,Baseline,36.332,-94.1185
+2026-12-06,US,suggested_strategy,Baseline,33.4484,-112.074
+2026-12-06,US,suggested_strategy,Baseline,32.2217,-110.9265
+2026-12-06,US,suggested_strategy,Baseline,33.5092,-111.899
+2026-12-06,US,suggested_strategy,Baseline,33.3528,-111.789
+2026-12-06,US,suggested_strategy,Baseline,33.4223,-111.8226
+2026-12-06,US,suggested_strategy,Baseline,34.0522,-118.2437
+2026-12-06,US,suggested_strategy,Baseline,37.7749,-122.4194
+2026-12-06,US,suggested_strategy,Baseline,32.7157,-117.1647
+2026-12-06,US,suggested_strategy,Baseline,37.3394,-121.895
+2026-12-06,US,suggested_strategy,Baseline,37.8044,-122.2708
+2026-12-06,US,suggested_strategy,Baseline,39.7392,-104.9847
+2026-12-06,US,suggested_strategy,Baseline,38.8339,-104.8214
+2026-12-06,US,suggested_strategy,Baseline,39.6133,-105.0166
+2026-12-06,US,suggested_strategy,Baseline,39.7294,-104.8319
+2026-12-06,US,suggested_strategy,Baseline,40.5853,-105.0844
+2026-12-06,US,suggested_strategy,Scale Umbrellas,41.1176,-73.4079
+2026-12-06,US,suggested_strategy,Scale Umbrellas,41.0265,-73.6285
+2026-12-06,US,suggested_strategy,Scale Umbrellas,41.0534,-73.5387
+2026-12-06,US,suggested_strategy,Scale Umbrellas,41.1412,-73.2637
+2026-12-06,US,suggested_strategy,Scale Umbrellas,41.1468,-73.4948
+2026-12-06,US,suggested_strategy,Scale Umbrellas (Residual Demand),39.746,-75.5466
+2026-12-06,US,suggested_strategy,Scale Umbrellas (Residual Demand),39.6595,-75.5636
+2026-12-06,US,suggested_strategy,Baseline,38.7746,-75.1393
+2026-12-06,US,suggested_strategy,Scale Umbrellas (Residual Demand),39.6837,-75.7497
+2026-12-06,US,suggested_strategy,Scale Umbrellas (Residual Demand),39.4496,-75.7163
+2026-12-06,US,suggested_strategy,Baseline,25.7743,-80.1937
+2026-12-06,US,suggested_strategy,Baseline,28.5383,-81.3792
+2026-12-06,US,suggested_strategy,Baseline,26.1423,-81.796
+2026-12-06,US,suggested_strategy,Baseline,27.9475,-82.4584
+2026-12-06,US,suggested_strategy,Baseline,26.3587,-80.0831
+2026-12-06,US,suggested_strategy,Baseline,33.749,-84.388
+2026-12-06,US,suggested_strategy,Scale Umbrellas,33.9526,-84.5499
+2026-12-06,US,suggested_strategy,Baseline,32.0835,-81.0998
+2026-12-06,US,suggested_strategy,Scale Umbrellas,34.0754,-84.2941
+2026-12-06,US,suggested_strategy,Baseline,33.7748,-84.2963
+2026-12-06,US,suggested_strategy,Baseline,21.3069,-157.8583
+2026-12-06,US,suggested_strategy,Baseline,21.4504,-158.015
+2026-12-06,US,suggested_strategy,Baseline,21.3156,-158.0072
+2026-12-06,US,suggested_strategy,Scale Umbrellas,21.4024,-157.7405
+2026-12-06,US,suggested_strategy,Scale Umbrellas,21.3999,-157.7989
+2026-12-06,US,suggested_strategy,Scale Umbrellas,42.0083,-91.6441
+2026-12-06,US,suggested_strategy,Scale Umbrellas,41.6611,-91.5302
+2026-12-06,US,suggested_strategy,Baseline,41.6005,-93.6091
+2026-12-06,US,suggested_strategy,Baseline,42.0347,-93.6199
+2026-12-06,US,suggested_strategy,Baseline,41.5772,-93.7113
+2026-12-06,US,suggested_strategy,Baseline,43.6135,-116.2035
+2026-12-06,US,suggested_strategy,Baseline,43.6121,-116.3915
+2026-12-06,US,suggested_strategy,Baseline,43.6954,-116.354
+2026-12-06,US,suggested_strategy,Baseline,43.4918,-116.4201
+2026-12-06,US,suggested_strategy,Scale Umbrellas,41.85,-87.65
+2026-12-06,US,suggested_strategy,Scale Umbrellas,41.7859,-88.1473
+2026-12-06,US,suggested_strategy,Scale Umbrellas,42.0411,-87.6901
+2026-12-06,US,suggested_strategy,Scale Umbrellas,42.0722,-87.7228
+2026-12-06,US,suggested_strategy,Scale Umbrellas,41.8089,-88.0112
+2026-12-06,US,suggested_strategy,Baseline,39.7684,-86.158
+2026-12-06,US,suggested_strategy,Baseline,39.9784,-86.118
+2026-12-06,US,suggested_strategy,Baseline,41.1306,-85.1289
+2026-12-06,US,suggested_strategy,Baseline,39.1653,-86.5264
+2026-12-06,US,suggested_strategy,Baseline,40.4259,-86.9081
+2026-12-06,US,suggested_strategy,Scale Umbrellas,37.6922,-97.3375
+2026-12-06,US,suggested_strategy,Scale Umbrellas,38.9822,-94.6708
+2026-12-06,US,suggested_strategy,Scale Umbrellas,38.8814,-94.8191
+2026-12-06,US,suggested_strategy,Baseline,38.9717,-95.2352
+2026-12-06,US,suggested_strategy,Scale Umbrellas,38.9667,-94.6169
+2026-12-06,US,suggested_strategy,Baseline,38.2542,-85.7594
+2026-12-06,US,suggested_strategy,Scale Umbrellas,37.9887,-84.4777
+2026-12-06,US,suggested_strategy,Scale Umbrellas,36.9903,-86.4436
+2026-12-06,US,suggested_strategy,Baseline,37.0834,-88.6
+2026-12-06,US,suggested_strategy,Scale Umbrellas,36.6084,-83.7166
+2026-12-06,US,suggested_strategy,Baseline,30.4433,-91.1875
+2026-12-06,US,suggested_strategy,Baseline,29.9547,-90.0751
+2026-12-06,US,suggested_strategy,Baseline,30.2241,-92.0198
+2026-12-06,US,suggested_strategy,Baseline,32.5251,-93.7502
+2026-12-06,US,suggested_strategy,Scale Umbrellas,29.9841,-90.1529
+2026-12-06,US,suggested_strategy,Scale Umbrellas,42.5256,-71.0953
+2026-12-06,US,suggested_strategy,Scale Umbrellas,42.3584,-71.0598
+2026-12-06,US,suggested_strategy,Scale Umbrellas,42.3751,-71.1056
+2026-12-06,US,suggested_strategy,Scale Umbrellas,41.8459,-71.0828
+2026-12-06,US,suggested_strategy,Scale Umbrellas,42.3876,-71.0995
+2026-12-06,US,suggested_strategy,Scale Umbrellas (Residual Demand),39.2904,-76.6122
+2026-12-06,US,suggested_strategy,Scale Umbrellas (Residual Demand),38.9807,-77.1003
+2026-12-06,US,suggested_strategy,Scale Umbrellas (Residual Demand),38.9907,-77.0261
+2026-12-06,US,suggested_strategy,Scale Umbrellas,39.084,-77.1528
+2026-12-06,US,suggested_strategy,Scale Umbrellas (Residual Demand),38.9786,-76.4918
+2026-12-06,US,suggested_strategy,Scale Umbrellas,43.6574,-70.2589
+2026-12-06,US,suggested_strategy,Scale Umbrellas,43.5781,-70.3217
+2026-12-06,US,suggested_strategy,Scale Umbrellas,43.7295,-70.242
+2026-12-06,US,suggested_strategy,Scale Umbrellas,44.7988,-68.7726
+2026-12-06,US,suggested_strategy,Scale Umbrellas,43.1531,-70.8001
+2026-12-06,US,suggested_strategy,Scale Umbrellas,42.2776,-83.7409
+2026-12-06,US,suggested_strategy,Scale Umbrellas,42.9634,-85.6681
+2026-12-06,US,suggested_strategy,Scale Umbrellas,42.5836,-83.2455
+2026-12-06,US,suggested_strategy,Scale Umbrellas,42.3714,-83.4702
+2026-12-06,US,suggested_strategy,Scale Umbrellas,42.7009,-82.9591
+2026-12-06,US,suggested_strategy,Baseline,44.98,-93.2638
+2026-12-06,US,suggested_strategy,Baseline,44.9444,-93.0933
+2026-12-06,US,suggested_strategy,Baseline,45.0105,-93.4555
+2026-12-06,US,suggested_strategy,Baseline,44.9133,-93.5033
+2026-12-06,US,suggested_strategy,Baseline,44.8547,-93.4708
+2026-12-06,US,suggested_strategy,Baseline,38.6517,-90.2053
+2026-12-06,US,suggested_strategy,Baseline,39.0997,-94.5786
+2026-12-06,US,suggested_strategy,Baseline,38.6631,-90.5771
+2026-12-06,US,suggested_strategy,Baseline,38.7839,-90.4812
+2026-12-06,US,suggested_strategy,Scale Umbrellas,37.2153,-93.2982
+2026-12-06,US,suggested_strategy,Scale Umbrellas,32.4618,-90.1154
+2026-12-06,US,suggested_strategy,Baseline,30.3674,-89.0928
+2026-12-06,US,suggested_strategy,Baseline,31.3271,-89.2903
+2026-12-06,US,suggested_strategy,Scale Umbrellas,32.2988,-90.1848
+2026-12-06,US,suggested_strategy,Baseline,34.989,-90.0126
+2026-12-06,US,suggested_strategy,Baseline,45.6797,-111.0386
+2026-12-06,US,suggested_strategy,Baseline,45.7833,-108.5007
+2026-12-06,US,suggested_strategy,Baseline,47.5002,-111.3008
+2026-12-06,US,suggested_strategy,Baseline,46.8721,-113.994
+2026-12-06,US,suggested_strategy,Baseline,48.1958,-114.3129
+2026-12-06,US,suggested_strategy,Scale Umbrellas (Residual Demand),35.2271,-80.8431
+2026-12-06,US,suggested_strategy,Baseline,35.7721,-78.6386
+2026-12-06,US,suggested_strategy,Scale Umbrellas (Residual Demand),35.994,-78.8986
+2026-12-06,US,suggested_strategy,Scale Umbrellas,34.2356,-77.946
+2026-12-06,US,suggested_strategy,Scale Umbrellas (Residual Demand),35.9132,-79.0558
+2026-12-06,US,suggested_strategy,Baseline,46.8772,-96.7898
+2026-12-06,US,suggested_strategy,Baseline,46.875,-96.9004
+2026-12-06,US,suggested_strategy,Baseline,46.8083,-100.7837
+2026-12-06,US,suggested_strategy,Baseline,46.8792,-102.7896
+2026-12-06,US,suggested_strategy,Baseline,47.9253,-97.0328
+2026-12-06,US,suggested_strategy,Baseline,41.2563,-95.9404
+2026-12-06,US,suggested_strategy,Baseline,40.8,-96.667
+2026-12-06,US,suggested_strategy,Baseline,41.345,-96.256
+2026-12-06,US,suggested_strategy,Baseline,41.1367,-95.8908
+2026-12-06,US,suggested_strategy,Baseline,41.1544,-96.0422
+2026-12-06,US,suggested_strategy,Scale Umbrellas,42.9956,-71.4548
+2026-12-06,US,suggested_strategy,Scale Umbrellas,42.7654,-71.4676
+2026-12-06,US,suggested_strategy,Scale Umbrellas,42.9376,-70.8389
+2026-12-06,US,suggested_strategy,Scale Umbrellas,43.077,-70.7577
+2026-12-06,US,suggested_strategy,Scale Umbrellas,42.9815,-70.9478
+2026-12-06,US,suggested_strategy,Scale Umbrellas,40.7282,-74.0776
+2026-12-06,US,suggested_strategy,Scale Umbrellas,40.744,-74.0324
+2026-12-06,US,suggested_strategy,Scale Umbrellas,40.7968,-74.4815
+2026-12-06,US,suggested_strategy,Scale Umbrellas,40.659,-74.3474
+2026-12-06,US,suggested_strategy,Scale Umbrellas,40.3487,-74.659
+2026-12-06,US,suggested_strategy,Baseline,35.0845,-106.6511
+2026-12-06,US,suggested_strategy,Baseline,35.687,-105.9378
+2026-12-06,US,suggested_strategy,Baseline,32.3123,-106.7783
+2026-12-06,US,suggested_strategy,Baseline,35.0809,-106.3881
+2026-12-06,US,suggested_strategy,Baseline,35.8881,-106.307
+2026-12-06,US,suggested_strategy,Baseline,36.0397,-114.9819
+2026-12-06,US,suggested_strategy,Baseline,36.175,-115.1372
+2026-12-06,US,suggested_strategy,Baseline,39.5296,-119.8138
+2026-12-06,US,suggested_strategy,Baseline,39.1638,-119.7674
+2026-12-06,US,suggested_strategy,Baseline,36.1989,-115.1175
+2026-12-06,US,suggested_strategy,Scale Umbrellas,40.7143,-74.006
+2026-12-06,US,suggested_strategy,Scale Umbrellas,40.6501,-73.9496
+2026-12-06,US,suggested_strategy,Scale Umbrellas,40.8499,-73.8664
+2026-12-06,US,suggested_strategy,Scale Umbrellas,40.5623,-74.1399
+2026-12-06,US,suggested_strategy,Scale Umbrellas,40.7721,-73.9301
+2026-12-06,US,suggested_strategy,Scale Umbrellas,39.1271,-84.5144
+2026-12-06,US,suggested_strategy,Scale Umbrellas,39.9612,-82.9988
+2026-12-06,US,suggested_strategy,Scale Umbrellas,39.7589,-84.1916
+2026-12-06,US,suggested_strategy,Scale Umbrellas,40.0992,-83.1141
+2026-12-06,US,suggested_strategy,Scale Umbrellas,41.4995,-81.6954
+2026-12-06,US,suggested_strategy,Baseline,35.6528,-97.4781
+2026-12-06,US,suggested_strategy,Scale Umbrellas (Residual Demand),36.154,-95.9928
+2026-12-06,US,suggested_strategy,Baseline,35.4676,-97.5164
+2026-12-06,US,suggested_strategy,Baseline,35.2226,-97.4395
+2026-12-06,US,suggested_strategy,Baseline,36.0526,-95.7908
+2026-12-06,US,suggested_strategy,Baseline,45.5234,-122.6762
+2026-12-06,US,suggested_strategy,Baseline,45.4207,-122.6706
+2026-12-06,US,suggested_strategy,Baseline,45.4871,-122.8037
+2026-12-06,US,suggested_strategy,Baseline,44.0521,-123.0867
+2026-12-06,US,suggested_strategy,Baseline,44.9429,-123.0351
+2026-12-06,US,suggested_strategy,Scale Umbrellas (Residual Demand),39.9524,-75.1636
+2026-12-06,US,suggested_strategy,Scale Umbrellas,40.4406,-79.9959
+2026-12-06,US,suggested_strategy,Scale Umbrellas,40.0379,-76.3055
+2026-12-06,US,suggested_strategy,Scale Umbrellas,39.961,-75.608
+2026-12-06,US,suggested_strategy,Scale Umbrellas,40.3101,-75.1299
+2026-12-06,US,suggested_strategy,Scale Umbrellas,41.824,-71.4128
+2026-12-06,US,suggested_strategy,Scale Umbrellas,41.7407,-71.3087
+2026-12-06,US,suggested_strategy,Scale Umbrellas,41.7798,-71.4373
+2026-12-06,US,suggested_strategy,Scale Umbrellas,41.7001,-71.4162
+2026-12-06,US,suggested_strategy,Scale Umbrellas,41.6604,-71.4559
+2026-12-06,US,suggested_strategy,Baseline,34.8526,-82.394
+2026-12-06,US,suggested_strategy,Baseline,32.7763,-79.9327
+2026-12-06,US,suggested_strategy,Baseline,32.7941,-79.8626
+2026-12-06,US,suggested_strategy,Scale Umbrellas,34.0007,-81.0348
+2026-12-06,US,suggested_strategy,Baseline,33.6891,-78.8867
+2026-12-06,US,suggested_strategy,Baseline,43.55,-96.7003
+2026-12-06,US,suggested_strategy,Baseline,44.0805,-103.231
+2026-12-06,US,suggested_strategy,Baseline,43.3541,-96.892
+2026-12-06,US,suggested_strategy,Baseline,44.0061,-97.114
+2026-12-06,US,suggested_strategy,Baseline,45.4647,-98.4865
+2026-12-06,US,suggested_strategy,Baseline,36.1659,-86.7844
+2026-12-06,US,suggested_strategy,Scale Umbrellas,35.9606,-83.9207
+2026-12-06,US,suggested_strategy,Baseline,35.1495,-90.049
+2026-12-06,US,suggested_strategy,Scale Umbrellas,35.9251,-86.8689
+2026-12-06,US,suggested_strategy,Scale Umbrellas,35.0456,-85.3097
+2026-12-06,US,suggested_strategy,Scale Umbrellas (Residual Demand),29.7633,-95.3633
+2026-12-06,US,suggested_strategy,Baseline,30.2672,-97.7431
+2026-12-06,US,suggested_strategy,Baseline,32.7831,-96.8067
+2026-12-06,US,suggested_strategy,Baseline,29.4241,-98.4936
+2026-12-06,US,suggested_strategy,Baseline,32.7254,-97.3208
+2026-12-06,US,suggested_strategy,Scale Umbrellas (Residual Demand),40.7608,-111.8911
+2026-12-06,US,suggested_strategy,Baseline,40.5622,-111.9297
+2026-12-06,US,suggested_strategy,Baseline,40.6461,-111.498
+2026-12-06,US,suggested_strategy,Baseline,40.5916,-111.8841
+2026-12-06,US,suggested_strategy,Scale Umbrellas (Residual Demand),38.8048,-77.0469
+2026-12-06,US,suggested_strategy,Scale Umbrellas (Residual Demand),38.881,-77.1043
+2026-12-06,US,suggested_strategy,Scale Umbrellas (Residual Demand),36.8529,-75.978
+2026-12-06,US,suggested_strategy,Scale Umbrellas,37.5538,-77.4603
+2026-12-06,US,suggested_strategy,Scale Umbrellas,38.8462,-77.3064
+2026-12-06,US,suggested_strategy,Scale Umbrellas,44.4759,-73.2121
+2026-12-06,US,suggested_strategy,Scale Umbrellas,44.4906,-73.111
+2026-12-06,US,suggested_strategy,Scale Umbrellas,44.5939,-72.6165
+2026-12-06,US,suggested_strategy,Scale Umbrellas,44.467,-73.171
+2026-12-06,US,suggested_strategy,Scale Umbrellas,44.4653,-72.6846
+2026-12-06,US,suggested_strategy,Baseline,47.6062,-122.3321
+2026-12-06,US,suggested_strategy,Baseline,47.6104,-122.2007
+2026-12-06,US,suggested_strategy,Baseline,45.6387,-122.6615
+2026-12-06,US,suggested_strategy,Baseline,47.2529,-122.4443
+2026-12-06,US,suggested_strategy,Scale Umbrellas,43.0389,-87.9065
+2026-12-06,US,suggested_strategy,Scale Umbrellas,43.0731,-89.4012
+2026-12-06,US,suggested_strategy,Scale Umbrellas,43.0117,-88.2315
+2026-12-06,US,suggested_strategy,Scale Umbrellas,43.1133,-87.9001
+2026-12-06,US,suggested_strategy,Scale Umbrellas,44.2619,-88.4154
+2026-12-06,US,suggested_strategy,Scale Umbrellas (Residual Demand),39.6295,-79.9559
+2026-12-06,US,suggested_strategy,Scale Umbrellas,38.4192,-82.4451
+2026-12-06,US,suggested_strategy,Scale Umbrellas (Residual Demand),38.3498,-81.6326
+2026-12-06,US,suggested_strategy,Scale Umbrellas,40.064,-80.7209
+2026-12-06,US,suggested_strategy,Scale Umbrellas,38.4326,-82.0201
+2026-12-06,US,suggested_strategy,Baseline,41.14,-104.8203
+2026-12-06,US,suggested_strategy,Baseline,44.7972,-106.9562
+2026-12-06,US,suggested_strategy,Baseline,41.5875,-109.2029
+2026-12-06,US,suggested_strategy,Baseline,44.5263,-109.0565
+2026-12-06,US,suggested_strategy,Baseline,42.8666,-106.3131
+2026-12-06,US,suggested_strategy,Scale Umbrellas (Residual Demand),38.8951,-77.0364
+2026-12-06,US,suggested_strategy,Baseline,47.6777,-116.7805
+2026-12-06,US,suggested_strategy,Baseline,40.3144,-111.9849
+2026-12-06,US,suggested_strategy,Baseline,47.6569,-117.425
+2026-12-06,US,weather_rain,0.02,61.2181,-149.9003
+2026-12-06,US,weather_rain,0.0,64.8378,-147.7164
+2026-12-06,US,weather_rain,0.0,57.0532,-135.3309
+2026-12-06,US,weather_rain,0.618,60.5432,-145.7587
+2026-12-06,US,weather_rain,0.0,61.5809,-149.4415
+2026-12-06,US,weather_rain,1.74,33.5207,-86.8025
+2026-12-06,US,weather_rain,2.236,34.7304,-86.5859
+2026-12-06,US,weather_rain,0.016,30.6944,-88.043
+2026-12-06,US,weather_rain,1.146,34.6993,-86.7483
+2026-12-06,US,weather_rain,0.142,30.523,-87.9033
+2026-12-06,US,weather_rain,0.0,34.7465,-92.2896
+2026-12-06,US,weather_rain,0.0,35.8423,-90.7043
+2026-12-06,US,weather_rain,0.0,36.3728,-94.2088
+2026-12-06,US,weather_rain,0.016,36.0626,-94.1574
+2026-12-06,US,weather_rain,0.031,36.332,-94.1185
+2026-12-06,US,weather_rain,0.0,33.4484,-112.074
+2026-12-06,US,weather_rain,0.0,32.2217,-110.9265
+2026-12-06,US,weather_rain,0.0,33.5092,-111.899
+2026-12-06,US,weather_rain,0.0,33.3528,-111.789
+2026-12-06,US,weather_rain,0.0,33.4223,-111.8226
+2026-12-06,US,weather_rain,0.0,34.0522,-118.2437
+2026-12-06,US,weather_rain,0.0,37.7749,-122.4194
+2026-12-06,US,weather_rain,0.0,32.7157,-117.1647
+2026-12-06,US,weather_rain,0.0,37.3394,-121.895
+2026-12-06,US,weather_rain,0.0,37.8044,-122.2708
+2026-12-06,US,weather_rain,0.0,39.7392,-104.9847
+2026-12-06,US,weather_rain,0.016,38.8339,-104.8214
+2026-12-06,US,weather_rain,0.028,39.6133,-105.0166
+2026-12-06,US,weather_rain,0.0,39.7294,-104.8319
+2026-12-06,US,weather_rain,0.0,40.5853,-105.0844
+2026-12-06,US,weather_rain,0.996,41.1176,-73.4079
+2026-12-06,US,weather_rain,1.276,41.0265,-73.6285
+2026-12-06,US,weather_rain,1.492,41.0534,-73.5387
+2026-12-06,US,weather_rain,0.886,41.1412,-73.2637
+2026-12-06,US,weather_rain,1.307,41.1468,-73.4948
+2026-12-06,US,weather_rain,0.469,39.746,-75.5466
+2026-12-06,US,weather_rain,0.402,39.6595,-75.5636
+2026-12-06,US,weather_rain,0.059,38.7746,-75.1393
+2026-12-06,US,weather_rain,0.327,39.6837,-75.7497
+2026-12-06,US,weather_rain,0.768,39.4496,-75.7163
+2026-12-06,US,weather_rain,0.0,25.7743,-80.1937
+2026-12-06,US,weather_rain,0.016,28.5383,-81.3792
+2026-12-06,US,weather_rain,0.0,26.1423,-81.796
+2026-12-06,US,weather_rain,0.0,27.9475,-82.4584
+2026-12-06,US,weather_rain,0.0,26.3587,-80.0831
+2026-12-06,US,weather_rain,0.0,33.749,-84.388
+2026-12-06,US,weather_rain,1.634,33.9526,-84.5499
+2026-12-06,US,weather_rain,0.0,32.0835,-81.0998
+2026-12-06,US,weather_rain,0.256,34.0754,-84.2941
+2026-12-06,US,weather_rain,0.059,33.7748,-84.2963
+2026-12-06,US,weather_rain,0.063,21.3069,-157.8583
+2026-12-06,US,weather_rain,0.079,21.4504,-158.015
+2026-12-06,US,weather_rain,0.004,21.3156,-158.0072
+2026-12-06,US,weather_rain,0.295,21.4024,-157.7405
+2026-12-06,US,weather_rain,0.295,21.3999,-157.7989
+2026-12-06,US,weather_rain,0.327,42.0083,-91.6441
+2026-12-06,US,weather_rain,0.327,41.6611,-91.5302
+2026-12-06,US,weather_rain,0.028,41.6005,-93.6091
+2026-12-06,US,weather_rain,0.0,42.0347,-93.6199
+2026-12-06,US,weather_rain,0.043,41.5772,-93.7113
+2026-12-06,US,weather_rain,0.0,43.6135,-116.2035
+2026-12-06,US,weather_rain,0.0,43.6121,-116.3915
+2026-12-06,US,weather_rain,0.0,43.6954,-116.354
+2026-12-06,US,weather_rain,0.0,43.4918,-116.4201
+2026-12-06,US,weather_rain,0.315,41.85,-87.65
+2026-12-06,US,weather_rain,0.248,41.7859,-88.1473
+2026-12-06,US,weather_rain,0.248,42.0411,-87.6901
+2026-12-06,US,weather_rain,0.22,42.0722,-87.7228
+2026-12-06,US,weather_rain,0.291,41.8089,-88.0112
+2026-12-06,US,weather_rain,0.106,39.7684,-86.158
+2026-12-06,US,weather_rain,0.157,39.9784,-86.118
+2026-12-06,US,weather_rain,0.059,41.1306,-85.1289
+2026-12-06,US,weather_rain,0.098,39.1653,-86.5264
+2026-12-06,US,weather_rain,0.016,40.4259,-86.9081
+2026-12-06,US,weather_rain,0.228,37.6922,-97.3375
+2026-12-06,US,weather_rain,0.26,38.9822,-94.6708
+2026-12-06,US,weather_rain,0.295,38.8814,-94.8191
+2026-12-06,US,weather_rain,0.146,38.9717,-95.2352
+2026-12-06,US,weather_rain,0.244,38.9667,-94.6169
+2026-12-06,US,weather_rain,0.114,38.2542,-85.7594
+2026-12-06,US,weather_rain,0.496,37.9887,-84.4777
+2026-12-06,US,weather_rain,0.437,36.9903,-86.4436
+2026-12-06,US,weather_rain,0.016,37.0834,-88.6
+2026-12-06,US,weather_rain,4.173,36.6084,-83.7166
+2026-12-06,US,weather_rain,0.0,30.4433,-91.1875
+2026-12-06,US,weather_rain,0.031,29.9547,-90.0751
+2026-12-06,US,weather_rain,0.0,30.2241,-92.0198
+2026-12-06,US,weather_rain,0.0,32.5251,-93.7502
+2026-12-06,US,weather_rain,0.756,29.9841,-90.1529
+2026-12-06,US,weather_rain,0.386,42.5256,-71.0953
+2026-12-06,US,weather_rain,1.091,42.3584,-71.0598
+2026-12-06,US,weather_rain,1.161,42.3751,-71.1056
+2026-12-06,US,weather_rain,0.469,41.8459,-71.0828
+2026-12-06,US,weather_rain,1.516,42.3876,-71.0995
+2026-12-06,US,weather_rain,2.339,39.2904,-76.6122
+2026-12-06,US,weather_rain,1.118,38.9807,-77.1003
+2026-12-06,US,weather_rain,1.079,38.9907,-77.0261
+2026-12-06,US,weather_rain,0.567,39.084,-77.1528
+2026-12-06,US,weather_rain,0.201,38.9786,-76.4918
+2026-12-06,US,weather_rain,1.319,43.6574,-70.2589
+2026-12-06,US,weather_rain,0.705,43.5781,-70.3217
+2026-12-06,US,weather_rain,0.768,43.7295,-70.242
+2026-12-06,US,weather_rain,1.051,44.7988,-68.7726
+2026-12-06,US,weather_rain,1.173,43.1531,-70.8001
+2026-12-06,US,weather_rain,0.697,42.2776,-83.7409
+2026-12-06,US,weather_rain,0.441,42.9634,-85.6681
+2026-12-06,US,weather_rain,0.343,42.5836,-83.2455
+2026-12-06,US,weather_rain,0.937,42.3714,-83.4702
+2026-12-06,US,weather_rain,0.429,42.7009,-82.9591
+2026-12-06,US,weather_rain,0.0,44.98,-93.2638
+2026-12-06,US,weather_rain,0.0,44.9444,-93.0933
+2026-12-06,US,weather_rain,0.0,45.0105,-93.4555
+2026-12-06,US,weather_rain,0.0,44.9133,-93.5033
+2026-12-06,US,weather_rain,0.0,44.8547,-93.4708
+2026-12-06,US,weather_rain,0.169,38.6517,-90.2053
+2026-12-06,US,weather_rain,0.13,39.0997,-94.5786
+2026-12-06,US,weather_rain,0.028,38.6631,-90.5771
+2026-12-06,US,weather_rain,0.0,38.7839,-90.4812
+2026-12-06,US,weather_rain,0.244,37.2153,-93.2982
+2026-12-06,US,weather_rain,1.374,32.4618,-90.1154
+2026-12-06,US,weather_rain,0.0,30.3674,-89.0928
+2026-12-06,US,weather_rain,0.059,31.3271,-89.2903
+2026-12-06,US,weather_rain,0.48,32.2988,-90.1848
+2026-12-06,US,weather_rain,0.0,34.989,-90.0126
+2026-12-06,US,weather_rain,0.0,45.6797,-111.0386
+2026-12-06,US,weather_rain,0.0,45.7833,-108.5007
+2026-12-06,US,weather_rain,0.0,47.5002,-111.3008
+2026-12-06,US,weather_rain,0.0,46.8721,-113.994
+2026-12-06,US,weather_rain,0.0,48.1958,-114.3129
+2026-12-06,US,weather_rain,0.075,35.2271,-80.8431
+2026-12-06,US,weather_rain,0.043,35.7721,-78.6386
+2026-12-06,US,weather_rain,0.118,35.994,-78.8986
+2026-12-06,US,weather_rain,0.638,34.2356,-77.946
+2026-12-06,US,weather_rain,0.055,35.9132,-79.0558
+2026-12-06,US,weather_rain,0.0,46.8772,-96.7898
+2026-12-06,US,weather_rain,0.0,46.875,-96.9004
+2026-12-06,US,weather_rain,0.0,46.8083,-100.7837
+2026-12-06,US,weather_rain,0.0,46.8792,-102.7896
+2026-12-06,US,weather_rain,0.0,47.9253,-97.0328
+2026-12-06,US,weather_rain,0.0,41.2563,-95.9404
+2026-12-06,US,weather_rain,0.0,40.8,-96.667
+2026-12-06,US,weather_rain,0.0,41.345,-96.256
+2026-12-06,US,weather_rain,0.0,41.1367,-95.8908
+2026-12-06,US,weather_rain,0.0,41.1544,-96.0422
+2026-12-06,US,weather_rain,1.26,42.9956,-71.4548
+2026-12-06,US,weather_rain,0.709,42.7654,-71.4676
+2026-12-06,US,weather_rain,0.882,42.9376,-70.8389
+2026-12-06,US,weather_rain,1.744,43.077,-70.7577
+2026-12-06,US,weather_rain,0.976,42.9815,-70.9478
+2026-12-06,US,weather_rain,1.193,40.7282,-74.0776
+2026-12-06,US,weather_rain,1.047,40.744,-74.0324
+2026-12-06,US,weather_rain,0.933,40.7968,-74.4815
+2026-12-06,US,weather_rain,1.295,40.659,-74.3474
+2026-12-06,US,weather_rain,0.441,40.3487,-74.659
+2026-12-06,US,weather_rain,0.0,35.0845,-106.6511
+2026-12-06,US,weather_rain,0.0,35.687,-105.9378
+2026-12-06,US,weather_rain,0.0,32.3123,-106.7783
+2026-12-06,US,weather_rain,0.0,35.0809,-106.3881
+2026-12-06,US,weather_rain,0.0,35.8881,-106.307
+2026-12-06,US,weather_rain,0.0,36.0397,-114.9819
+2026-12-06,US,weather_rain,0.0,36.175,-115.1372
+2026-12-06,US,weather_rain,0.0,39.5296,-119.8138
+2026-12-06,US,weather_rain,0.0,39.1638,-119.7674
+2026-12-06,US,weather_rain,0.0,36.1989,-115.1175
+2026-12-06,US,weather_rain,0.689,40.7143,-74.006
+2026-12-06,US,weather_rain,0.78,40.6501,-73.9496
+2026-12-06,US,weather_rain,0.614,40.8499,-73.8664
+2026-12-06,US,weather_rain,0.854,40.5623,-74.1399
+2026-12-06,US,weather_rain,1.402,40.7721,-73.9301
+2026-12-06,US,weather_rain,0.969,39.1271,-84.5144
+2026-12-06,US,weather_rain,1.642,39.9612,-82.9988
+2026-12-06,US,weather_rain,0.484,39.7589,-84.1916
+2026-12-06,US,weather_rain,0.661,40.0992,-83.1141
+2026-12-06,US,weather_rain,0.559,41.4995,-81.6954
+2026-12-06,US,weather_rain,0.0,35.6528,-97.4781
+2026-12-06,US,weather_rain,0.043,36.154,-95.9928
+2026-12-06,US,weather_rain,0.0,35.4676,-97.5164
+2026-12-06,US,weather_rain,0.0,35.2226,-97.4395
+2026-12-06,US,weather_rain,0.0,36.0526,-95.7908
+2026-12-06,US,weather_rain,0.0,45.5234,-122.6762
+2026-12-06,US,weather_rain,0.0,45.4207,-122.6706
+2026-12-06,US,weather_rain,0.0,45.4871,-122.8037
+2026-12-06,US,weather_rain,0.0,44.0521,-123.0867
+2026-12-06,US,weather_rain,0.0,44.9429,-123.0351
+2026-12-06,US,weather_rain,0.311,39.9524,-75.1636
+2026-12-06,US,weather_rain,1.067,40.4406,-79.9959
+2026-12-06,US,weather_rain,0.76,40.0379,-76.3055
+2026-12-06,US,weather_rain,0.827,39.961,-75.608
+2026-12-06,US,weather_rain,1.047,40.3101,-75.1299
+2026-12-06,US,weather_rain,1.244,41.824,-71.4128
+2026-12-06,US,weather_rain,0.472,41.7407,-71.3087
+2026-12-06,US,weather_rain,2.075,41.7798,-71.4373
+2026-12-06,US,weather_rain,0.673,41.7001,-71.4162
+2026-12-06,US,weather_rain,0.965,41.6604,-71.4559
+2026-12-06,US,weather_rain,0.157,34.8526,-82.394
+2026-12-06,US,weather_rain,0.0,32.7763,-79.9327
+2026-12-06,US,weather_rain,0.0,32.7941,-79.8626
+2026-12-06,US,weather_rain,0.768,34.0007,-81.0348
+2026-12-06,US,weather_rain,0.031,33.6891,-78.8867
+2026-12-06,US,weather_rain,0.0,43.55,-96.7003
+2026-12-06,US,weather_rain,0.0,44.0805,-103.231
+2026-12-06,US,weather_rain,0.0,43.3541,-96.892
+2026-12-06,US,weather_rain,0.0,44.0061,-97.114
+2026-12-06,US,weather_rain,0.0,45.4647,-98.4865
+2026-12-06,US,weather_rain,0.031,36.1659,-86.7844
+2026-12-06,US,weather_rain,2.043,35.9606,-83.9207
+2026-12-06,US,weather_rain,0.0,35.1495,-90.049
+2026-12-06,US,weather_rain,0.878,35.9251,-86.8689
+2026-12-06,US,weather_rain,3.591,35.0456,-85.3097
+2026-12-06,US,weather_rain,0.0,29.7633,-95.3633
+2026-12-06,US,weather_rain,0.0,30.2672,-97.7431
+2026-12-06,US,weather_rain,0.0,32.7831,-96.8067
+2026-12-06,US,weather_rain,0.0,29.4241,-98.4936
+2026-12-06,US,weather_rain,0.0,32.7254,-97.3208
+2026-12-06,US,weather_rain,0.0,40.7608,-111.8911
+2026-12-06,US,weather_rain,0.0,40.5622,-111.9297
+2026-12-06,US,weather_rain,0.0,40.6461,-111.498
+2026-12-06,US,weather_rain,0.0,40.5916,-111.8841
+2026-12-06,US,weather_rain,0.5,38.8048,-77.0469
+2026-12-06,US,weather_rain,0.315,38.881,-77.1043
+2026-12-06,US,weather_rain,0.016,36.8529,-75.978
+2026-12-06,US,weather_rain,1.504,37.5538,-77.4603
+2026-12-06,US,weather_rain,0.594,38.8462,-77.3064
+2026-12-06,US,weather_rain,0.528,44.4759,-73.2121
+2026-12-06,US,weather_rain,0.323,44.4906,-73.111
+2026-12-06,US,weather_rain,0.264,44.5939,-72.6165
+2026-12-06,US,weather_rain,0.516,44.467,-73.171
+2026-12-06,US,weather_rain,0.283,44.4653,-72.6846
+2026-12-06,US,weather_rain,0.0,47.6062,-122.3321
+2026-12-06,US,weather_rain,0.0,47.6104,-122.2007
+2026-12-06,US,weather_rain,0.0,45.6387,-122.6615
+2026-12-06,US,weather_rain,0.0,47.2529,-122.4443
+2026-12-06,US,weather_rain,0.421,43.0389,-87.9065
+2026-12-06,US,weather_rain,0.311,43.0731,-89.4012
+2026-12-06,US,weather_rain,0.386,43.0117,-88.2315
+2026-12-06,US,weather_rain,0.472,43.1133,-87.9001
+2026-12-06,US,weather_rain,0.283,44.2619,-88.4154
+2026-12-06,US,weather_rain,0.146,39.6295,-79.9559
+2026-12-06,US,weather_rain,1.689,38.4192,-82.4451
+2026-12-06,US,weather_rain,0.445,38.3498,-81.6326
+2026-12-06,US,weather_rain,1.602,40.064,-80.7209
+2026-12-06,US,weather_rain,0.539,38.4326,-82.0201
+2026-12-06,US,weather_rain,0.0,41.14,-104.8203
+2026-12-06,US,weather_rain,0.0,44.7972,-106.9562
+2026-12-06,US,weather_rain,0.0,41.5875,-109.2029
+2026-12-06,US,weather_rain,0.0,44.5263,-109.0565
+2026-12-06,US,weather_rain,0.0,42.8666,-106.3131
+2026-12-06,US,weather_rain,0.244,38.8951,-77.0364
+2026-12-06,US,weather_rain,0.0,47.6777,-116.7805
+2026-12-06,US,weather_rain,0.0,40.3144,-111.9849
+2026-12-06,US,weather_rain,0.0,47.6569,-117.425
+2026-12-06,US,weather_uv,0.3,61.2181,-149.9003
+2026-12-06,US,weather_uv,0.0,64.8378,-147.7164
+2026-12-06,US,weather_uv,0.0,57.0532,-135.3309
+2026-12-06,US,weather_uv,0.3,60.5432,-145.7587
+2026-12-06,US,weather_uv,0.0,61.5809,-149.4415
+2026-12-06,US,weather_uv,2.9,33.5207,-86.8025
+2026-12-06,US,weather_uv,1.2,34.7304,-86.5859
+2026-12-06,US,weather_uv,4.3,30.6944,-88.043
+2026-12-06,US,weather_uv,1.3,34.6993,-86.7483
+2026-12-06,US,weather_uv,4.4,30.523,-87.9033
+2026-12-06,US,weather_uv,3.6,34.7465,-92.2896
+2026-12-06,US,weather_uv,3.0,35.8423,-90.7043
+2026-12-06,US,weather_uv,3.3,36.3728,-94.2088
+2026-12-06,US,weather_uv,3.4,36.0626,-94.1574
+2026-12-06,US,weather_uv,3.3,36.332,-94.1185
+2026-12-06,US,weather_uv,3.95,33.4484,-112.074
+2026-12-06,US,weather_uv,4.3,32.2217,-110.9265
+2026-12-06,US,weather_uv,3.95,33.5092,-111.899
+2026-12-06,US,weather_uv,4.0,33.3528,-111.789
+2026-12-06,US,weather_uv,4.0,33.4223,-111.8226
+2026-12-06,US,weather_uv,3.75,34.0522,-118.2437
+2026-12-06,US,weather_uv,3.0,37.7749,-122.4194
+2026-12-06,US,weather_uv,3.95,32.7157,-117.1647
+2026-12-06,US,weather_uv,3.1,37.3394,-121.895
+2026-12-06,US,weather_uv,3.0,37.8044,-122.2708
+2026-12-06,US,weather_uv,2.3,39.7392,-104.9847
+2026-12-06,US,weather_uv,1.7,38.8339,-104.8214
+2026-12-06,US,weather_uv,2.1,39.6133,-105.0166
+2026-12-06,US,weather_uv,2.35,39.7294,-104.8319
+2026-12-06,US,weather_uv,2.85,40.5853,-105.0844
+2026-12-06,US,weather_uv,2.05,41.1176,-73.4079
+2026-12-06,US,weather_uv,2.2,41.0265,-73.6285
+2026-12-06,US,weather_uv,2.2,41.0534,-73.5387
+2026-12-06,US,weather_uv,2.05,41.1412,-73.2637
+2026-12-06,US,weather_uv,2.45,41.1468,-73.4948
+2026-12-06,US,weather_uv,2.25,39.746,-75.5466
+2026-12-06,US,weather_uv,2.3,39.6595,-75.5636
+2026-12-06,US,weather_uv,2.5,38.7746,-75.1393
+2026-12-06,US,weather_uv,2.35,39.6837,-75.7497
+2026-12-06,US,weather_uv,1.55,39.4496,-75.7163
+2026-12-06,US,weather_uv,5.2,25.7743,-80.1937
+2026-12-06,US,weather_uv,4.75,28.5383,-81.3792
+2026-12-06,US,weather_uv,5.15,26.1423,-81.796
+2026-12-06,US,weather_uv,4.85,27.9475,-82.4584
+2026-12-06,US,weather_uv,5.1,26.3587,-80.0831
+2026-12-06,US,weather_uv,2.35,33.749,-84.388
+2026-12-06,US,weather_uv,1.9,33.9526,-84.5499
+2026-12-06,US,weather_uv,4.1,32.0835,-81.0998
+2026-12-06,US,weather_uv,1.55,34.0754,-84.2941
+2026-12-06,US,weather_uv,2.5,33.7748,-84.2963
+2026-12-06,US,weather_uv,5.5,21.3069,-157.8583
+2026-12-06,US,weather_uv,5.9,21.4504,-158.015
+2026-12-06,US,weather_uv,5.95,21.3156,-158.0072
+2026-12-06,US,weather_uv,5.4,21.4024,-157.7405
+2026-12-06,US,weather_uv,5.5,21.3999,-157.7989
+2026-12-06,US,weather_uv,0.2,42.0083,-91.6441
+2026-12-06,US,weather_uv,0.25,41.6611,-91.5302
+2026-12-06,US,weather_uv,0.8,41.6005,-93.6091
+2026-12-06,US,weather_uv,1.0,42.0347,-93.6199
+2026-12-06,US,weather_uv,0.85,41.5772,-93.7113
+2026-12-06,US,weather_uv,2.25,43.6135,-116.2035
+2026-12-06,US,weather_uv,2.25,43.6121,-116.3915
+2026-12-06,US,weather_uv,2.25,43.6954,-116.354
+2026-12-06,US,weather_uv,2.25,43.4918,-116.4201
+2026-12-06,US,weather_uv,0.2,41.85,-87.65
+2026-12-06,US,weather_uv,0.25,41.7859,-88.1473
+2026-12-06,US,weather_uv,0.25,42.0411,-87.6901
+2026-12-06,US,weather_uv,0.15,42.0722,-87.7228
+2026-12-06,US,weather_uv,0.15,41.8089,-88.0112
+2026-12-06,US,weather_uv,0.2,39.7684,-86.158
+2026-12-06,US,weather_uv,0.3,39.9784,-86.118
+2026-12-06,US,weather_uv,0.35,41.1306,-85.1289
+2026-12-06,US,weather_uv,0.5,39.1653,-86.5264
+2026-12-06,US,weather_uv,1.05,40.4259,-86.9081
+2026-12-06,US,weather_uv,0.3,37.6922,-97.3375
+2026-12-06,US,weather_uv,0.3,38.9822,-94.6708
+2026-12-06,US,weather_uv,0.25,38.8814,-94.8191
+2026-12-06,US,weather_uv,0.4,38.9717,-95.2352
+2026-12-06,US,weather_uv,0.25,38.9667,-94.6169
+2026-12-06,US,weather_uv,0.9,38.2542,-85.7594
+2026-12-06,US,weather_uv,0.6,37.9887,-84.4777
+2026-12-06,US,weather_uv,0.7,36.9903,-86.4436
+2026-12-06,US,weather_uv,2.85,37.0834,-88.6
+2026-12-06,US,weather_uv,0.55,36.6084,-83.7166
+2026-12-06,US,weather_uv,4.35,30.4433,-91.1875
+2026-12-06,US,weather_uv,4.5,29.9547,-90.0751
+2026-12-06,US,weather_uv,4.4,30.2241,-92.0198
+2026-12-06,US,weather_uv,4.0,32.5251,-93.7502
+2026-12-06,US,weather_uv,4.5,29.9841,-90.1529
+2026-12-06,US,weather_uv,2.2,42.5256,-71.0953
+2026-12-06,US,weather_uv,2.35,42.3584,-71.0598
+2026-12-06,US,weather_uv,2.25,42.3751,-71.1056
+2026-12-06,US,weather_uv,2.35,41.8459,-71.0828
+2026-12-06,US,weather_uv,2.25,42.3876,-71.0995
+2026-12-06,US,weather_uv,2.45,39.2904,-76.6122
+2026-12-06,US,weather_uv,1.25,38.9807,-77.1003
+2026-12-06,US,weather_uv,1.4,38.9907,-77.0261
+2026-12-06,US,weather_uv,1.4,39.084,-77.1528
+2026-12-06,US,weather_uv,1.95,38.9786,-76.4918
+2026-12-06,US,weather_uv,2.05,43.6574,-70.2589
+2026-12-06,US,weather_uv,2.05,43.5781,-70.3217
+2026-12-06,US,weather_uv,2.0,43.7295,-70.242
+2026-12-06,US,weather_uv,1.85,44.7988,-68.7726
+2026-12-06,US,weather_uv,2.1,43.1531,-70.8001
+2026-12-06,US,weather_uv,0.25,42.2776,-83.7409
+2026-12-06,US,weather_uv,0.2,42.9634,-85.6681
+2026-12-06,US,weather_uv,0.25,42.5836,-83.2455
+2026-12-06,US,weather_uv,0.3,42.3714,-83.4702
+2026-12-06,US,weather_uv,0.25,42.7009,-82.9591
+2026-12-06,US,weather_uv,1.8,44.98,-93.2638
+2026-12-06,US,weather_uv,2.0,44.9444,-93.0933
+2026-12-06,US,weather_uv,2.0,45.0105,-93.4555
+2026-12-06,US,weather_uv,1.95,44.9133,-93.5033
+2026-12-06,US,weather_uv,1.9,44.8547,-93.4708
+2026-12-06,US,weather_uv,2.3,38.6517,-90.2053
+2026-12-06,US,weather_uv,0.25,39.0997,-94.5786
+2026-12-06,US,weather_uv,1.1,38.6631,-90.5771
+2026-12-06,US,weather_uv,1.0,38.7839,-90.4812
+2026-12-06,US,weather_uv,2.6,37.2153,-93.2982
+2026-12-06,US,weather_uv,4.0,32.4618,-90.1154
+2026-12-06,US,weather_uv,4.3,30.3674,-89.0928
+2026-12-06,US,weather_uv,4.2,31.3271,-89.2903
+2026-12-06,US,weather_uv,4.05,32.2988,-90.1848
+2026-12-06,US,weather_uv,2.65,34.989,-90.0126
+2026-12-06,US,weather_uv,2.55,45.6797,-111.0386
+2026-12-06,US,weather_uv,2.1,45.7833,-108.5007
+2026-12-06,US,weather_uv,1.8,47.5002,-111.3008
+2026-12-06,US,weather_uv,1.85,46.8721,-113.994
+2026-12-06,US,weather_uv,1.65,48.1958,-114.3129
+2026-12-06,US,weather_uv,3.2,35.2271,-80.8431
+2026-12-06,US,weather_uv,2.95,35.7721,-78.6386
+2026-12-06,US,weather_uv,2.95,35.994,-78.8986
+2026-12-06,US,weather_uv,3.4,34.2356,-77.946
+2026-12-06,US,weather_uv,2.85,35.9132,-79.0558
+2026-12-06,US,weather_uv,1.8,46.8772,-96.7898
+2026-12-06,US,weather_uv,1.8,46.875,-96.9004
+2026-12-06,US,weather_uv,1.9,46.8083,-100.7837
+2026-12-06,US,weather_uv,1.9,46.8792,-102.7896
+2026-12-06,US,weather_uv,1.7,47.9253,-97.0328
+2026-12-06,US,weather_uv,2.1,41.2563,-95.9404
+2026-12-06,US,weather_uv,2.2,40.8,-96.667
+2026-12-06,US,weather_uv,2.15,41.345,-96.256
+2026-12-06,US,weather_uv,1.9,41.1367,-95.8908
+2026-12-06,US,weather_uv,2.1,41.1544,-96.0422
+2026-12-06,US,weather_uv,2.15,42.9956,-71.4548
+2026-12-06,US,weather_uv,2.2,42.7654,-71.4676
+2026-12-06,US,weather_uv,2.15,42.9376,-70.8389
+2026-12-06,US,weather_uv,2.15,43.077,-70.7577
+2026-12-06,US,weather_uv,2.15,42.9815,-70.9478
+2026-12-06,US,weather_uv,1.75,40.7282,-74.0776
+2026-12-06,US,weather_uv,1.75,40.744,-74.0324
+2026-12-06,US,weather_uv,2.2,40.7968,-74.4815
+2026-12-06,US,weather_uv,1.5,40.659,-74.3474
+2026-12-06,US,weather_uv,1.2,40.3487,-74.659
+2026-12-06,US,weather_uv,3.75,35.0845,-106.6511
+2026-12-06,US,weather_uv,3.8,35.687,-105.9378
+2026-12-06,US,weather_uv,4.25,32.3123,-106.7783
+2026-12-06,US,weather_uv,3.9,35.0809,-106.3881
+2026-12-06,US,weather_uv,3.85,35.8881,-106.307
+2026-12-06,US,weather_uv,3.35,36.0397,-114.9819
+2026-12-06,US,weather_uv,3.5,36.175,-115.1372
+2026-12-06,US,weather_uv,2.7,39.5296,-119.8138
+2026-12-06,US,weather_uv,2.65,39.1638,-119.7674
+2026-12-06,US,weather_uv,3.45,36.1989,-115.1175
+2026-12-06,US,weather_uv,1.75,40.7143,-74.006
+2026-12-06,US,weather_uv,1.0,40.6501,-73.9496
+2026-12-06,US,weather_uv,2.15,40.8499,-73.8664
+2026-12-06,US,weather_uv,1.0,40.5623,-74.1399
+2026-12-06,US,weather_uv,2.2,40.7721,-73.9301
+2026-12-06,US,weather_uv,0.5,39.1271,-84.5144
+2026-12-06,US,weather_uv,0.7,39.9612,-82.9988
+2026-12-06,US,weather_uv,0.35,39.7589,-84.1916
+2026-12-06,US,weather_uv,0.55,40.0992,-83.1141
+2026-12-06,US,weather_uv,1.15,41.4995,-81.6954
+2026-12-06,US,weather_uv,0.55,35.6528,-97.4781
+2026-12-06,US,weather_uv,2.8,36.154,-95.9928
+2026-12-06,US,weather_uv,1.5,35.4676,-97.5164
+2026-12-06,US,weather_uv,1.95,35.2226,-97.4395
+2026-12-06,US,weather_uv,2.65,36.0526,-95.7908
+2026-12-06,US,weather_uv,1.85,45.5234,-122.6762
+2026-12-06,US,weather_uv,1.9,45.4207,-122.6706
+2026-12-06,US,weather_uv,1.85,45.4871,-122.8037
+2026-12-06,US,weather_uv,2.05,44.0521,-123.0867
+2026-12-06,US,weather_uv,1.95,44.9429,-123.0351
+2026-12-06,US,weather_uv,1.6,39.9524,-75.1636
+2026-12-06,US,weather_uv,1.9,40.4406,-79.9959
+2026-12-06,US,weather_uv,1.6,40.0379,-76.3055
+2026-12-06,US,weather_uv,2.3,39.961,-75.608
+2026-12-06,US,weather_uv,1.4,40.3101,-75.1299
+2026-12-06,US,weather_uv,2.3,41.824,-71.4128
+2026-12-06,US,weather_uv,2.4,41.7407,-71.3087
+2026-12-06,US,weather_uv,2.4,41.7798,-71.4373
+2026-12-06,US,weather_uv,2.4,41.7001,-71.4162
+2026-12-06,US,weather_uv,2.5,41.6604,-71.4559
+2026-12-06,US,weather_uv,2.95,34.8526,-82.394
+2026-12-06,US,weather_uv,3.25,32.7763,-79.9327
+2026-12-06,US,weather_uv,3.25,32.7941,-79.8626
+2026-12-06,US,weather_uv,3.5,34.0007,-81.0348
+2026-12-06,US,weather_uv,3.35,33.6891,-78.8867
+2026-12-06,US,weather_uv,2.35,43.55,-96.7003
+2026-12-06,US,weather_uv,2.35,44.0805,-103.231
+2026-12-06,US,weather_uv,2.35,43.3541,-96.892
+2026-12-06,US,weather_uv,2.3,44.0061,-97.114
+2026-12-06,US,weather_uv,2.05,45.4647,-98.4865
+2026-12-06,US,weather_uv,1.6,36.1659,-86.7844
+2026-12-06,US,weather_uv,0.8,35.9606,-83.9207
+2026-12-06,US,weather_uv,2.6,35.1495,-90.049
+2026-12-06,US,weather_uv,1.1,35.9251,-86.8689
+2026-12-06,US,weather_uv,0.15,35.0456,-85.3097
+2026-12-06,US,weather_uv,1.7,29.7633,-95.3633
+2026-12-06,US,weather_uv,4.3,30.2672,-97.7431
+2026-12-06,US,weather_uv,3.9,32.7831,-96.8067
+2026-12-06,US,weather_uv,4.6,29.4241,-98.4936
+2026-12-06,US,weather_uv,3.95,32.7254,-97.3208
+2026-12-06,US,weather_uv,3.05,40.7608,-111.8911
+2026-12-06,US,weather_uv,3.0,40.5622,-111.9297
+2026-12-06,US,weather_uv,3.4,40.6461,-111.498
+2026-12-06,US,weather_uv,3.0,40.5916,-111.8841
+2026-12-06,US,weather_uv,1.0,38.8048,-77.0469
+2026-12-06,US,weather_uv,1.1,38.881,-77.1043
+2026-12-06,US,weather_uv,2.65,36.8529,-75.978
+2026-12-06,US,weather_uv,2.05,37.5538,-77.4603
+2026-12-06,US,weather_uv,1.25,38.8462,-77.3064
+2026-12-06,US,weather_uv,2.05,44.4759,-73.2121
+2026-12-06,US,weather_uv,2.05,44.4906,-73.111
+2026-12-06,US,weather_uv,1.95,44.5939,-72.6165
+2026-12-06,US,weather_uv,2.05,44.467,-73.171
+2026-12-06,US,weather_uv,2.0,44.4653,-72.6846
+2026-12-06,US,weather_uv,1.5,47.6062,-122.3321
+2026-12-06,US,weather_uv,1.45,47.6104,-122.2007
+2026-12-06,US,weather_uv,1.85,45.6387,-122.6615
+2026-12-06,US,weather_uv,1.55,47.2529,-122.4443
+2026-12-06,US,weather_uv,0.4,43.0389,-87.9065
+2026-12-06,US,weather_uv,0.2,43.0731,-89.4012
+2026-12-06,US,weather_uv,0.25,43.0117,-88.2315
+2026-12-06,US,weather_uv,0.4,43.1133,-87.9001
+2026-12-06,US,weather_uv,0.3,44.2619,-88.4154
+2026-12-06,US,weather_uv,2.15,39.6295,-79.9559
+2026-12-06,US,weather_uv,1.45,38.4192,-82.4451
+2026-12-06,US,weather_uv,1.8,38.3498,-81.6326
+2026-12-06,US,weather_uv,2.05,40.064,-80.7209
+2026-12-06,US,weather_uv,1.8,38.4326,-82.0201
+2026-12-06,US,weather_uv,3.15,41.14,-104.8203
+2026-12-06,US,weather_uv,2.35,44.7972,-106.9562
+2026-12-06,US,weather_uv,3.2,41.5875,-109.2029
+2026-12-06,US,weather_uv,2.6,44.5263,-109.0565
+2026-12-06,US,weather_uv,0.0,42.8666,-106.3131
+2026-12-06,US,weather_uv,1.4,38.8951,-77.0364
+2026-12-06,US,weather_uv,1.3,47.6777,-116.7805
+2026-12-06,US,weather_uv,3.25,40.3144,-111.9849
+2026-12-06,US,weather_uv,1.3,47.6569,-117.425
+2026-12-06,US,weather_yesterday_rain,0.449,61.2181,-149.9003
+2026-12-06,US,weather_yesterday_rain,0.02,64.8378,-147.7164
+2026-12-06,US,weather_yesterday_rain,0.728,57.0532,-135.3309
+2026-12-06,US,weather_yesterday_rain,0.642,60.5432,-145.7587
+2026-12-06,US,weather_yesterday_rain,0.157,61.5809,-149.4415
+2026-12-06,US,weather_yesterday_rain,0.189,33.5207,-86.8025
+2026-12-06,US,weather_yesterday_rain,0.063,34.7304,-86.5859
+2026-12-06,US,weather_yesterday_rain,0.012,30.6944,-88.043
+2026-12-06,US,weather_yesterday_rain,0.02,34.6993,-86.7483
+2026-12-06,US,weather_yesterday_rain,0.024,30.523,-87.9033
+2026-12-06,US,weather_yesterday_rain,0.634,34.7465,-92.2896
+2026-12-06,US,weather_yesterday_rain,0.134,35.8423,-90.7043
+2026-12-06,US,weather_yesterday_rain,0.244,36.3728,-94.2088
+2026-12-06,US,weather_yesterday_rain,0.079,36.0626,-94.1574
+2026-12-06,US,weather_yesterday_rain,0.378,36.332,-94.1185
+2026-12-06,US,weather_yesterday_rain,0.047,33.4484,-112.074
+2026-12-06,US,weather_yesterday_rain,0.15,32.2217,-110.9265
+2026-12-06,US,weather_yesterday_rain,0.106,33.5092,-111.899
+2026-12-06,US,weather_yesterday_rain,0.193,33.3528,-111.789
+2026-12-06,US,weather_yesterday_rain,0.15,33.4223,-111.8226
+2026-12-06,US,weather_yesterday_rain,0.0,34.0522,-118.2437
+2026-12-06,US,weather_yesterday_rain,0.0,37.7749,-122.4194
+2026-12-06,US,weather_yesterday_rain,0.004,32.7157,-117.1647
+2026-12-06,US,weather_yesterday_rain,0.0,37.3394,-121.895
+2026-12-06,US,weather_yesterday_rain,0.0,37.8044,-122.2708
+2026-12-06,US,weather_yesterday_rain,0.098,39.7392,-104.9847
+2026-12-06,US,weather_yesterday_rain,0.075,38.8339,-104.8214
+2026-12-06,US,weather_yesterday_rain,0.075,39.6133,-105.0166
+2026-12-06,US,weather_yesterday_rain,0.091,39.7294,-104.8319
+2026-12-06,US,weather_yesterday_rain,0.126,40.5853,-105.0844
+2026-12-06,US,weather_yesterday_rain,0.354,41.1176,-73.4079
+2026-12-06,US,weather_yesterday_rain,0.287,41.0265,-73.6285
+2026-12-06,US,weather_yesterday_rain,0.28,41.0534,-73.5387
+2026-12-06,US,weather_yesterday_rain,0.331,41.1412,-73.2637
+2026-12-06,US,weather_yesterday_rain,0.315,41.1468,-73.4948
+2026-12-06,US,weather_yesterday_rain,0.661,39.746,-75.5466
+2026-12-06,US,weather_yesterday_rain,0.85,39.6595,-75.5636
+2026-12-06,US,weather_yesterday_rain,0.437,38.7746,-75.1393
+2026-12-06,US,weather_yesterday_rain,0.728,39.6837,-75.7497
+2026-12-06,US,weather_yesterday_rain,0.764,39.4496,-75.7163
+2026-12-06,US,weather_yesterday_rain,0.071,25.7743,-80.1937
+2026-12-06,US,weather_yesterday_rain,0.087,28.5383,-81.3792
+2026-12-06,US,weather_yesterday_rain,0.055,26.1423,-81.796
+2026-12-06,US,weather_yesterday_rain,0.335,27.9475,-82.4584
+2026-12-06,US,weather_yesterday_rain,0.028,26.3587,-80.0831
+2026-12-06,US,weather_yesterday_rain,0.075,33.749,-84.388
+2026-12-06,US,weather_yesterday_rain,0.094,33.9526,-84.5499
+2026-12-06,US,weather_yesterday_rain,0.146,32.0835,-81.0998
+2026-12-06,US,weather_yesterday_rain,0.071,34.0754,-84.2941
+2026-12-06,US,weather_yesterday_rain,0.047,33.7748,-84.2963
+2026-12-06,US,weather_yesterday_rain,0.083,21.3069,-157.8583
+2026-12-06,US,weather_yesterday_rain,0.031,21.4504,-158.015
+2026-12-06,US,weather_yesterday_rain,0.024,21.3156,-158.0072
+2026-12-06,US,weather_yesterday_rain,0.26,21.4024,-157.7405
+2026-12-06,US,weather_yesterday_rain,0.26,21.3999,-157.7989
+2026-12-06,US,weather_yesterday_rain,0.004,42.0083,-91.6441
+2026-12-06,US,weather_yesterday_rain,0.004,41.6611,-91.5302
+2026-12-06,US,weather_yesterday_rain,0.004,41.6005,-93.6091
+2026-12-06,US,weather_yesterday_rain,0.008,42.0347,-93.6199
+2026-12-06,US,weather_yesterday_rain,0.004,41.5772,-93.7113
+2026-12-06,US,weather_yesterday_rain,0.012,43.6135,-116.2035
+2026-12-06,US,weather_yesterday_rain,0.0,43.6121,-116.3915
+2026-12-06,US,weather_yesterday_rain,0.0,43.6954,-116.354
+2026-12-06,US,weather_yesterday_rain,0.004,43.4918,-116.4201
+2026-12-06,US,weather_yesterday_rain,0.035,41.85,-87.65
+2026-12-06,US,weather_yesterday_rain,0.059,41.7859,-88.1473
+2026-12-06,US,weather_yesterday_rain,0.012,42.0411,-87.6901
+2026-12-06,US,weather_yesterday_rain,0.012,42.0722,-87.7228
+2026-12-06,US,weather_yesterday_rain,0.039,41.8089,-88.0112
+2026-12-06,US,weather_yesterday_rain,0.059,39.7684,-86.158
+2026-12-06,US,weather_yesterday_rain,0.031,39.9784,-86.118
+2026-12-06,US,weather_yesterday_rain,0.0,41.1306,-85.1289
+2026-12-06,US,weather_yesterday_rain,0.083,39.1653,-86.5264
+2026-12-06,US,weather_yesterday_rain,0.008,40.4259,-86.9081
+2026-12-06,US,weather_yesterday_rain,0.016,37.6922,-97.3375
+2026-12-06,US,weather_yesterday_rain,0.004,38.9822,-94.6708
+2026-12-06,US,weather_yesterday_rain,0.004,38.8814,-94.8191
+2026-12-06,US,weather_yesterday_rain,0.028,38.9717,-95.2352
+2026-12-06,US,weather_yesterday_rain,0.0,38.9667,-94.6169
+2026-12-06,US,weather_yesterday_rain,0.004,38.2542,-85.7594
+2026-12-06,US,weather_yesterday_rain,0.008,37.9887,-84.4777
+2026-12-06,US,weather_yesterday_rain,0.039,36.9903,-86.4436
+2026-12-06,US,weather_yesterday_rain,0.012,37.0834,-88.6
+2026-12-06,US,weather_yesterday_rain,0.028,36.6084,-83.7166
+2026-12-06,US,weather_yesterday_rain,0.024,30.4433,-91.1875
+2026-12-06,US,weather_yesterday_rain,0.102,29.9547,-90.0751
+2026-12-06,US,weather_yesterday_rain,0.205,30.2241,-92.0198
+2026-12-06,US,weather_yesterday_rain,0.024,32.5251,-93.7502
+2026-12-06,US,weather_yesterday_rain,0.102,29.9841,-90.1529
+2026-12-06,US,weather_yesterday_rain,0.496,42.5256,-71.0953
+2026-12-06,US,weather_yesterday_rain,0.24,42.3584,-71.0598
+2026-12-06,US,weather_yesterday_rain,0.24,42.3751,-71.1056
+2026-12-06,US,weather_yesterday_rain,0.217,41.8459,-71.0828
+2026-12-06,US,weather_yesterday_rain,0.429,42.3876,-71.0995
+2026-12-06,US,weather_yesterday_rain,0.819,39.2904,-76.6122
+2026-12-06,US,weather_yesterday_rain,0.949,38.9807,-77.1003
+2026-12-06,US,weather_yesterday_rain,0.949,38.9907,-77.0261
+2026-12-06,US,weather_yesterday_rain,0.398,39.084,-77.1528
+2026-12-06,US,weather_yesterday_rain,0.732,38.9786,-76.4918
+2026-12-06,US,weather_yesterday_rain,0.331,43.6574,-70.2589
+2026-12-06,US,weather_yesterday_rain,0.343,43.5781,-70.3217
+2026-12-06,US,weather_yesterday_rain,0.299,43.7295,-70.242
+2026-12-06,US,weather_yesterday_rain,0.256,44.7988,-68.7726
+2026-12-06,US,weather_yesterday_rain,0.492,43.1531,-70.8001
+2026-12-06,US,weather_yesterday_rain,0.102,42.2776,-83.7409
+2026-12-06,US,weather_yesterday_rain,0.016,42.9634,-85.6681
+2026-12-06,US,weather_yesterday_rain,0.016,42.5836,-83.2455
+2026-12-06,US,weather_yesterday_rain,0.087,42.3714,-83.4702
+2026-12-06,US,weather_yesterday_rain,0.016,42.7009,-82.9591
+2026-12-06,US,weather_yesterday_rain,0.004,44.98,-93.2638
+2026-12-06,US,weather_yesterday_rain,0.004,44.9444,-93.0933
+2026-12-06,US,weather_yesterday_rain,0.0,45.0105,-93.4555
+2026-12-06,US,weather_yesterday_rain,0.004,44.9133,-93.5033
+2026-12-06,US,weather_yesterday_rain,0.004,44.8547,-93.4708
+2026-12-06,US,weather_yesterday_rain,0.008,38.6517,-90.2053
+2026-12-06,US,weather_yesterday_rain,0.004,39.0997,-94.5786
+2026-12-06,US,weather_yesterday_rain,0.0,38.6631,-90.5771
+2026-12-06,US,weather_yesterday_rain,0.0,38.7839,-90.4812
+2026-12-06,US,weather_yesterday_rain,0.37,37.2153,-93.2982
+2026-12-06,US,weather_yesterday_rain,0.012,32.4618,-90.1154
+2026-12-06,US,weather_yesterday_rain,0.0,30.3674,-89.0928
+2026-12-06,US,weather_yesterday_rain,0.118,31.3271,-89.2903
+2026-12-06,US,weather_yesterday_rain,0.02,32.2988,-90.1848
+2026-12-06,US,weather_yesterday_rain,0.0,34.989,-90.0126
+2026-12-06,US,weather_yesterday_rain,0.098,45.6797,-111.0386
+2026-12-06,US,weather_yesterday_rain,0.028,45.7833,-108.5007
+2026-12-06,US,weather_yesterday_rain,0.004,47.5002,-111.3008
+2026-12-06,US,weather_yesterday_rain,0.004,46.8721,-113.994
+2026-12-06,US,weather_yesterday_rain,0.0,48.1958,-114.3129
+2026-12-06,US,weather_yesterday_rain,0.614,35.2271,-80.8431
+2026-12-06,US,weather_yesterday_rain,0.154,35.7721,-78.6386
+2026-12-06,US,weather_yesterday_rain,0.799,35.994,-78.8986
+2026-12-06,US,weather_yesterday_rain,0.173,34.2356,-77.946
+2026-12-06,US,weather_yesterday_rain,0.547,35.9132,-79.0558
+2026-12-06,US,weather_yesterday_rain,0.114,46.8772,-96.7898
+2026-12-06,US,weather_yesterday_rain,0.114,46.875,-96.9004
+2026-12-06,US,weather_yesterday_rain,0.173,46.8083,-100.7837
+2026-12-06,US,weather_yesterday_rain,0.091,46.8792,-102.7896
+2026-12-06,US,weather_yesterday_rain,0.154,47.9253,-97.0328
+2026-12-06,US,weather_yesterday_rain,0.012,41.2563,-95.9404
+2026-12-06,US,weather_yesterday_rain,0.004,40.8,-96.667
+2026-12-06,US,weather_yesterday_rain,0.008,41.345,-96.256
+2026-12-06,US,weather_yesterday_rain,0.016,41.1367,-95.8908
+2026-12-06,US,weather_yesterday_rain,0.028,41.1544,-96.0422
+2026-12-06,US,weather_yesterday_rain,0.287,42.9956,-71.4548
+2026-12-06,US,weather_yesterday_rain,0.398,42.7654,-71.4676
+2026-12-06,US,weather_yesterday_rain,0.413,42.9376,-70.8389
+2026-12-06,US,weather_yesterday_rain,0.492,43.077,-70.7577
+2026-12-06,US,weather_yesterday_rain,0.331,42.9815,-70.9478
+2026-12-06,US,weather_yesterday_rain,0.28,40.7282,-74.0776
+2026-12-06,US,weather_yesterday_rain,0.28,40.744,-74.0324
+2026-12-06,US,weather_yesterday_rain,0.201,40.7968,-74.4815
+2026-12-06,US,weather_yesterday_rain,0.39,40.659,-74.3474
+2026-12-06,US,weather_yesterday_rain,0.358,40.3487,-74.659
+2026-12-06,US,weather_yesterday_rain,0.157,35.0845,-106.6511
+2026-12-06,US,weather_yesterday_rain,0.091,35.687,-105.9378
+2026-12-06,US,weather_yesterday_rain,0.382,32.3123,-106.7783
+2026-12-06,US,weather_yesterday_rain,0.201,35.0809,-106.3881
+2026-12-06,US,weather_yesterday_rain,0.071,35.8881,-106.307
+2026-12-06,US,weather_yesterday_rain,0.0,36.0397,-114.9819
+2026-12-06,US,weather_yesterday_rain,0.0,36.175,-115.1372
+2026-12-06,US,weather_yesterday_rain,0.0,39.5296,-119.8138
+2026-12-06,US,weather_yesterday_rain,0.0,39.1638,-119.7674
+2026-12-06,US,weather_yesterday_rain,0.0,36.1989,-115.1175
+2026-12-06,US,weather_yesterday_rain,0.28,40.7143,-74.006
+2026-12-06,US,weather_yesterday_rain,0.402,40.6501,-73.9496
+2026-12-06,US,weather_yesterday_rain,0.272,40.8499,-73.8664
+2026-12-06,US,weather_yesterday_rain,0.406,40.5623,-74.1399
+2026-12-06,US,weather_yesterday_rain,0.339,40.7721,-73.9301
+2026-12-06,US,weather_yesterday_rain,0.067,39.1271,-84.5144
+2026-12-06,US,weather_yesterday_rain,0.122,39.9612,-82.9988
+2026-12-06,US,weather_yesterday_rain,0.173,39.7589,-84.1916
+2026-12-06,US,weather_yesterday_rain,0.256,40.0992,-83.1141
+2026-12-06,US,weather_yesterday_rain,0.008,41.4995,-81.6954
+2026-12-06,US,weather_yesterday_rain,0.102,35.6528,-97.4781
+2026-12-06,US,weather_yesterday_rain,0.547,36.154,-95.9928
+2026-12-06,US,weather_yesterday_rain,0.043,35.4676,-97.5164
+2026-12-06,US,weather_yesterday_rain,0.055,35.2226,-97.4395
+2026-12-06,US,weather_yesterday_rain,0.417,36.0526,-95.7908
+2026-12-06,US,weather_yesterday_rain,0.02,45.5234,-122.6762
+2026-12-06,US,weather_yesterday_rain,0.004,45.4207,-122.6706
+2026-12-06,US,weather_yesterday_rain,0.008,45.4871,-122.8037
+2026-12-06,US,weather_yesterday_rain,0.0,44.0521,-123.0867
+2026-12-06,US,weather_yesterday_rain,0.0,44.9429,-123.0351
+2026-12-06,US,weather_yesterday_rain,0.972,39.9524,-75.1636
+2026-12-06,US,weather_yesterday_rain,0.165,40.4406,-79.9959
+2026-12-06,US,weather_yesterday_rain,0.335,40.0379,-76.3055
+2026-12-06,US,weather_yesterday_rain,0.37,39.961,-75.608
+2026-12-06,US,weather_yesterday_rain,0.299,40.3101,-75.1299
+2026-12-06,US,weather_yesterday_rain,0.287,41.824,-71.4128
+2026-12-06,US,weather_yesterday_rain,0.248,41.7407,-71.3087
+2026-12-06,US,weather_yesterday_rain,0.327,41.7798,-71.4373
+2026-12-06,US,weather_yesterday_rain,0.319,41.7001,-71.4162
+2026-12-06,US,weather_yesterday_rain,0.39,41.6604,-71.4559
+2026-12-06,US,weather_yesterday_rain,0.031,34.8526,-82.394
+2026-12-06,US,weather_yesterday_rain,0.154,32.7763,-79.9327
+2026-12-06,US,weather_yesterday_rain,0.154,32.7941,-79.8626
+2026-12-06,US,weather_yesterday_rain,0.087,34.0007,-81.0348
+2026-12-06,US,weather_yesterday_rain,0.472,33.6891,-78.8867
+2026-12-06,US,weather_yesterday_rain,0.047,43.55,-96.7003
+2026-12-06,US,weather_yesterday_rain,0.134,44.0805,-103.231
+2026-12-06,US,weather_yesterday_rain,0.071,43.3541,-96.892
+2026-12-06,US,weather_yesterday_rain,0.067,44.0061,-97.114
+2026-12-06,US,weather_yesterday_rain,0.15,45.4647,-98.4865
+2026-12-06,US,weather_yesterday_rain,0.063,36.1659,-86.7844
+2026-12-06,US,weather_yesterday_rain,0.35,35.9606,-83.9207
+2026-12-06,US,weather_yesterday_rain,0.016,35.1495,-90.049
+2026-12-06,US,weather_yesterday_rain,0.102,35.9251,-86.8689
+2026-12-06,US,weather_yesterday_rain,0.213,35.0456,-85.3097
+2026-12-06,US,weather_yesterday_rain,0.571,29.7633,-95.3633
+2026-12-06,US,weather_yesterday_rain,0.11,30.2672,-97.7431
+2026-12-06,US,weather_yesterday_rain,0.079,32.7831,-96.8067
+2026-12-06,US,weather_yesterday_rain,0.087,29.4241,-98.4936
+2026-12-06,US,weather_yesterday_rain,0.244,32.7254,-97.3208
+2026-12-06,US,weather_yesterday_rain,0.571,40.7608,-111.8911
+2026-12-06,US,weather_yesterday_rain,0.386,40.5622,-111.9297
+2026-12-06,US,weather_yesterday_rain,0.382,40.6461,-111.498
+2026-12-06,US,weather_yesterday_rain,0.386,40.5916,-111.8841
+2026-12-06,US,weather_yesterday_rain,0.657,38.8048,-77.0469
+2026-12-06,US,weather_yesterday_rain,0.996,38.881,-77.1043
+2026-12-06,US,weather_yesterday_rain,1.102,36.8529,-75.978
+2026-12-06,US,weather_yesterday_rain,0.11,37.5538,-77.4603
+2026-12-06,US,weather_yesterday_rain,0.213,38.8462,-77.3064
+2026-12-06,US,weather_yesterday_rain,0.15,44.4759,-73.2121
+2026-12-06,US,weather_yesterday_rain,0.193,44.4906,-73.111
+2026-12-06,US,weather_yesterday_rain,0.303,44.5939,-72.6165
+2026-12-06,US,weather_yesterday_rain,0.15,44.467,-73.171
+2026-12-06,US,weather_yesterday_rain,0.264,44.4653,-72.6846
+2026-12-06,US,weather_yesterday_rain,0.004,47.6062,-122.3321
+2026-12-06,US,weather_yesterday_rain,0.012,47.6104,-122.2007
+2026-12-06,US,weather_yesterday_rain,0.035,45.6387,-122.6615
+2026-12-06,US,weather_yesterday_rain,0.012,47.2529,-122.4443
+2026-12-06,US,weather_yesterday_rain,0.087,43.0389,-87.9065
+2026-12-06,US,weather_yesterday_rain,0.098,43.0731,-89.4012
+2026-12-06,US,weather_yesterday_rain,0.031,43.0117,-88.2315
+2026-12-06,US,weather_yesterday_rain,0.142,43.1133,-87.9001
+2026-12-06,US,weather_yesterday_rain,0.024,44.2619,-88.4154
+2026-12-06,US,weather_yesterday_rain,0.555,39.6295,-79.9559
+2026-12-06,US,weather_yesterday_rain,0.213,38.4192,-82.4451
+2026-12-06,US,weather_yesterday_rain,0.508,38.3498,-81.6326
+2026-12-06,US,weather_yesterday_rain,0.067,40.064,-80.7209
+2026-12-06,US,weather_yesterday_rain,0.071,38.4326,-82.0201
+2026-12-06,US,weather_yesterday_rain,0.189,41.14,-104.8203
+2026-12-06,US,weather_yesterday_rain,0.126,44.7972,-106.9562
+2026-12-06,US,weather_yesterday_rain,0.217,41.5875,-109.2029
+2026-12-06,US,weather_yesterday_rain,0.134,44.5263,-109.0565
+2026-12-06,US,weather_yesterday_rain,0.039,42.8666,-106.3131
+2026-12-06,US,weather_yesterday_rain,0.996,38.8951,-77.0364
+2026-12-06,US,weather_yesterday_rain,0.0,47.6777,-116.7805
+2026-12-06,US,weather_yesterday_rain,0.291,40.3144,-111.9849
+2026-12-06,US,weather_yesterday_rain,0.0,47.6569,-117.425
