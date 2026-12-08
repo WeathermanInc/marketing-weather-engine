@@ -1,11 +1,4 @@
 Date,Shipping_City,Shipping_State,Shipping_Country,Platform,Source_Name,SKU,Quantity_Sold,Order_Revenue,Marketing_Action,Rain_Amount,Yesterday_Rain,Max_UV_Index,Logic_Summary
-2026-11-30,blocked,,CA,amazon,,10001-877-00013,0,0.0,,0.0,0.0,0.0,
-2026-11-30,blocked,,CA,amazon,,12005-877-00022,1,67.38,,0.0,0.0,0.0,
-2026-11-30,blocked,,CA,amazon,,FBA 10001-310-00007,1,66.68,,0.0,0.0,0.0,
-2026-11-30,blocked,,CA,amazon,,FBA-10001-001-00001,2,133.36,,0.0,0.0,0.0,
-2026-11-30,blocked,,CA,amazon,,FBA-11004-001-219-55,1,77.04,,0.0,0.0,0.0,
-2026-11-30,blocked,,CA,amazon,,FBM-11004-200-219-55,1,73.76,,0.0,0.0,0.0,
-2026-11-30,blocked,,CA,shopify,web,10001-001-00001,1,69.29,,0.0,0.0,0.0,
 2026-12-01,blocked,,CA,amazon,,1K00-310-00019,1,27.75,,0.0,0.0,0.0,
 2026-12-01,blocked,,CA,amazon,,1K000-732-00013,1,33.29,,0.0,0.0,0.0,
 2026-12-01,blocked,,CA,amazon,,FBA-10001-001-00001,1,66.71,,0.0,0.0,0.0,
@@ -43,4 +36,14 @@ Date,Shipping_City,Shipping_State,Shipping_Country,Platform,Source_Name,SKU,Quan
 2026-12-05,blocked,,CA,amazon,,FBA3-12005-001-221-51,1,71.72,,0.0,0.0,0.0,
 2026-12-05,blocked,,CA,amazon,,FBA_12005-310-00003,0,0.0,,0.0,0.0,0.0,
 2026-12-05,blocked,,CA,shopify,web,10001-001-00001,1,69.54,,0.0,0.0,0.0,
-2026-12-06,blocked,,CA,amazon,,FBA-10001-600-00003,1,66.87,Scale Umbrellas (Residual Demand),0.358,0.575,2.2,Region CA: Open-Meteo forecast + archive (NWS not used) | Next-24h precip (Open-Meteo 24h model) 0.016 in (umbrella threshold 0.20 in; heavy 0.50 in) | Previous-24h rain (Open-Meteo archive) 0.571 in (residual threshold 0.50 in) | Daily max UV (Open-Meteo) 0.0 (threshold 8) | Triggered by: previous-day rain ≥ 0.50 in
+2026-12-06,blocked,,CA,amazon,,12005-889-00026-FBA,1,76.03,,0.0,0.0,0.0,
+2026-12-06,blocked,,CA,amazon,,FBA-10001-600-00003,1,66.92,,0.0,0.0,0.0,
+2026-12-06,blocked,,CA,amazon,,FBA-1K001-DT1-00001,2,75.65,,0.0,0.0,0.0,
+2026-12-07,blocked,,CA,amazon,,FBA 10001-310-00007,1,66.8,Scale Umbrellas,1.52,0.346,1.65,Region CA: Open-Meteo forecast + archive (NWS not used) | Next-24h precip (Open-Meteo 24h model) 0.807 in (umbrella threshold 0.20 in; heavy 0.50 in) | Previous-24h rain (Open-Meteo archive) 0.047 in (residual threshold 0.50 in) | Daily max UV (Open-Meteo) 0.2 (threshold 8) | Triggered by: forecast precip ≥ 0.50 in
+2026-12-07,blocked,,CA,amazon,,FBA-10001-001-00001,3,195.5,Scale Umbrellas,1.52,0.346,1.65,Region CA: Open-Meteo forecast + archive (NWS not used) | Next-24h precip (Open-Meteo 24h model) 0.807 in (umbrella threshold 0.20 in; heavy 0.50 in) | Previous-24h rain (Open-Meteo archive) 0.047 in (residual threshold 0.50 in) | Daily max UV (Open-Meteo) 0.2 (threshold 8) | Triggered by: forecast precip ≥ 0.50 in
+2026-12-07,blocked,,CA,amazon,,FBA-10001-790-321-44,0,0.0,Scale Umbrellas,1.52,0.346,1.65,Region CA: Open-Meteo forecast + archive (NWS not used) | Next-24h precip (Open-Meteo 24h model) 0.807 in (umbrella threshold 0.20 in; heavy 0.50 in) | Previous-24h rain (Open-Meteo archive) 0.047 in (residual threshold 0.50 in) | Daily max UV (Open-Meteo) 0.2 (threshold 8) | Triggered by: forecast precip ≥ 0.50 in
+2026-12-07,blocked,,CA,amazon,,FBA-11004-001-219-55,1,81.32,Scale Umbrellas,1.52,0.346,1.65,Region CA: Open-Meteo forecast + archive (NWS not used) | Next-24h precip (Open-Meteo 24h model) 0.807 in (umbrella threshold 0.20 in; heavy 0.50 in) | Previous-24h rain (Open-Meteo archive) 0.047 in (residual threshold 0.50 in) | Daily max UV (Open-Meteo) 0.2 (threshold 8) | Triggered by: forecast precip ≥ 0.50 in
+2026-12-07,blocked,,CA,amazon,,FBA-12005-600-221-51,1,71.64,Scale Umbrellas,1.52,0.346,1.65,Region CA: Open-Meteo forecast + archive (NWS not used) | Next-24h precip (Open-Meteo 24h model) 0.807 in (umbrella threshold 0.20 in; heavy 0.50 in) | Previous-24h rain (Open-Meteo archive) 0.047 in (residual threshold 0.50 in) | Daily max UV (Open-Meteo) 0.2 (threshold 8) | Triggered by: forecast precip ≥ 0.50 in
+2026-12-07,blocked,,CA,amazon,,FBA-1K001-DT1-00001,1,37.76,Scale Umbrellas,1.52,0.346,1.65,Region CA: Open-Meteo forecast + archive (NWS not used) | Next-24h precip (Open-Meteo 24h model) 0.807 in (umbrella threshold 0.20 in; heavy 0.50 in) | Previous-24h rain (Open-Meteo archive) 0.047 in (residual threshold 0.50 in) | Daily max UV (Open-Meteo) 0.2 (threshold 8) | Triggered by: forecast precip ≥ 0.50 in
+2026-12-07,blocked,,CA,amazon,,FBA_11005-310-00002,1,81.32,Scale Umbrellas,1.52,0.346,1.65,Region CA: Open-Meteo forecast + archive (NWS not used) | Next-24h precip (Open-Meteo 24h model) 0.807 in (umbrella threshold 0.20 in; heavy 0.50 in) | Previous-24h rain (Open-Meteo archive) 0.047 in (residual threshold 0.50 in) | Daily max UV (Open-Meteo) 0.2 (threshold 8) | Triggered by: forecast precip ≥ 0.50 in
+2026-12-07,blocked,,CA,amazon,,FBA_12005-310-00003,1,71.64,Scale Umbrellas,1.52,0.346,1.65,Region CA: Open-Meteo forecast + archive (NWS not used) | Next-24h precip (Open-Meteo 24h model) 0.807 in (umbrella threshold 0.20 in; heavy 0.50 in) | Previous-24h rain (Open-Meteo archive) 0.047 in (residual threshold 0.50 in) | Daily max UV (Open-Meteo) 0.2 (threshold 8) | Triggered by: forecast precip ≥ 0.50 in
