@@ -1,5 +1,4 @@
 Date,Shipping_City,Shipping_State,Shipping_Country,Platform,Source_Name,SKU,Quantity_Sold,Order_Revenue,Marketing_Action,Rain_Amount,Yesterday_Rain,Max_UV_Index,Logic_Summary
-2026-12-14,blocked,,UK,shopify,web,12005-200-221-51,1,77.1,,0.0,0.0,0.0,
 2026-12-15,blocked,,UK,shopify,web,10001-310-00007,1,77.15,,0.0,0.0,0.0,
 2026-12-15,blocked,,UK,shopify,web,11005-600-221-55,2,167.25,,0.0,0.0,0.0,
 2026-12-15,blocked,,UK,shopify,web,WM-12005-001-O/S,1,76.94,,0.0,0.0,0.0,
@@ -10,3 +9,5 @@ Date,Shipping_City,Shipping_State,Shipping_Country,Platform,Source_Name,SKU,Quan
 2026-12-16,blocked,,UK,shopify,web,WM-40001-202-XS/S,1,5.0,,0.0,0.0,0.0,
 2026-12-17,blocked,,UK,amazon,,FBA_12005-310-00003,1,59.2,,0.0,0.0,0.0,
 2026-12-19,blocked,,UK,shopify,web,12005-135-00017,1,76.63,,0.0,0.0,0.0,
+2026-12-20,blocked,,UK,shopify,web,1K000-200-00012,1,38.31,,0.0,0.0,0.0,
+2026-12-21,blocked,,UK,shopify,web,WM-12005-801-O/S,1,60.01,Scale Umbrellas,0.22,0.437,0.15,Region UK: Open-Meteo forecast + archive (NWS not used) | Next-24h precip (Open-Meteo 24h model) 0.220 in (umbrella threshold 0.20 in; heavy 0.50 in) | Previous-24h rain (Open-Meteo archive) 0.114 in (residual threshold 0.50 in) | Daily max UV (Open-Meteo) 0.1 (threshold 8) | Triggered by: forecast precip ≥ 0.20 in
