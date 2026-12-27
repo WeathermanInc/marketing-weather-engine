@@ -1,315 +1,4 @@
 Date,Region,City,State,Lat,Lon,Umbrella_Revenue,Umbrella_Units,Non_Umbrella_Revenue,Non_Umbrella_Units,Observed_Precip_In,Is_Rainy,Verified_Match
-2026-12-20,CAN,Blainville,Quebec,45.6668,-73.8825,5.4399999999999995,0,0.0,0.0,0.03543307086614173,False,False
-2026-12-20,CAN,Brossard,Quebec,45.4501,-73.4658,3.92,0,0.0,0.0,0.011811023622047244,False,False
-2026-12-20,CAN,Burnaby,British Columbia,49.2664,-122.9526,51.36,0,0.0,0.0,0.3622047244094488,True,True
-2026-12-20,CAN,Calgary,Alberta,51.0501,-114.0853,83.75,0,0.0,0.0,0.0,False,False
-2026-12-20,CAN,Cote-Saint-Luc,Quebec,45.4654,-73.6659,3.33,0,0.0,0.0,0.015748031496062992,False,False
-2026-12-20,CAN,Dartmouth,Nova Scotia,44.6713,-63.5772,1.62,0,0.0,0.0,0.5039370078740157,True,True
-2026-12-20,CAN,Dieppe,New Brunswick,46.0784,-64.6874,6.21,0,0.0,0.0,0.10236220472440945,False,False
-2026-12-20,CAN,Dorval,Quebec,45.4473,-73.7534,3.73,0,0.0,0.0,0.01968503937007874,False,False
-2026-12-20,CAN,Edmonton,Alberta,53.5501,-113.4687,35.910000000000004,0,0.0,0.0,0.0,False,False
-2026-12-20,CAN,Fredericton,New Brunswick,45.9454,-66.6656,1.8900000000000001,0,0.0,0.0,0.003937007874015748,False,False
-2026-12-20,CAN,Guelph,Ontario,43.5459,-80.256,15.08,0,0.0,0.0,0.06692913385826771,False,False
-2026-12-20,CAN,Halifax,Nova Scotia,44.6427,-63.5769,12.02,0,0.0,0.0,0.547244094488189,True,True
-2026-12-20,CAN,Headingley,Manitoba,49.8753,-97.409,1.67,0,0.0,0.0,0.0,False,False
-2026-12-20,CAN,Kingston,Ontario,44.2298,-76.481,10.61,0,0.0,0.0,0.23622047244094488,True,True
-2026-12-20,CAN,Markham,Ontario,43.8668,-79.2663,19.89,0,0.0,0.0,0.15748031496062992,False,False
-2026-12-20,CAN,Moncton,New Brunswick,46.0945,-64.7965,2.98,0,0.0,0.0,0.1062992125984252,False,False
-2026-12-20,CAN,Montreal,Quebec,45.5088,-73.5878,49.13,0,0.0,0.0,0.015748031496062992,False,False
-2026-12-20,CAN,North Vancouver,British Columbia,49.3164,-123.0693,38.48,0,0.0,0.0,0.6417322834645669,True,True
-2026-12-20,CAN,Ottawa,Ontario,45.4112,-75.6981,80.71,0,0.0,0.0,0.07086614173228346,False,False
-2026-12-20,CAN,Paradise,Newfoundland and Labrador,47.5333,-52.9667,1.87,0,0.0,0.0,0.015748031496062992,False,False
-2026-12-20,CAN,Regina,Saskatchewan,50.4501,-104.6178,1.8,0,0.0,0.0,0.0,False,False
-2026-12-20,CAN,Saskatoon,Saskatchewan,52.1324,-106.6689,8.5,0,0.0,0.0,0.0,False,False
-2026-12-20,CAN,St. Albert,Alberta,53.6334,-113.6353,4.37,0,0.0,0.0,0.0,False,False
-2026-12-20,CAN,St. John'S,Newfoundland and Labrador,47.5649,-52.7093,1.99,0,0.0,0.0,0.015748031496062992,False,False
-2026-12-20,CAN,Surrey,British Columbia,49.1064,-122.8251,59.260000000000005,0,0.0,0.0,0.38582677165354334,True,True
-2026-12-20,CAN,Toronto,Ontario,43.7064,-79.3986,247.68,12,0.0,0.0,0.047244094488188976,False,False
-2026-12-20,CAN,Vancouver,British Columbia,49.2497,-123.1193,189.36,2,0.0,0.0,0.1377952755905512,False,False
-2026-12-20,CAN,Victoria,British Columbia,48.4359,-123.3516,44.72,0,0.0,0.0,0.011811023622047244,False,False
-2026-12-20,CAN,Wainwright,Alberta,52.8348,-110.8534,1.38,0,0.0,0.0,0.0,False,False
-2026-12-20,CAN,West Baptiste,Alberta,54.7502,-113.5688,0.8,0,0.0,0.0,0.0,False,False
-2026-12-20,CAN,Winnipeg,Manitoba,49.8844,-97.147,9.28,0,0.0,0.0,0.0,False,False
-2026-12-20,CAN,Yellow Grass,Saskatchewan,49.8001,-104.1678,2.26,0,0.0,0.0,0.0,False,False
-2026-12-20,UK,Aberdare,Wales,51.7144,-3.4492,0.4,0,0.0,0.0,0.007874015748031496,False,False
-2026-12-20,UK,Aberdeen,Scotland,57.1437,-2.0981,0.42,0,0.0,0.0,0.37401574803149606,True,True
-2026-12-20,UK,Aboyne,Scotland,57.0755,-2.7802,0.16,0,0.0,0.0,0.17322834645669294,False,False
-2026-12-20,UK,Balerno,Scotland,55.8844,-3.3398,0.2,0,0.0,0.0,0.2952755905511811,True,True
-2026-12-20,UK,Banchory,Scotland,57.0517,-2.4882,0.26,0,0.0,0.0,0.2952755905511811,True,True
-2026-12-20,UK,Barrhead,Scotland,55.7992,-4.3928,0.21,0,0.0,0.0,0.26377952755905515,True,True
-2026-12-20,UK,Belfast,Northern Ireland,54.5968,-5.9254,0.21,0,0.0,0.0,0.15748031496062992,False,False
-2026-12-20,UK,Birmingham,England,52.4814,-1.8998,0.87,0,0.0,0.0,0.0,False,False
-2026-12-20,UK,Brighton,England,50.8284,-0.1395,0.71,0,0.0,0.0,0.3976377952755905,True,True
-2026-12-20,UK,Bristol,England,51.4552,-2.5966,3.03,0,0.0,0.0,0.011811023622047244,False,False
-2026-12-20,UK,Cardiff,Wales,51.48,-3.18,0.57,0,0.0,0.0,0.007874015748031496,False,False
-2026-12-20,UK,Clarbeston Road,Wales,51.8514,-4.8806,0.19,0,0.0,0.0,0.41338582677165353,True,True
-2026-12-20,UK,Craigavon,Northern Ireland,54.4471,-6.387,0.19,0,0.0,0.0,0.22440944881889766,True,True
-2026-12-20,UK,Cwmbran,Wales,51.6545,-3.0228,0.19,0,0.0,0.0,0.0,False,False
-2026-12-20,UK,Dromara,Northern Ireland,54.3667,-6.0167,0.18,0,0.0,0.0,0.16929133858267714,False,False
-2026-12-20,UK,Dunfermline,Scotland,56.0716,-3.4589,0.42,0,0.0,0.0,0.43700787401574803,True,True
-2026-12-20,UK,Edinburgh,Scotland,55.9521,-3.1965,0.84,0,0.0,0.0,0.3622047244094488,True,True
-2026-12-20,UK,Glasgow,Scotland,55.8652,-4.2576,1.07,0,0.0,0.0,0.3661417322834646,True,True
-2026-12-20,UK,Hove,England,50.8309,-0.1672,0.87,0,0.0,0.0,0.3976377952755905,True,True
-2026-12-20,UK,Llanidloes,Wales,52.4498,-3.54,0.18,0,0.0,0.0,0.055118110236220465,False,False
-2026-12-20,UK,London,England,51.5085,-0.1257,22.42,1,0.0,0.0,0.003937007874015748,False,False
-2026-12-20,UK,Manchester,England,53.481,-2.2374,0.83,0,0.0,0.0,0.003937007874015748,False,False
-2026-12-20,UK,Merthyr Tydfil,Wales,51.7479,-3.3778,0.21,0,0.0,0.0,0.007874015748031496,False,False
-2026-12-20,UK,Newry,Northern Ireland,54.1784,-6.3374,0.39,0,0.0,0.0,0.35039370078740156,True,True
-2026-12-20,UK,Port Talbot,Wales,51.5924,-3.7802,0.22,0,0.0,0.0,0.01968503937007874,False,False
-2026-12-20,UK,Sheffield,England,53.383,-1.4659,1.3,0,0.0,0.0,0.0,False,False
-2026-12-20,UK,Swansea,Wales,51.6214,-3.9436,0.18,0,0.0,0.0,0.09448818897637795,False,False
-2026-12-20,UK,Swindon,England,51.558,-1.7812,1.59,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Aberdeen,South Dakota,45.4647,-98.4865,2.5,0,0.0,0.0,0.003937007874015748,False,False
-2026-12-20,US,Albuquerque,New Mexico,35.0845,-106.6511,90.03,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Alexandria,Virginia,38.8048,-77.0469,245.26,4,0.0,0.0,0.0,False,False
-2026-12-20,US,Alpharetta,Georgia,34.0754,-84.2941,76.6,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Ames,Iowa,42.0347,-93.6199,13.85,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Anchorage,Alaska,61.2181,-149.9003,22.03,0,0.0,0.0,0.003937007874015748,False,False
-2026-12-20,US,Ann Arbor,Michigan,42.2776,-83.7409,79.73,0,0.0,0.0,0.007874015748031496,False,False
-2026-12-20,US,Annapolis,Maryland,38.9786,-76.4918,55.93,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Appleton,Wisconsin,44.2619,-88.4154,17.6,0,0.0,0.0,0.03543307086614173,False,False
-2026-12-20,US,Arlington,Virginia,38.881,-77.1043,175.98,1,0.0,0.0,0.0,False,False
-2026-12-20,US,Astoria,New York,40.772,-73.9301,78.97,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Atlanta,Georgia,33.749,-84.388,348.21999999999997,5,0.0,0.0,0.0,False,False
-2026-12-20,US,Aurora,Colorado,39.7294,-104.8319,38.81,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Austin,Texas,30.2672,-97.7431,448.15,12,0.0,0.0,0.0,False,False
-2026-12-20,US,Baltimore,Maryland,39.2904,-76.6122,107.47,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Bangor,Maine,44.7988,-68.7726,8.63,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Barrington,Rhode Island,41.7407,-71.3087,22.79,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Baton Rouge,Louisiana,30.4433,-91.1875,120.76,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Beaverton,Oregon,45.4871,-122.8037,34.94,0,0.0,0.0,1.4606299212598426,True,True
-2026-12-20,US,Bellevue,Nebraska,41.1367,-95.8908,7.12,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Bellevue,Washington,47.6104,-122.2007,78.64,0,0.0,0.0,0.4606299212598425,True,True
-2026-12-20,US,Bentonville,Arkansas,36.3728,-94.2088,40.32,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Berkley,Massachusetts,41.8459,-71.0828,30.24,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Bethesda,Maryland,38.9807,-77.1003,112.34,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Billings,Montana,45.7833,-108.5007,18.44,0,0.0,0.0,0.5433070866141733,True,True
-2026-12-20,US,Birmingham,Alabama,33.5207,-86.8025,107.5,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Bismarck,North Dakota,46.8083,-100.7837,8.09,0,0.0,0.0,0.003937007874015748,False,False
-2026-12-20,US,Bloomfield Hills,Michigan,42.5836,-83.2455,52.38,0,0.0,0.0,0.011811023622047244,False,False
-2026-12-20,US,Bloomington,Indiana,39.1653,-86.5264,42.58,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Boca Raton,Florida,26.3587,-80.0831,173.63,1,0.0,0.0,0.0,False,False
-2026-12-20,US,Boise,Idaho,43.6135,-116.2034,48.07,0,0.0,0.0,0.051181102362204724,False,False
-2026-12-20,US,Boston,Massachusetts,42.3584,-71.0598,287.49,5,0.0,0.0,0.0,False,False
-2026-12-20,US,Bowling Green,Kentucky,36.9903,-86.4436,19.75,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Bozeman,Montana,45.6796,-111.0386,14.21,0,0.0,0.0,0.68503937007874,True,True
-2026-12-20,US,Broken Arrow,Oklahoma,36.0526,-95.7908,25.62,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Bronx,New York,40.8499,-73.8664,131.1,1,0.0,0.0,0.0,False,False
-2026-12-20,US,Brooklyn,New York,40.6501,-73.9496,1132.28,58,0.0,0.0,0.0,False,False
-2026-12-20,US,Burlington,Vermont,44.4759,-73.2121,10.5,0,0.0,0.0,0.023622047244094488,False,False
-2026-12-20,US,Cambridge,Massachusetts,42.3751,-71.1056,103.32,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Carmel,Indiana,39.9784,-86.118,78.52,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Carson City,Nevada,39.1638,-119.7674,6.47,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Casper,Wyoming,42.8666,-106.3131,3.09,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Cedar Rapids,Iowa,42.0083,-91.6441,28.71,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Chapel Hill,North Carolina,35.9132,-79.0558,67.8,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Charleston,South Carolina,32.7763,-79.9328,93.06,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Charleston,West Virginia,38.3498,-81.6326,12.41,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Charlotte,North Carolina,35.2271,-80.8431,305.59,5,0.0,0.0,0.0,False,False
-2026-12-20,US,Chattanooga,Tennessee,35.0456,-85.3097,53.19,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Chesterfield,Missouri,38.6631,-90.5771,44.63,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Cheyenne,Wyoming,41.14,-104.8202,14.56,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Chicago,Illinois,41.85,-87.65,850.8299999999999,42,0.0,0.0,0.015748031496062992,False,False
-2026-12-20,US,Cincinnati,Ohio,39.1271,-84.5144,214.97,1,0.0,0.0,0.0,False,False
-2026-12-20,US,Cleveland,Ohio,41.4995,-81.6954,43.32,0,0.0,0.0,0.003937007874015748,False,False
-2026-12-20,US,Cody,Wyoming,44.5263,-109.0565,4.05,0,0.0,0.0,0.1811023622047244,False,False
-2026-12-20,US,Coeur D'Alene,Idaho,47.6777,-116.7805,3.04,0,0.0,0.0,0.13385826771653542,False,False
-2026-12-20,US,Colorado Springs,Colorado,38.8339,-104.8214,84.0,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Columbia,South Carolina,34.0007,-81.0348,66.71,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Columbus,Ohio,39.9612,-82.9988,179.36,1,0.0,0.0,0.0,False,False
-2026-12-20,US,Cordova,Alaska,60.5432,-145.7587,8.57,0,0.0,0.0,0.01968503937007874,False,False
-2026-12-20,US,Cranston,Rhode Island,41.7798,-71.4373,12.030000000000001,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Dallas,Texas,32.7831,-96.8067,434.76,7,0.0,0.0,0.0,False,False
-2026-12-20,US,Dayton,Ohio,39.759,-84.1916,68.53,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Decatur,Georgia,33.7748,-84.2963,57.72,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Denver,Colorado,39.7392,-104.9847,162.62,1,0.0,0.0,0.0,False,False
-2026-12-20,US,Des Moines,Iowa,41.6005,-93.6091,19.67,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Dickinson,North Dakota,46.8792,-102.7896,7.61,0,0.0,0.0,0.007874015748031496,False,False
-2026-12-20,US,Downers Grove,Illinois,41.8089,-88.0112,41.88,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Doylestown,Pennsylvania,40.3101,-75.1299,46.81,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Dublin,Ohio,40.0992,-83.1141,47.25,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Durham,North Carolina,35.994,-78.8986,64.52,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Eagle,Idaho,43.6954,-116.354,13.1,0,0.0,0.0,0.06692913385826771,False,False
-2026-12-20,US,Eagle Mountain,Utah,40.3144,-111.9849,3.89,0,0.0,0.0,0.0,False,False
-2026-12-20,US,East Greenwich,Rhode Island,41.6604,-71.4559,10.73,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Eden Prairie,Minnesota,44.8547,-93.4708,23.67,0,0.0,0.0,0.015748031496062992,False,False
-2026-12-20,US,Edmond,Oklahoma,35.6528,-97.4781,109.99000000000001,1,0.0,0.0,0.0,False,False
-2026-12-20,US,Eliot,Maine,43.1531,-70.8001,6.74,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Elkhorn,Nebraska,41.345,-96.256,16.95,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Essex Junction,Vermont,44.4906,-73.111,6.99,0,0.0,0.0,0.01968503937007874,False,False
-2026-12-20,US,Eugene,Oregon,44.0521,-123.0868,37.08,0,0.0,0.0,0.984251968503937,True,True
-2026-12-20,US,Evanston,Illinois,42.0411,-87.6901,51.39,0,0.0,0.0,0.051181102362204724,False,False
-2026-12-20,US,Ewa Beach,Hawaii,21.3156,-158.0072,47.69,0,0.0,0.0,0.007874015748031496,False,False
-2026-12-20,US,Exeter,New Hampshire,42.9815,-70.9478,10.870000000000001,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Fairbanks,Alaska,64.8378,-147.7164,6.49,0,0.0,0.0,0.06692913385826771,False,False
-2026-12-20,US,Fairfax,Virginia,38.8462,-77.3064,84.98,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Fairfield,Connecticut,41.1412,-73.2637,45.11,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Fairhope,Alabama,30.523,-87.9033,28.37,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Falmouth,Maine,43.7295,-70.242,12.030000000000001,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Fargo,North Dakota,46.8772,-96.7898,19.05,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Fayetteville,Arkansas,36.0626,-94.1574,27.25,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Fort Collins,Colorado,40.5853,-105.0844,40.410000000000004,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Fort Wayne,Indiana,41.1306,-85.1289,59.09,0,0.0,0.0,0.007874015748031496,False,False
-2026-12-20,US,Fort Worth,Texas,32.7254,-97.3208,180.84,1,0.0,0.0,0.0,False,False
-2026-12-20,US,Franklin,Tennessee,35.9251,-86.8689,87.12,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Gilbert,Arizona,33.3528,-111.789,38.81,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Grand Forks,North Dakota,47.9253,-97.0328,2.57,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Grand Rapids,Michigan,42.9634,-85.6681,87.34,0,0.0,0.0,0.01968503937007874,False,False
-2026-12-20,US,Great Falls,Montana,47.5002,-111.3008,8.51,0,0.0,0.0,0.15354330708661418,False,False
-2026-12-20,US,Greenville,South Carolina,34.8526,-82.394,103.83,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Greenwich,Connecticut,41.0265,-73.6285,122.19,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Gulfport,Mississippi,30.3674,-89.0928,18.79,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Hampton,New Hampshire,42.9376,-70.8389,16.89,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Hattiesburg,Mississippi,31.3271,-89.2903,10.38,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Henderson,Nevada,36.0397,-114.9819,64.13,2,0.0,0.0,0.0,False,False
-2026-12-20,US,Hoboken,New Jersey,40.744,-74.0324,87.61,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Honolulu,Hawaii,21.3069,-157.8583,241.51,1,0.0,0.0,0.06692913385826771,False,False
-2026-12-20,US,Houston,Texas,29.7633,-95.3633,801.64,24,0.0,0.0,0.7716535433070867,True,True
-2026-12-20,US,Huntington,West Virginia,38.4192,-82.4452,14.42,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Huntsville,Alabama,34.7304,-86.5859,85.96000000000001,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Hurricane,West Virginia,38.4326,-82.0201,7.54,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Hyde Park,Vermont,44.5939,-72.6165,5.95,0,0.0,0.0,0.003937007874015748,False,False
-2026-12-20,US,Indianapolis,Indiana,39.7684,-86.158,139.46,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Iowa City,Iowa,41.6611,-91.5302,21.06,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Jackson,Mississippi,32.2988,-90.1848,11.6,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Jersey City,New Jersey,40.7282,-74.0776,169.64000000000001,1,0.0,0.0,0.0,False,False
-2026-12-20,US,Jonesboro,Arkansas,35.8423,-90.7043,27.2,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Kailua,Hawaii,21.4024,-157.7405,33.52,0,0.0,0.0,0.2874015748031496,True,True
-2026-12-20,US,Kalispell,Montana,48.1958,-114.3129,10.42,0,0.0,0.0,0.2047244094488189,True,True
-2026-12-20,US,Kaneohe,Hawaii,21.3999,-157.799,30.67,0,0.0,0.0,0.2874015748031496,True,True
-2026-12-20,US,Kansas City,Missouri,39.0997,-94.5786,85.36,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Knoxville,Tennessee,35.9606,-83.9207,119.43,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Kuna,Idaho,43.4918,-116.4201,21.93,0,0.0,0.0,0.01968503937007874,False,False
-2026-12-20,US,Lafayette,Louisiana,30.2241,-92.0198,70.78,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Lake Oswego,Oregon,45.4207,-122.6706,52.28,0,0.0,0.0,1.4055118110236222,True,True
-2026-12-20,US,Lancaster,Pennsylvania,40.0379,-76.3055,52.32,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Las Cruces,New Mexico,32.3123,-106.7783,20.76,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Las Vegas,Nevada,36.175,-115.1372,174.18,1,0.0,0.0,0.0,False,False
-2026-12-20,US,Lawrence,Kansas,38.9717,-95.2352,20.22,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Leawood,Kansas,38.9667,-94.6169,18.65,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Lennox,South Dakota,43.3541,-96.892,5.36,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Lewes,Delaware,38.7746,-75.1393,26.63,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Lexington,Kentucky,37.9887,-84.4777,104.78999999999999,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Lincoln,Nebraska,40.8,-96.667,30.53,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Little Rock,Arkansas,34.7465,-92.2896,74.01,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Littleton,Colorado,39.6133,-105.0166,47.21,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Los Alamos,New Mexico,35.8881,-106.307,9.33,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Los Angeles,California,34.0522,-118.2437,700.78,37,0.0,0.0,0.0,False,False
-2026-12-20,US,Louisville,Kentucky,38.2542,-85.7594,151.9,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Macomb,Michigan,42.7009,-82.9591,27.06,0,0.0,0.0,0.031496062992125984,False,False
-2026-12-20,US,Madison,Alabama,34.6993,-86.7483,33.92,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Madison,Mississippi,32.4618,-90.1154,21.61,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Madison,South Dakota,44.0061,-97.114,3.67,0,0.0,0.0,0.007874015748031496,False,False
-2026-12-20,US,Madison,Wisconsin,43.073,-89.4012,59.730000000000004,0,0.0,0.0,0.007874015748031496,False,False
-2026-12-20,US,Manchester,New Hampshire,42.9956,-71.4548,24.54,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Marietta,Georgia,33.9526,-84.5499,162.86,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Memphis,Tennessee,35.1495,-90.049,92.68,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Meridian,Idaho,43.6121,-116.3915,28.44,0,0.0,0.0,0.055118110236220465,False,False
-2026-12-20,US,Mesa,Arizona,33.4223,-111.8226,39.97,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Metairie,Louisiana,29.9841,-90.1528,43.18,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Miami,Florida,25.7743,-80.1937,783.3100000000001,17,0.0,0.0,0.011811023622047244,False,False
-2026-12-20,US,Middlesboro,Kentucky,36.6084,-83.7166,6.64,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Middletown,Delaware,39.4496,-75.7163,13.8,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Mililani,Hawaii,21.4504,-158.015,25.87,0,0.0,0.0,0.07874015748031496,False,False
-2026-12-20,US,Milwaukee,Wisconsin,43.0389,-87.9065,75.19,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Minneapolis,Minnesota,44.98,-93.2638,151.19,1,0.0,0.0,0.26377952755905515,True,True
-2026-12-20,US,Minnetonka,Minnesota,44.9133,-93.5033,19.52,0,0.0,0.0,0.015748031496062992,False,False
-2026-12-20,US,Missoula,Montana,46.8722,-113.994,8.18,0,0.0,0.0,0.40551181102362205,True,True
-2026-12-20,US,Mobile,Alabama,30.6944,-88.043,46.95,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Morgantown,West Virginia,39.6295,-79.9559,29.47,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Morristown,New Jersey,40.7968,-74.4815,58.77,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Mount Pleasant,South Carolina,32.7941,-79.8626,61.02,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Myrtle Beach,South Carolina,33.6891,-78.8867,71.29,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Naperville,Illinois,41.7859,-88.1473,87.52,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Naples,Florida,26.1423,-81.796,220.66,1,0.0,0.0,0.0,False,False
-2026-12-20,US,Nashua,New Hampshire,42.7654,-71.4676,24.830000000000002,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Nashville,Tennessee,36.1659,-86.7844,205.13,1,0.0,0.0,0.0,False,False
-2026-12-20,US,New Canaan,Connecticut,41.1468,-73.4948,48.3,0,0.0,0.0,0.0,False,False
-2026-12-20,US,New Castle,Delaware,39.6595,-75.5636,28.55,0,0.0,0.0,0.0,False,False
-2026-12-20,US,New Orleans,Louisiana,29.9546,-90.0751,93.22,0,0.0,0.0,0.0,False,False
-2026-12-20,US,New York,New York,40.7143,-74.006,2258.63,94,0.0,0.0,0.0,False,False
-2026-12-20,US,Newark,Delaware,39.6837,-75.7497,31.01,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Norman,Oklahoma,35.2226,-97.4395,33.11,0,0.0,0.0,0.0,False,False
-2026-12-20,US,North Las Vegas,Nevada,36.1989,-115.1175,6.07,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Norwalk,Connecticut,41.1176,-73.4079,39.4,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Oakland,California,37.8044,-122.2708,193.49,3,0.0,0.0,0.08661417322834647,False,False
-2026-12-20,US,Oklahoma City,Oklahoma,35.4676,-97.5164,66.52,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Olathe,Kansas,38.8814,-94.8191,33.46,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Omaha,Nebraska,41.2563,-95.9404,67.23,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Orlando,Florida,28.5383,-81.3792,282.34,3,0.0,0.0,0.0,False,False
-2026-12-20,US,Overland Park,Kansas,38.9822,-94.6708,62.77,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Paducah,Kentucky,37.0834,-88.6,24.080000000000002,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Papillion,Nebraska,41.1544,-96.0422,10.81,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Park City,Utah,40.6461,-111.498,21.0,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Philadelphia,Pennsylvania,39.9524,-75.1636,315.99,6,0.0,0.0,0.0,False,False
-2026-12-20,US,Phoenix,Arizona,33.4484,-112.074,132.92,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Pittsburgh,Pennsylvania,40.4406,-79.9959,196.59,2,0.0,0.0,0.0,False,False
-2026-12-20,US,Plymouth,Michigan,42.3714,-83.4702,31.26,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Plymouth,Minnesota,45.0105,-93.4555,35.08,0,0.0,0.0,0.027559055118110232,False,False
-2026-12-20,US,Portland,Maine,43.6574,-70.2589,26.29,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Portland,Oregon,45.5234,-122.6762,295.88,5,0.0,0.0,1.263779527559055,True,True
-2026-12-20,US,Portsmouth,New Hampshire,43.077,-70.7577,15.030000000000001,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Princeton,New Jersey,40.3487,-74.659,43.96,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Providence,Rhode Island,41.824,-71.4128,42.72,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Raleigh,North Carolina,35.7721,-78.6386,194.74,1,0.0,0.0,0.0,False,False
-2026-12-20,US,Rapid City,South Dakota,44.0805,-103.231,9.2,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Reading,Massachusetts,42.5256,-71.0953,274.96,18,0.0,0.0,0.0,False,False
-2026-12-20,US,Reno,Nevada,39.5296,-119.8138,57.16,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Richmond,Virginia,37.5538,-77.4603,136.22,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Rock Springs,Wyoming,41.5875,-109.2029,9.42,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Rockville,Maryland,39.084,-77.1528,59.49,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Rogers,Arkansas,36.332,-94.1185,29.650000000000002,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Saint Charles,Missouri,38.7839,-90.4812,32.33,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Saint Louis,Missouri,38.6517,-90.2053,145.66,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Saint Paul,Minnesota,44.9444,-93.0933,76.14,0,0.0,0.0,0.11811023622047244,False,False
-2026-12-20,US,Salem,Oregon,44.9429,-123.0351,30.47,0,0.0,0.0,1.3149606299212597,True,True
-2026-12-20,US,Salt Lake City,Utah,40.7608,-111.891,48.87,0,0.0,0.0,0.0,False,False
-2026-12-20,US,San Antonio,Texas,29.4241,-98.4936,221.9,2,0.0,0.0,0.06692913385826771,False,False
-2026-12-20,US,San Diego,California,32.7157,-117.1647,357.89,9,0.0,0.0,0.0,False,False
-2026-12-20,US,San Francisco,California,37.7749,-122.4194,721.73,30,0.0,0.0,0.08267716535433071,False,False
-2026-12-20,US,San Jose,California,37.3394,-121.895,283.55,5,0.0,0.0,0.0,False,False
-2026-12-20,US,Sandy,Utah,40.5916,-111.8841,17.03,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Santa Fe,New Mexico,35.687,-105.9378,29.34,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Savannah,Georgia,32.0835,-81.0998,92.55,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Scarborough,Maine,43.5781,-70.3217,17.45,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Scottsdale,Arizona,33.5092,-111.899,108.13,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Seattle,Washington,47.6062,-122.3321,445.53,15,0.0,0.0,0.5078740157480315,True,True
-2026-12-20,US,Sheridan,Wyoming,44.7972,-106.9562,11.88,0,0.0,0.0,0.25196850393700787,True,True
-2026-12-20,US,Shreveport,Louisiana,32.5251,-93.7502,84.03,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Silver Spring,Maryland,38.9907,-77.0261,63.78,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Sioux Falls,South Dakota,43.55,-96.7003,17.6,0,0.0,0.0,0.011811023622047244,False,False
-2026-12-20,US,Sitka,Alaska,57.0532,-135.3309,4.56,0,0.0,0.0,0.2992125984251968,True,True
-2026-12-20,US,Somerville,Massachusetts,42.3876,-71.0995,52.82,0,0.0,0.0,0.0,False,False
-2026-12-20,US,South Burlington,Vermont,44.467,-73.171,13.49,0,0.0,0.0,0.023622047244094488,False,False
-2026-12-20,US,South Jordan,Utah,40.5622,-111.9297,26.32,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Southaven,Mississippi,34.989,-90.0126,12.25,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Spokane,Washington,47.6569,-117.425,27.98,0,0.0,0.0,0.11417322834645668,False,False
-2026-12-20,US,Springfield,Missouri,37.2153,-93.2982,32.72,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Stamford,Connecticut,41.0534,-73.5387,46.93,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Staten Island,New York,40.5623,-74.1399,143.85,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Stowe,Vermont,44.4653,-72.6846,9.36,0,0.0,0.0,0.003937007874015748,False,False
-2026-12-20,US,Tacoma,Washington,47.2529,-122.4443,64.69,0,0.0,0.0,0.5905511811023622,True,True
-2026-12-20,US,Tampa,Florida,27.9475,-82.4584,201.33,1,0.0,0.0,0.0,False,False
-2026-12-20,US,Tijeras,New Mexico,35.0809,-106.3881,8.38,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Tucson,Arizona,32.2217,-110.9265,116.39,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Tulsa,Oklahoma,36.154,-95.9928,130.28,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Vancouver,Washington,45.6387,-122.6615,78.75,0,0.0,0.0,1.3976377952755905,True,True
-2026-12-20,US,Virginia Beach,Virginia,36.8529,-75.978,138.54,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Warwick,Rhode Island,41.7001,-71.4162,13.66,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Washington,District of Columbia,38.8951,-77.0364,509.62,15,0.0,0.0,0.0,False,False
-2026-12-20,US,Wasilla,Alaska,61.5809,-149.4415,2.93,0,0.0,0.0,0.027559055118110232,False,False
-2026-12-20,US,Waukesha,Wisconsin,43.0117,-88.2315,19.06,0,0.0,0.0,0.0,False,False
-2026-12-20,US,West Chester,Pennsylvania,39.961,-75.608,50.800000000000004,0,0.0,0.0,0.0,False,False
-2026-12-20,US,West Des Moines,Iowa,41.5772,-93.7113,16.07,0,0.0,0.0,0.0,False,False
-2026-12-20,US,West Fargo,North Dakota,46.875,-96.9004,11.43,0,0.0,0.0,0.0,False,False
-2026-12-20,US,West Lafayette,Indiana,40.4259,-86.9081,26.47,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Westfield,New Jersey,40.659,-74.3474,53.68,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Wheeling,West Virginia,40.064,-80.7209,16.61,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Whitefish Bay,Wisconsin,43.1133,-87.9001,19.41,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Wichita,Kansas,37.6922,-97.3375,67.35000000000001,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Wilmette,Illinois,42.0722,-87.7228,47.5,0,0.0,0.0,0.051181102362204724,False,False
-2026-12-20,US,Wilmington,Delaware,39.746,-75.5466,80.23,0,0.0,0.0,0.0,False,False
-2026-12-20,US,Wilmington,North Carolina,34.2356,-77.946,90.86,0,0.0,0.0,0.0,False,False
 2026-12-21,CAN,Blainville,Quebec,45.6668,-73.8825,2.03,0,0.0,0.0,0.21653543307086615,True,True
 2026-12-21,CAN,Brossard,Quebec,45.4501,-73.4658,1.48,0,0.0,0.0,0.19685039370078738,False,False
 2026-12-21,CAN,Burnaby,British Columbia,49.2664,-122.9526,19.28,0,0.0,0.0,0.011811023622047244,False,False
@@ -1753,254 +1442,533 @@ Date,Region,City,State,Lat,Lon,Umbrella_Revenue,Umbrella_Units,Non_Umbrella_Reve
 2026-12-25,US,Wilmette,Illinois,42.0722,-87.7228,18.080000000000002,0,0.0,0.0,0.003937007874015748,False,False
 2026-12-25,US,Wilmington,Delaware,39.746,-75.5466,30.39,0,0.0,0.0,0.5826771653543308,True,True
 2026-12-25,US,Wilmington,North Carolina,34.2356,-77.946,34.46,0,0.0,0.0,0.468503937007874,True,True
-2026-12-26,US,Aberdeen,South Dakota,45.4647,-98.4865,0.12,0,0.01,0.0,0.0,False,False
-2026-12-26,US,Albuquerque,New Mexico,35.0845,-106.6511,4.720000000000001,0,0.19,0.0,0.0,False,False
-2026-12-26,US,Alexandria,Virginia,38.8048,-77.0469,12.83,0,0.54,0.0,0.0,False,False
-2026-12-26,US,Alpharetta,Georgia,34.0754,-84.2941,3.95,0,0.17,0.0,0.0,False,False
-2026-12-26,US,Ames,Iowa,42.0347,-93.6199,0.73,0,0.03,0.0,0.0,False,False
-2026-12-26,US,Anchorage,Alaska,61.2181,-149.9003,1.13,0,0.05,0.0,0.003937007874015748,False,False
-2026-12-26,US,Ann Arbor,Michigan,42.2776,-83.7409,4.14,0,0.17,0.0,0.015748031496062992,False,False
-2026-12-26,US,Annapolis,Maryland,38.9786,-76.4918,2.93,0,0.12,0.0,0.0,False,False
-2026-12-26,US,Appleton,Wisconsin,44.2619,-88.4154,0.92,0,0.04,0.0,0.0,False,False
-2026-12-26,US,Arlington,Virginia,38.881,-77.1043,9.18,0,0.39,0.0,0.0,False,False
-2026-12-26,US,Astoria,New York,40.772,-73.9301,4.12,0,0.17,0.0,0.0,False,False
-2026-12-26,US,Atlanta,Georgia,33.749,-84.388,18.18,0,0.77,0.0,0.0,False,False
-2026-12-26,US,Aurora,Colorado,39.7294,-104.8319,2.0300000000000002,0,0.09,0.0,0.0,False,False
-2026-12-26,US,Austin,Texas,30.2672,-97.7431,23.41,0,0.99,0.0,0.0,False,False
-2026-12-26,US,Baltimore,Maryland,39.2904,-76.6122,5.59,0,0.24,0.0,0.0,False,False
-2026-12-26,US,Bangor,Maine,44.7988,-68.7726,0.45,0,0.02,0.0,0.0,False,False
-2026-12-26,US,Barrington,Rhode Island,41.7407,-71.3087,1.19,0,0.05,0.0,0.0,False,False
-2026-12-26,US,Baton Rouge,Louisiana,30.4433,-91.1875,6.31,0,0.27,0.0,0.023622047244094488,False,False
-2026-12-26,US,Beaverton,Oregon,45.4871,-122.8037,1.84,0,0.08,0.0,0.4763779527559055,True,True
-2026-12-26,US,Bellevue,Nebraska,41.1367,-95.8908,0.36,0,0.02,0.0,0.0,False,False
-2026-12-26,US,Bellevue,Washington,47.6104,-122.2007,4.07,0,0.17,0.0,0.22047244094488186,True,True
-2026-12-26,US,Bentonville,Arkansas,36.3728,-94.2088,2.11,0,0.08,0.0,0.0,False,False
-2026-12-26,US,Berkley,Massachusetts,41.8459,-71.0828,1.57,0,0.07,0.0,0.0,False,False
-2026-12-26,US,Bethesda,Maryland,38.9807,-77.1003,5.83,0,0.25,0.0,0.0,False,False
-2026-12-26,US,Billings,Montana,45.7833,-108.5007,0.9400000000000001,0,0.04,0.0,0.0,False,False
-2026-12-26,US,Birmingham,Alabama,33.5207,-86.8025,5.640000000000001,0,0.24,0.0,0.0,False,False
-2026-12-26,US,Bismarck,North Dakota,46.8083,-100.7837,0.42,0,0.02,0.0,0.0,False,False
-2026-12-26,US,Bloomfield Hills,Michigan,42.5836,-83.2455,2.75,0,0.12,0.0,0.027559055118110232,False,False
-2026-12-26,US,Bloomington,Indiana,39.1653,-86.5264,2.24,0,0.09,0.0,0.0,False,False
-2026-12-26,US,Boca Raton,Florida,26.3587,-80.0831,9.06,0,0.39,0.0,0.0,False,False
-2026-12-26,US,Boise,Idaho,43.6135,-116.2034,2.5,0,0.1,0.0,0.007874015748031496,False,False
-2026-12-26,US,Boston,Massachusetts,42.3584,-71.0598,15.02,0,0.63,0.0,0.0,False,False
-2026-12-26,US,Bowling Green,Kentucky,36.9903,-86.4436,1.04,0,0.04,0.0,0.0,False,False
-2026-12-26,US,Bozeman,Montana,45.6796,-111.0386,0.73,0,0.03,0.0,0.23228346456692914,True,True
-2026-12-26,US,Broken Arrow,Oklahoma,36.0526,-95.7908,1.32,0,0.05,0.0,0.0,False,False
-2026-12-26,US,Bronx,New York,40.8499,-73.8664,6.84,0,0.28,0.0,0.0,False,False
-2026-12-26,US,Brooklyn,New York,40.6501,-73.9496,59.17,5,2.5,0.0,0.0,False,False
-2026-12-26,US,Burlington,Vermont,44.4759,-73.2121,0.57,0,0.02,0.0,0.011811023622047244,False,False
-2026-12-26,US,Cambridge,Massachusetts,42.3751,-71.1056,5.37,0,0.23,0.0,0.0,False,False
-2026-12-26,US,Carmel,Indiana,39.9784,-86.118,4.11,0,0.17,0.0,0.0,False,False
-2026-12-26,US,Carson City,Nevada,39.1638,-119.7674,0.33,0,0.01,0.0,0.39370078740157477,True,True
-2026-12-26,US,Casper,Wyoming,42.8666,-106.3131,0.17,0,0.01,0.0,0.11023622047244093,False,False
-2026-12-26,US,Cedar Rapids,Iowa,42.0083,-91.6441,1.49,0,0.06,0.0,0.0,False,False
-2026-12-26,US,Chapel Hill,North Carolina,35.9132,-79.0558,3.55,0,0.15,0.0,0.0,False,False
-2026-12-26,US,Charleston,South Carolina,32.7763,-79.9328,4.8100000000000005,0,0.2,0.0,0.0,False,False
-2026-12-26,US,Charleston,West Virginia,38.3498,-81.6326,0.61,0,0.02,0.0,0.0,False,False
-2026-12-26,US,Charlotte,North Carolina,35.2271,-80.8431,15.98,0,0.67,0.0,0.0,False,False
-2026-12-26,US,Chattanooga,Tennessee,35.0456,-85.3097,2.7800000000000002,0,0.12,0.0,0.0,False,False
-2026-12-26,US,Chesterfield,Missouri,38.6631,-90.5771,2.3200000000000003,0,0.1,0.0,0.0,False,False
-2026-12-26,US,Cheyenne,Wyoming,41.14,-104.8202,0.76,0,0.03,0.0,0.0,False,False
-2026-12-26,US,Chicago,Illinois,41.85,-87.65,44.43,2,1.88,0.0,0.03543307086614173,False,False
-2026-12-26,US,Cincinnati,Ohio,39.1271,-84.5144,11.21,0,0.48,0.0,0.0,False,False
-2026-12-26,US,Cleveland,Ohio,41.4995,-81.6954,2.27,0,0.1,0.0,0.0,False,False
-2026-12-26,US,Cody,Wyoming,44.5263,-109.0565,0.22,0,0.01,0.0,0.0,False,False
-2026-12-26,US,Coeur D'Alene,Idaho,47.6777,-116.7805,0.17,0,0.01,0.0,0.0748031496062992,False,False
-2026-12-26,US,Colorado Springs,Colorado,38.8339,-104.8214,4.39,0,0.19,0.0,0.0,False,False
-2026-12-26,US,Columbia,South Carolina,34.0007,-81.0348,3.48,0,0.15,0.0,0.0,False,False
-2026-12-26,US,Columbus,Ohio,39.9612,-82.9988,9.36,0,0.4,0.0,0.0,False,False
-2026-12-26,US,Cordova,Alaska,60.5432,-145.7587,0.45,0,0.02,0.0,0.8740157480314961,True,True
-2026-12-26,US,Cranston,Rhode Island,41.7798,-71.4373,0.63,0,0.03,0.0,0.0,False,False
-2026-12-26,US,Dallas,Texas,32.7831,-96.8067,22.68,0,0.96,0.0,0.0,False,False
-2026-12-26,US,Dayton,Ohio,39.759,-84.1916,3.54,0,0.15,0.0,0.0,False,False
-2026-12-26,US,Decatur,Georgia,33.7748,-84.2963,3.02,0,0.13,0.0,0.0,False,False
-2026-12-26,US,Denver,Colorado,39.7392,-104.9847,8.5,0,0.36,0.0,0.0,False,False
-2026-12-26,US,Des Moines,Iowa,41.6005,-93.6091,1.03,0,0.04,0.0,0.0,False,False
-2026-12-26,US,Dickinson,North Dakota,46.8792,-102.7896,0.38,0,0.02,0.0,0.0,False,False
-2026-12-26,US,Downers Grove,Illinois,41.8089,-88.0112,2.2,0,0.1,0.0,0.031496062992125984,False,False
-2026-12-26,US,Doylestown,Pennsylvania,40.3101,-75.1299,2.46,0,0.1,0.0,0.0,False,False
-2026-12-26,US,Dublin,Ohio,40.0992,-83.1141,2.46,0,0.1,0.0,0.0,False,False
-2026-12-26,US,Durham,North Carolina,35.994,-78.8986,3.37,0,0.14,0.0,0.0,False,False
-2026-12-26,US,Eagle,Idaho,43.6954,-116.354,0.68,0,0.03,0.0,0.007874015748031496,False,False
-2026-12-26,US,Eagle Mountain,Utah,40.3144,-111.9849,0.21,0,0.01,0.0,0.0,False,False
-2026-12-26,US,East Greenwich,Rhode Island,41.6604,-71.4559,0.57,0,0.02,0.0,0.0,False,False
-2026-12-26,US,Eden Prairie,Minnesota,44.8547,-93.4708,1.25,0,0.05,0.0,0.0,False,False
-2026-12-26,US,Edmond,Oklahoma,35.6528,-97.4781,5.76,0,0.24,0.0,0.0,False,False
-2026-12-26,US,Eliot,Maine,43.1531,-70.8001,0.34,0,0.01,0.0,0.0,False,False
-2026-12-26,US,Elkhorn,Nebraska,41.345,-96.256,0.9,0,0.04,0.0,0.0,False,False
-2026-12-26,US,Essex Junction,Vermont,44.4906,-73.111,0.36,0,0.02,0.0,0.031496062992125984,False,False
-2026-12-26,US,Eugene,Oregon,44.0521,-123.0868,1.9300000000000002,0,0.08,0.0,0.5866141732283464,True,True
-2026-12-26,US,Evanston,Illinois,42.0411,-87.6901,2.65,0,0.11,0.0,0.015748031496062992,False,False
-2026-12-26,US,Ewa Beach,Hawaii,21.3156,-158.0072,2.48,0,0.1,0.0,0.003937007874015748,False,False
-2026-12-26,US,Exeter,New Hampshire,42.9815,-70.9478,0.57,0,0.02,0.0,0.0,False,False
-2026-12-26,US,Fairbanks,Alaska,64.8378,-147.7164,0.32,0,0.01,0.0,0.0,False,False
-2026-12-26,US,Fairfax,Virginia,38.8462,-77.3064,4.45,0,0.18,0.0,0.0,False,False
-2026-12-26,US,Fairfield,Connecticut,41.1412,-73.2637,2.35,0,0.1,0.0,0.0,False,False
-2026-12-26,US,Fairhope,Alabama,30.523,-87.9033,1.46,0,0.06,0.0,0.0,False,False
-2026-12-26,US,Falmouth,Maine,43.7295,-70.242,0.63,0,0.03,0.0,0.0,False,False
-2026-12-26,US,Fargo,North Dakota,46.8772,-96.7898,1.01,0,0.04,0.0,0.0,False,False
-2026-12-26,US,Fayetteville,Arkansas,36.0626,-94.1574,1.4200000000000002,0,0.06,0.0,0.003937007874015748,False,False
-2026-12-26,US,Fort Collins,Colorado,40.5853,-105.0844,2.12,0,0.09,0.0,0.0,False,False
-2026-12-26,US,Fort Wayne,Indiana,41.1306,-85.1289,3.07,0,0.13,0.0,0.0,False,False
-2026-12-26,US,Fort Worth,Texas,32.7254,-97.3208,9.45,0,0.39,0.0,0.0,False,False
-2026-12-26,US,Franklin,Tennessee,35.9251,-86.8689,4.54,0,0.19,0.0,0.0,False,False
-2026-12-26,US,Gilbert,Arizona,33.3528,-111.789,2.0300000000000002,0,0.09,0.0,0.0,False,False
-2026-12-26,US,Grand Forks,North Dakota,47.9253,-97.0328,0.12,0,0.01,0.0,0.0,False,False
-2026-12-26,US,Grand Rapids,Michigan,42.9634,-85.6681,4.55,0,0.19,0.0,0.011811023622047244,False,False
-2026-12-26,US,Great Falls,Montana,47.5002,-111.3008,0.45,0,0.02,0.0,0.0,False,False
-2026-12-26,US,Greenville,South Carolina,34.8526,-82.394,5.41,0,0.22,0.0,0.0,False,False
-2026-12-26,US,Greenwich,Connecticut,41.0265,-73.6285,6.34,0,0.27,0.0,0.0,False,False
-2026-12-26,US,Gulfport,Mississippi,30.3674,-89.0928,1.0,0,0.04,0.0,0.0,False,False
-2026-12-26,US,Hampton,New Hampshire,42.9376,-70.8389,0.9,0,0.04,0.0,0.0,False,False
-2026-12-26,US,Hattiesburg,Mississippi,31.3271,-89.2903,0.55,0,0.02,0.0,0.011811023622047244,False,False
-2026-12-26,US,Henderson,Nevada,36.0397,-114.9819,3.33,0,0.14,0.0,0.0,False,False
-2026-12-26,US,Hoboken,New Jersey,40.744,-74.0324,4.5600000000000005,0,0.19,0.0,0.0,False,False
-2026-12-26,US,Honolulu,Hawaii,21.3069,-157.8583,12.66,0,0.53,0.0,0.07874015748031496,False,False
-2026-12-26,US,Houston,Texas,29.7633,-95.3633,41.9,0,1.77,0.0,0.015748031496062992,False,False
-2026-12-26,US,Huntington,West Virginia,38.4192,-82.4452,0.76,0,0.03,0.0,0.0,False,False
-2026-12-26,US,Huntsville,Alabama,34.7304,-86.5859,4.51,0,0.19,0.0,0.0,False,False
-2026-12-26,US,Hurricane,West Virginia,38.4326,-82.0201,0.38,0,0.02,0.0,0.0,False,False
-2026-12-26,US,Hyde Park,Vermont,44.5939,-72.6165,0.31,0,0.01,0.0,0.047244094488188976,False,False
-2026-12-26,US,Indianapolis,Indiana,39.7684,-86.158,7.32,0,0.31,0.0,0.0,False,False
-2026-12-26,US,Iowa City,Iowa,41.6611,-91.5302,1.1,0,0.04,0.0,0.0,False,False
-2026-12-26,US,Jackson,Mississippi,32.2988,-90.1848,0.59,0,0.03,0.0,0.0,False,False
-2026-12-26,US,Jersey City,New Jersey,40.7282,-74.0776,8.85,0,0.37,0.0,0.0,False,False
-2026-12-26,US,Jonesboro,Arkansas,35.8423,-90.7043,1.4200000000000002,0,0.06,0.0,0.0,False,False
-2026-12-26,US,Kailua,Hawaii,21.4024,-157.7405,1.73,0,0.07,0.0,0.15354330708661418,False,False
-2026-12-26,US,Kalispell,Montana,48.1958,-114.3129,0.56,0,0.02,0.0,0.011811023622047244,False,False
-2026-12-26,US,Kaneohe,Hawaii,21.3999,-157.799,1.6,0,0.07,0.0,0.15354330708661418,False,False
-2026-12-26,US,Kansas City,Missouri,39.0997,-94.5786,4.43,0,0.19,0.0,0.011811023622047244,False,False
-2026-12-26,US,Knoxville,Tennessee,35.9606,-83.9207,6.25,0,0.26,0.0,0.0,False,False
-2026-12-26,US,Kuna,Idaho,43.4918,-116.4201,1.13,0,0.05,0.0,0.011811023622047244,False,False
-2026-12-26,US,Lafayette,Louisiana,30.2241,-92.0198,3.65,0,0.15,0.0,0.11811023622047244,False,False
-2026-12-26,US,Lake Oswego,Oregon,45.4207,-122.6706,2.71,0,0.12,0.0,0.4094488188976378,True,True
-2026-12-26,US,Lancaster,Pennsylvania,40.0379,-76.3055,2.73,0,0.12,0.0,0.0,False,False
-2026-12-26,US,Las Cruces,New Mexico,32.3123,-106.7783,1.08,0,0.05,0.0,0.0,False,False
-2026-12-26,US,Las Vegas,Nevada,36.175,-115.1372,9.11,0,0.38,0.0,0.0,False,False
-2026-12-26,US,Lawrence,Kansas,38.9717,-95.2352,1.07,0,0.04,0.0,0.01968503937007874,False,False
-2026-12-26,US,Leawood,Kansas,38.9667,-94.6169,0.9400000000000001,0,0.04,0.0,0.007874015748031496,False,False
-2026-12-26,US,Lennox,South Dakota,43.3541,-96.892,0.29,0,0.01,0.0,0.0,False,False
-2026-12-26,US,Lewes,Delaware,38.7746,-75.1393,1.3900000000000001,0,0.06,0.0,0.0,False,False
-2026-12-26,US,Lexington,Kentucky,37.9887,-84.4777,5.46,0,0.23,0.0,0.0,False,False
-2026-12-26,US,Lincoln,Nebraska,40.8,-96.667,1.61,0,0.07,0.0,0.0,False,False
-2026-12-26,US,Little Rock,Arkansas,34.7465,-92.2896,3.87,0,0.17,0.0,0.0,False,False
-2026-12-26,US,Littleton,Colorado,39.6133,-105.0166,2.47,0,0.1,0.0,0.0,False,False
-2026-12-26,US,Los Alamos,New Mexico,35.8881,-106.307,0.51,0,0.02,0.0,0.0,False,False
-2026-12-26,US,Los Angeles,California,34.0522,-118.2437,36.57,2,1.55,0.0,0.0,False,False
-2026-12-26,US,Louisville,Kentucky,38.2542,-85.7594,7.930000000000001,0,0.34,0.0,0.0,False,False
-2026-12-26,US,Macomb,Michigan,42.7009,-82.9591,1.4000000000000001,0,0.06,0.0,0.031496062992125984,False,False
-2026-12-26,US,Madison,Alabama,34.6993,-86.7483,1.74,0,0.07,0.0,0.0,False,False
-2026-12-26,US,Madison,Mississippi,32.4618,-90.1154,1.1099999999999999,0,0.05,0.0,0.0,False,False
-2026-12-26,US,Madison,South Dakota,44.0061,-97.114,0.21,0,0.01,0.0,0.0,False,False
-2026-12-26,US,Madison,Wisconsin,43.073,-89.4012,3.12,0,0.13,0.0,0.0,False,False
-2026-12-26,US,Manchester,New Hampshire,42.9956,-71.4548,1.28,0,0.05,0.0,0.0,False,False
-2026-12-26,US,Marietta,Georgia,33.9526,-84.5499,8.48,0,0.36,0.0,0.0,False,False
-2026-12-26,US,Memphis,Tennessee,35.1495,-90.049,4.82,0,0.2,0.0,0.0,False,False
-2026-12-26,US,Meridian,Idaho,43.6121,-116.3915,1.46,0,0.06,0.0,0.003937007874015748,False,False
-2026-12-26,US,Mesa,Arizona,33.4223,-111.8226,2.09,0,0.09,0.0,0.0,False,False
-2026-12-26,US,Metairie,Louisiana,29.9841,-90.1528,2.27,0,0.1,0.0,0.0,False,False
-2026-12-26,US,Miami,Florida,25.7743,-80.1937,40.89,0,1.73,0.0,0.0,False,False
-2026-12-26,US,Middlesboro,Kentucky,36.6084,-83.7166,0.33,0,0.01,0.0,0.0,False,False
-2026-12-26,US,Middletown,Delaware,39.4496,-75.7163,0.7000000000000001,0,0.03,0.0,0.0,False,False
-2026-12-26,US,Mililani,Hawaii,21.4504,-158.015,1.36,0,0.06,0.0,0.031496062992125984,False,False
-2026-12-26,US,Milwaukee,Wisconsin,43.0389,-87.9065,3.93,0,0.16,0.0,0.0,False,False
-2026-12-26,US,Minneapolis,Minnesota,44.98,-93.2638,7.840000000000001,0,0.33,0.0,0.0,False,False
-2026-12-26,US,Minnetonka,Minnesota,44.9133,-93.5033,0.97,0,0.04,0.0,0.0,False,False
-2026-12-26,US,Missoula,Montana,46.8722,-113.994,0.38,0,0.02,0.0,0.023622047244094488,False,False
-2026-12-26,US,Mobile,Alabama,30.6944,-88.043,2.45,0,0.1,0.0,0.0,False,False
-2026-12-26,US,Morgantown,West Virginia,39.6295,-79.9559,1.56,0,0.07,0.0,0.0,False,False
-2026-12-26,US,Morristown,New Jersey,40.7968,-74.4815,3.05,0,0.13,0.0,0.0,False,False
-2026-12-26,US,Mount Pleasant,South Carolina,32.7941,-79.8626,3.18,0,0.13,0.0,0.0,False,False
-2026-12-26,US,Myrtle Beach,South Carolina,33.6891,-78.8867,3.73,0,0.16,0.0,0.0,False,False
-2026-12-26,US,Naperville,Illinois,41.7859,-88.1473,4.59,0,0.19,0.0,0.03543307086614173,False,False
-2026-12-26,US,Naples,Florida,26.1423,-81.796,11.52,0,0.49,0.0,0.0,False,False
-2026-12-26,US,Nashua,New Hampshire,42.7654,-71.4676,1.3,0,0.05,0.0,0.0,False,False
-2026-12-26,US,Nashville,Tennessee,36.1659,-86.7844,10.73,0,0.45,0.0,0.0,False,False
-2026-12-26,US,New Canaan,Connecticut,41.1468,-73.4948,2.5,0,0.11,0.0,0.0,False,False
-2026-12-26,US,New Castle,Delaware,39.6595,-75.5636,1.46,0,0.06,0.0,0.0,False,False
-2026-12-26,US,New Orleans,Louisiana,29.9546,-90.0751,4.9,0,0.21,0.0,0.0,False,False
-2026-12-26,US,New York,New York,40.7143,-74.006,118.86,16,5.12,1.0,0.0,False,False
-2026-12-26,US,Newark,Delaware,39.6837,-75.7497,1.64,0,0.07,0.0,0.0,False,False
-2026-12-26,US,Norman,Oklahoma,35.2226,-97.4395,1.72,0,0.07,0.0,0.0,False,False
-2026-12-26,US,North Las Vegas,Nevada,36.1989,-115.1175,0.32,0,0.01,0.0,0.0,False,False
-2026-12-26,US,Norwalk,Connecticut,41.1176,-73.4079,2.05,0,0.09,0.0,0.0,False,False
-2026-12-26,US,Oakland,California,37.8044,-122.2708,10.12,0,0.43,0.0,0.9330708661417323,True,True
-2026-12-26,US,Oklahoma City,Oklahoma,35.4676,-97.5164,3.4499999999999997,0,0.14,0.0,0.0,False,False
-2026-12-26,US,Olathe,Kansas,38.8814,-94.8191,1.74,0,0.07,0.0,0.01968503937007874,False,False
-2026-12-26,US,Omaha,Nebraska,41.2563,-95.9404,3.53,0,0.15,0.0,0.0,False,False
-2026-12-26,US,Orlando,Florida,28.5383,-81.3792,14.75,0,0.62,0.0,0.0,False,False
-2026-12-26,US,Overland Park,Kansas,38.9822,-94.6708,3.29,0,0.14,0.0,0.01968503937007874,False,False
-2026-12-26,US,Paducah,Kentucky,37.0834,-88.6,1.28,0,0.05,0.0,0.0,False,False
-2026-12-26,US,Papillion,Nebraska,41.1544,-96.0422,0.57,0,0.02,0.0,0.0,False,False
-2026-12-26,US,Park City,Utah,40.6461,-111.498,1.1,0,0.04,0.0,0.03543307086614173,False,False
-2026-12-26,US,Philadelphia,Pennsylvania,39.9524,-75.1636,16.509999999999998,0,0.7,0.0,0.0,False,False
-2026-12-26,US,Phoenix,Arizona,33.4484,-112.074,6.95,0,0.29,0.0,0.0,False,False
-2026-12-26,US,Pittsburgh,Pennsylvania,40.4406,-79.9959,10.25,0,0.43,0.0,0.0,False,False
-2026-12-26,US,Plymouth,Michigan,42.3714,-83.4702,1.65,0,0.07,0.0,0.01968503937007874,False,False
-2026-12-26,US,Plymouth,Minnesota,45.0105,-93.4555,1.84,0,0.08,0.0,0.0,False,False
-2026-12-26,US,Portland,Maine,43.6574,-70.2589,1.37,0,0.06,0.0,0.0,False,False
-2026-12-26,US,Portland,Oregon,45.5234,-122.6762,15.43,0,0.66,0.0,0.4763779527559055,True,True
-2026-12-26,US,Portsmouth,New Hampshire,43.077,-70.7577,0.78,0,0.03,0.0,0.0,False,False
-2026-12-26,US,Princeton,New Jersey,40.3487,-74.659,2.32,0,0.1,0.0,0.0,False,False
-2026-12-26,US,Providence,Rhode Island,41.824,-71.4128,2.24,0,0.09,0.0,0.0,False,False
-2026-12-26,US,Raleigh,North Carolina,35.7721,-78.6386,10.14,0,0.43,0.0,0.0,False,False
-2026-12-26,US,Rapid City,South Dakota,44.0805,-103.231,0.5,0,0.02,0.0,0.007874015748031496,False,False
-2026-12-26,US,Reading,Massachusetts,42.5256,-71.0953,14.36,0,0.61,0.0,0.0,False,False
-2026-12-26,US,Reno,Nevada,39.5296,-119.8138,3.0,0,0.13,0.0,0.38582677165354334,True,True
-2026-12-26,US,Richmond,Virginia,37.5538,-77.4603,7.11,0,0.31,0.0,0.0,False,False
-2026-12-26,US,Rock Springs,Wyoming,41.5875,-109.2029,0.51,0,0.02,0.0,0.0,False,False
-2026-12-26,US,Rockville,Maryland,39.084,-77.1528,3.12,0,0.14,0.0,0.0,False,False
-2026-12-26,US,Rogers,Arkansas,36.332,-94.1185,1.56,0,0.07,0.0,0.0,False,False
-2026-12-26,US,Saint Charles,Missouri,38.7839,-90.4812,1.7,0,0.07,0.0,0.0,False,False
-2026-12-26,US,Saint Louis,Missouri,38.6517,-90.2053,7.58,0,0.32,0.0,0.0,False,False
-2026-12-26,US,Saint Paul,Minnesota,44.9444,-93.0933,3.95,0,0.17,0.0,0.0,False,False
-2026-12-26,US,Salem,Oregon,44.9429,-123.0351,1.58,0,0.06,0.0,0.43700787401574803,True,True
-2026-12-26,US,Salt Lake City,Utah,40.7608,-111.891,2.57,0,0.11,0.0,0.05905511811023622,False,False
-2026-12-26,US,San Antonio,Texas,29.4241,-98.4936,11.56,0,0.49,0.0,0.0,False,False
-2026-12-26,US,San Diego,California,32.7157,-117.1647,18.66,0,0.79,0.0,0.0,False,False
-2026-12-26,US,San Francisco,California,37.7749,-122.4194,37.69,1,1.59,0.0,1.015748031496063,True,True
-2026-12-26,US,San Jose,California,37.3394,-121.895,14.8,0,0.62,0.0,1.0118110236220472,True,True
-2026-12-26,US,Sandy,Utah,40.5916,-111.8841,0.9,0,0.04,0.0,0.027559055118110232,False,False
-2026-12-26,US,Santa Fe,New Mexico,35.687,-105.9378,1.49,0,0.06,0.0,0.0,False,False
-2026-12-26,US,Savannah,Georgia,32.0835,-81.0998,4.8100000000000005,0,0.2,0.0,0.0,False,False
-2026-12-26,US,Scarborough,Maine,43.5781,-70.3217,0.91,0,0.04,0.0,0.0,False,False
-2026-12-26,US,Scottsdale,Arizona,33.5092,-111.899,5.68,0,0.24,0.0,0.0,False,False
-2026-12-26,US,Seattle,Washington,47.6062,-122.3321,23.3,0,0.98,0.0,0.2795275590551181,True,True
-2026-12-26,US,Sheridan,Wyoming,44.7972,-106.9562,0.61,0,0.03,0.0,0.043307086614173235,False,False
-2026-12-26,US,Shreveport,Louisiana,32.5251,-93.7502,4.38,0,0.18,0.0,0.003937007874015748,False,False
-2026-12-26,US,Silver Spring,Maryland,38.9907,-77.0261,3.33,0,0.14,0.0,0.0,False,False
-2026-12-26,US,Sioux Falls,South Dakota,43.55,-96.7003,0.92,0,0.04,0.0,0.0,False,False
-2026-12-26,US,Sitka,Alaska,57.0532,-135.3309,0.24,0,0.01,0.0,0.20866141732283464,True,True
-2026-12-26,US,Somerville,Massachusetts,42.3876,-71.0995,2.73,0,0.12,0.0,0.0,False,False
-2026-12-26,US,South Burlington,Vermont,44.467,-73.171,0.73,0,0.03,0.0,0.011811023622047244,False,False
-2026-12-26,US,South Jordan,Utah,40.5622,-111.9297,1.37,0,0.06,0.0,0.027559055118110232,False,False
-2026-12-26,US,Southaven,Mississippi,34.989,-90.0126,0.63,0,0.03,0.0,0.0,False,False
-2026-12-26,US,Spokane,Washington,47.6569,-117.425,1.45,0,0.06,0.0,0.05905511811023622,False,False
-2026-12-26,US,Springfield,Missouri,37.2153,-93.2982,1.71,0,0.07,0.0,0.0,False,False
-2026-12-26,US,Stamford,Connecticut,41.0534,-73.5387,2.46,0,0.1,0.0,0.0,False,False
-2026-12-26,US,Staten Island,New York,40.5623,-74.1399,7.48,0,0.31,0.0,0.0,False,False
-2026-12-26,US,Stowe,Vermont,44.4653,-72.6846,0.51,0,0.02,0.0,0.031496062992125984,False,False
-2026-12-26,US,Tacoma,Washington,47.2529,-122.4443,3.38,0,0.14,0.0,0.19291338582677167,False,False
-2026-12-26,US,Tampa,Florida,27.9475,-82.4584,10.53,0,0.45,0.0,0.0,False,False
-2026-12-26,US,Tijeras,New Mexico,35.0809,-106.3881,0.42,0,0.02,0.0,0.0,False,False
-2026-12-26,US,Tucson,Arizona,32.2217,-110.9265,6.08,0,0.25,0.0,0.0,False,False
-2026-12-26,US,Tulsa,Oklahoma,36.154,-95.9928,6.79,0,0.28,0.0,0.0,False,False
-2026-12-26,US,Vancouver,Washington,45.6387,-122.6615,4.07,0,0.17,0.0,0.42913385826771655,True,True
-2026-12-26,US,Virginia Beach,Virginia,36.8529,-75.978,7.23,0,0.31,0.0,0.0,False,False
-2026-12-26,US,Warwick,Rhode Island,41.7001,-71.4162,0.67,0,0.03,0.0,0.0,False,False
-2026-12-26,US,Washington,District of Columbia,38.8951,-77.0364,26.61,0,1.12,0.0,0.0,False,False
-2026-12-26,US,Wasilla,Alaska,61.5809,-149.4415,0.16,0,0.01,0.0,0.043307086614173235,False,False
-2026-12-26,US,Waukesha,Wisconsin,43.0117,-88.2315,1.01,0,0.04,0.0,0.0,False,False
-2026-12-26,US,West Chester,Pennsylvania,39.961,-75.608,2.64,0,0.11,0.0,0.0,False,False
-2026-12-26,US,West Des Moines,Iowa,41.5772,-93.7113,0.8099999999999999,0,0.03,0.0,0.0,False,False
-2026-12-26,US,West Fargo,North Dakota,46.875,-96.9004,0.58,0,0.03,0.0,0.0,False,False
-2026-12-26,US,West Lafayette,Indiana,40.4259,-86.9081,1.3900000000000001,0,0.06,0.0,0.0,False,False
-2026-12-26,US,Westfield,New Jersey,40.659,-74.3474,2.8000000000000003,0,0.12,0.0,0.0,False,False
-2026-12-26,US,Wheeling,West Virginia,40.064,-80.7209,0.87,0,0.04,0.0,0.0,False,False
-2026-12-26,US,Whitefish Bay,Wisconsin,43.1133,-87.9001,1.02,0,0.04,0.0,0.0,False,False
-2026-12-26,US,Wichita,Kansas,37.6922,-97.3375,3.51,0,0.14,0.0,0.043307086614173235,False,False
-2026-12-26,US,Wilmette,Illinois,42.0722,-87.7228,2.48,0,0.1,0.0,0.015748031496062992,False,False
-2026-12-26,US,Wilmington,Delaware,39.746,-75.5466,4.1899999999999995,0,0.18,0.0,0.0,False,False
-2026-12-26,US,Wilmington,North Carolina,34.2356,-77.946,4.74,0,0.2,0.0,0.0,False,False
+2026-12-26,US,Aberdeen,South Dakota,45.4647,-98.4865,0.35,0,0.01,0.0,0.0,False,False
+2026-12-26,US,Albuquerque,New Mexico,35.0845,-106.6511,13.82,0,0.29000000000000004,0.0,0.0,False,False
+2026-12-26,US,Alexandria,Virginia,38.8048,-77.0469,37.63,0,0.8300000000000001,0.0,0.0,False,False
+2026-12-26,US,Alpharetta,Georgia,34.0754,-84.2941,11.64,0,0.26,0.0,0.0,False,False
+2026-12-26,US,Ames,Iowa,42.0347,-93.6199,2.12,0,0.05,0.0,0.0,False,False
+2026-12-26,US,Anchorage,Alaska,61.2181,-149.9003,3.35,0,0.07,0.0,0.03937007874015748,False,False
+2026-12-26,US,Ann Arbor,Michigan,42.2776,-83.7409,12.18,0,0.26,0.0,0.0,False,False
+2026-12-26,US,Annapolis,Maryland,38.9786,-76.4918,8.59,0,0.19,0.0,0.0,False,False
+2026-12-26,US,Appleton,Wisconsin,44.2619,-88.4154,2.66,0,0.06,0.0,0.0,False,False
+2026-12-26,US,Arlington,Virginia,38.881,-77.1043,26.96,0,0.6,0.0,0.0,False,False
+2026-12-26,US,Astoria,New York,40.772,-73.9301,12.07,0,0.26,0.0,0.0,False,False
+2026-12-26,US,Atlanta,Georgia,33.749,-84.388,53.33,0,1.18,0.0,0.0,False,False
+2026-12-26,US,Aurora,Colorado,39.7294,-104.8319,5.94,0,0.14,0.0,0.0,False,False
+2026-12-26,US,Austin,Texas,30.2672,-97.7431,68.63,0,1.52,0.0,0.0,False,False
+2026-12-26,US,Baltimore,Maryland,39.2904,-76.6122,16.4,0,0.37,0.0,0.0,False,False
+2026-12-26,US,Bangor,Maine,44.7988,-68.7726,1.34,0,0.03,0.0,0.0,False,False
+2026-12-26,US,Barrington,Rhode Island,41.7407,-71.3087,3.52,0,0.08,0.0,0.0,False,False
+2026-12-26,US,Baton Rouge,Louisiana,30.4433,-91.1875,18.48,0,0.41000000000000003,0.0,0.0,False,False
+2026-12-26,US,Beaverton,Oregon,45.4871,-122.8037,5.36,0,0.12,0.0,0.42913385826771655,True,True
+2026-12-26,US,Bellevue,Nebraska,41.1367,-95.8908,1.09,0,0.03,0.0,0.011811023622047244,False,False
+2026-12-26,US,Bellevue,Washington,47.6104,-122.2007,12.01,0,0.26,0.0,0.22440944881889766,True,True
+2026-12-26,US,Bentonville,Arkansas,36.3728,-94.2088,6.140000000000001,0,0.13,0.0,0.007874015748031496,False,False
+2026-12-26,US,Berkley,Massachusetts,41.8459,-71.0828,4.63,0,0.11000000000000001,0.0,0.0,False,False
+2026-12-26,US,Bethesda,Maryland,38.9807,-77.1003,17.15,0,0.38,0.0,0.0,False,False
+2026-12-26,US,Billings,Montana,45.7833,-108.5007,2.81,0,0.06,0.0,0.0,False,False
+2026-12-26,US,Birmingham,Alabama,33.5207,-86.8025,16.5,0,0.37,0.0,0.0,False,False
+2026-12-26,US,Bismarck,North Dakota,46.8083,-100.7837,1.21,0,0.03,0.0,0.0,False,False
+2026-12-26,US,Bloomfield Hills,Michigan,42.5836,-83.2455,8.07,0,0.18,0.0,0.0,False,False
+2026-12-26,US,Bloomington,Indiana,39.1653,-86.5264,6.5,0,0.14,0.0,0.007874015748031496,False,False
+2026-12-26,US,Boca Raton,Florida,26.3587,-80.0831,26.55,0,0.6,0.0,0.0,False,False
+2026-12-26,US,Boise,Idaho,43.6135,-116.2034,7.36,0,0.16,0.0,0.047244094488188976,False,False
+2026-12-26,US,Boston,Massachusetts,42.3584,-71.0598,44.0,0,0.97,0.0,0.0,False,False
+2026-12-26,US,Bowling Green,Kentucky,36.9903,-86.4436,3.04,0,0.06,0.0,0.0,False,False
+2026-12-26,US,Bozeman,Montana,45.6796,-111.0386,2.14,0,0.05,0.0,0.23228346456692914,True,True
+2026-12-26,US,Broken Arrow,Oklahoma,36.0526,-95.7908,3.89,0,0.08,0.0,0.0,False,False
+2026-12-26,US,Bronx,New York,40.8499,-73.8664,20.04,0,0.43000000000000005,0.0,0.0,False,False
+2026-12-26,US,Brooklyn,New York,40.6501,-73.9496,173.43,13,3.84,0.0,0.0,False,False
+2026-12-26,US,Burlington,Vermont,44.4759,-73.2121,1.61,0,0.03,0.0,0.011811023622047244,False,False
+2026-12-26,US,Cambridge,Massachusetts,42.3751,-71.1056,15.8,0,0.35,0.0,0.0,False,False
+2026-12-26,US,Carmel,Indiana,39.9784,-86.118,12.040000000000001,0,0.26,0.0,0.0,False,False
+2026-12-26,US,Carson City,Nevada,39.1638,-119.7674,0.95,0,0.02,0.0,0.3188976377952756,True,True
+2026-12-26,US,Casper,Wyoming,42.8666,-106.3131,0.51,0,0.01,0.0,0.11417322834645668,False,False
+2026-12-26,US,Cedar Rapids,Iowa,42.0083,-91.6441,4.4,0,0.09,0.0,0.0,False,False
+2026-12-26,US,Chapel Hill,North Carolina,35.9132,-79.0558,10.370000000000001,0,0.22999999999999998,0.0,0.0,False,False
+2026-12-26,US,Charleston,South Carolina,32.7763,-79.9328,14.15,0,0.31,0.0,0.0,False,False
+2026-12-26,US,Charleston,West Virginia,38.3498,-81.6326,1.86,0,0.03,0.0,0.0,False,False
+2026-12-26,US,Charlotte,North Carolina,35.2271,-80.8431,46.78,0,1.03,0.0,0.0,False,False
+2026-12-26,US,Chattanooga,Tennessee,35.0456,-85.3097,8.14,0,0.18,0.0,0.0,False,False
+2026-12-26,US,Chesterfield,Missouri,38.6631,-90.5771,6.8,0,0.15000000000000002,0.0,0.0,False,False
+2026-12-26,US,Cheyenne,Wyoming,41.14,-104.8202,2.24,0,0.05,0.0,0.0,False,False
+2026-12-26,US,Chicago,Illinois,41.85,-87.65,130.25,5,2.8899999999999997,0.0,0.0,False,False
+2026-12-26,US,Cincinnati,Ohio,39.1271,-84.5144,32.910000000000004,0,0.74,0.0,0.0,False,False
+2026-12-26,US,Cleveland,Ohio,41.4995,-81.6954,6.67,0,0.15000000000000002,0.0,0.0,False,False
+2026-12-26,US,Cody,Wyoming,44.5263,-109.0565,0.61,0,0.01,0.0,0.0,False,False
+2026-12-26,US,Coeur D'Alene,Idaho,47.6777,-116.7805,0.5,0,0.01,0.0,0.05905511811023622,False,False
+2026-12-26,US,Colorado Springs,Colorado,38.8339,-104.8214,12.89,0,0.29000000000000004,0.0,0.0,False,False
+2026-12-26,US,Columbia,South Carolina,34.0007,-81.0348,10.23,0,0.22999999999999998,0.0,0.0,False,False
+2026-12-26,US,Columbus,Ohio,39.9612,-82.9988,27.46,0,0.61,0.0,0.0,False,False
+2026-12-26,US,Cordova,Alaska,60.5432,-145.7587,1.34,0,0.03,0.0,0.7677165354330708,True,True
+2026-12-26,US,Cranston,Rhode Island,41.7798,-71.4373,1.84,0,0.04,0.0,0.0,False,False
+2026-12-26,US,Dallas,Texas,32.7831,-96.8067,66.57,0,1.47,0.0,0.0,False,False
+2026-12-26,US,Dayton,Ohio,39.759,-84.1916,10.41,0,0.22999999999999998,0.0,0.0,False,False
+2026-12-26,US,Decatur,Georgia,33.7748,-84.2963,8.84,0,0.2,0.0,0.0,False,False
+2026-12-26,US,Denver,Colorado,39.7392,-104.9847,24.9,0,0.55,0.0,0.0,False,False
+2026-12-26,US,Des Moines,Iowa,41.6005,-93.6091,2.98,0,0.06,0.0,0.0,False,False
+2026-12-26,US,Dickinson,North Dakota,46.8792,-102.7896,1.1300000000000001,0,0.03,0.0,0.0,False,False
+2026-12-26,US,Downers Grove,Illinois,41.8089,-88.0112,6.44,0,0.15000000000000002,0.0,0.003937007874015748,False,False
+2026-12-26,US,Doylestown,Pennsylvania,40.3101,-75.1299,7.18,0,0.16,0.0,0.0,False,False
+2026-12-26,US,Dublin,Ohio,40.0992,-83.1141,7.21,0,0.15000000000000002,0.0,0.0,False,False
+2026-12-26,US,Durham,North Carolina,35.994,-78.8986,9.86,0,0.22000000000000003,0.0,0.0,False,False
+2026-12-26,US,Eagle,Idaho,43.6954,-116.354,2.0100000000000002,0,0.05,0.0,0.01968503937007874,False,False
+2026-12-26,US,Eagle Mountain,Utah,40.3144,-111.9849,0.6,0,0.01,0.0,0.0,False,False
+2026-12-26,US,East Greenwich,Rhode Island,41.6604,-71.4559,1.61,0,0.03,0.0,0.0,False,False
+2026-12-26,US,Eden Prairie,Minnesota,44.8547,-93.4708,3.64,0,0.08,0.0,0.0,False,False
+2026-12-26,US,Edmond,Oklahoma,35.6528,-97.4781,16.900000000000002,0,0.37,0.0,0.0,False,False
+2026-12-26,US,Eliot,Maine,43.1531,-70.8001,1.01,0,0.02,0.0,0.0,False,False
+2026-12-26,US,Elkhorn,Nebraska,41.345,-96.256,2.61,0,0.06,0.0,0.007874015748031496,False,False
+2026-12-26,US,Essex Junction,Vermont,44.4906,-73.111,1.09,0,0.03,0.0,0.031496062992125984,False,False
+2026-12-26,US,Eugene,Oregon,44.0521,-123.0868,5.72,0,0.12,0.0,0.6811023622047244,True,True
+2026-12-26,US,Evanston,Illinois,42.0411,-87.6901,7.84,0,0.16999999999999998,0.0,0.015748031496062992,False,False
+2026-12-26,US,Ewa Beach,Hawaii,21.3156,-158.0072,7.2700000000000005,0,0.16,0.0,0.003937007874015748,False,False
+2026-12-26,US,Exeter,New Hampshire,42.9815,-70.9478,1.62,0,0.03,0.0,0.0,False,False
+2026-12-26,US,Fairbanks,Alaska,64.8378,-147.7164,0.98,0,0.02,0.0,0.0,False,False
+2026-12-26,US,Fairfax,Virginia,38.8462,-77.3064,13.01,0,0.28,0.0,0.0,False,False
+2026-12-26,US,Fairfield,Connecticut,41.1412,-73.2637,6.9,0,0.15000000000000002,0.0,0.0,False,False
+2026-12-26,US,Fairhope,Alabama,30.523,-87.9033,4.3100000000000005,0,0.09,0.0,0.0,False,False
+2026-12-26,US,Falmouth,Maine,43.7295,-70.242,1.84,0,0.04,0.0,0.0,False,False
+2026-12-26,US,Fargo,North Dakota,46.8772,-96.7898,2.95,0,0.06,0.0,0.0,False,False
+2026-12-26,US,Fayetteville,Arkansas,36.0626,-94.1574,4.18,0,0.09,0.0,0.011811023622047244,False,False
+2026-12-26,US,Fort Collins,Colorado,40.5853,-105.0844,6.1899999999999995,0,0.14,0.0,0.0,False,False
+2026-12-26,US,Fort Wayne,Indiana,41.1306,-85.1289,9.02,0,0.2,0.0,0.0,False,False
+2026-12-26,US,Fort Worth,Texas,32.7254,-97.3208,27.7,0,0.6,0.0,0.0,False,False
+2026-12-26,US,Franklin,Tennessee,35.9251,-86.8689,13.34,0,0.29000000000000004,0.0,0.0,False,False
+2026-12-26,US,Gilbert,Arizona,33.3528,-111.789,5.94,0,0.14,0.0,0.0,False,False
+2026-12-26,US,Grand Forks,North Dakota,47.9253,-97.0328,0.36,0,0.01,0.0,0.0,False,False
+2026-12-26,US,Grand Rapids,Michigan,42.9634,-85.6681,13.37,0,0.29000000000000004,0.0,0.007874015748031496,False,False
+2026-12-26,US,Great Falls,Montana,47.5002,-111.3008,1.34,0,0.03,0.0,0.0,False,False
+2026-12-26,US,Greenville,South Carolina,34.8526,-82.394,15.91,0,0.33999999999999997,0.0,0.0,False,False
+2026-12-26,US,Greenwich,Connecticut,41.0265,-73.6285,18.64,0,0.41000000000000003,0.0,0.0,False,False
+2026-12-26,US,Gulfport,Mississippi,30.3674,-89.0928,2.95,0,0.06,0.0,0.0,False,False
+2026-12-26,US,Hampton,New Hampshire,42.9376,-70.8389,2.61,0,0.06,0.0,0.0,False,False
+2026-12-26,US,Hattiesburg,Mississippi,31.3271,-89.2903,1.6,0,0.03,0.0,0.031496062992125984,False,False
+2026-12-26,US,Henderson,Nevada,36.0397,-114.9819,9.83,0,0.21000000000000002,0.0,0.0,False,False
+2026-12-26,US,Hoboken,New Jersey,40.744,-74.0324,13.41,0,0.29000000000000004,0.0,0.0,False,False
+2026-12-26,US,Honolulu,Hawaii,21.3069,-157.8583,37.08,0,0.8200000000000001,0.0,0.08661417322834647,False,False
+2026-12-26,US,Houston,Texas,29.7633,-95.3633,122.85,2,2.71,0.0,0.011811023622047244,False,False
+2026-12-26,US,Huntington,West Virginia,38.4192,-82.4452,2.23,0,0.05,0.0,0.0,False,False
+2026-12-26,US,Huntsville,Alabama,34.7304,-86.5859,13.17,0,0.29000000000000004,0.0,0.0,False,False
+2026-12-26,US,Hurricane,West Virginia,38.4326,-82.0201,1.12,0,0.03,0.0,0.0,False,False
+2026-12-26,US,Hyde Park,Vermont,44.5939,-72.6165,0.92,0,0.02,0.0,0.047244094488188976,False,False
+2026-12-26,US,Indianapolis,Indiana,39.7684,-86.158,21.39,0,0.47,0.0,0.0,False,False
+2026-12-26,US,Iowa City,Iowa,41.6611,-91.5302,3.22,0,0.06,0.0,0.0,False,False
+2026-12-26,US,Jackson,Mississippi,32.2988,-90.1848,1.75,0,0.04,0.0,0.0,False,False
+2026-12-26,US,Jersey City,New Jersey,40.7282,-74.0776,25.96,0,0.5700000000000001,0.0,0.0,False,False
+2026-12-26,US,Jonesboro,Arkansas,35.8423,-90.7043,4.17,0,0.09,0.0,0.031496062992125984,False,False
+2026-12-26,US,Kailua,Hawaii,21.4024,-157.7405,5.1000000000000005,0,0.11000000000000001,0.0,0.1456692913385827,False,False
+2026-12-26,US,Kalispell,Montana,48.1958,-114.3129,1.61,0,0.03,0.0,0.023622047244094488,False,False
+2026-12-26,US,Kaneohe,Hawaii,21.3999,-157.799,4.67,0,0.1,0.0,0.1456692913385827,False,False
+2026-12-26,US,Kansas City,Missouri,39.0997,-94.5786,12.98,0,0.29000000000000004,0.0,0.0,False,False
+2026-12-26,US,Knoxville,Tennessee,35.9606,-83.9207,18.31,0,0.4,0.0,0.0,False,False
+2026-12-26,US,Kuna,Idaho,43.4918,-116.4201,3.32,0,0.07,0.0,0.047244094488188976,False,False
+2026-12-26,US,Lafayette,Louisiana,30.2241,-92.0198,10.799999999999999,0,0.22999999999999998,0.0,0.051181102362204724,False,False
+2026-12-26,US,Lake Oswego,Oregon,45.4207,-122.6706,7.97,0,0.19,0.0,0.47244094488188976,True,True
+2026-12-26,US,Lancaster,Pennsylvania,40.0379,-76.3055,8.03,0,0.18,0.0,0.0,False,False
+2026-12-26,US,Las Cruces,New Mexico,32.3123,-106.7783,3.15,0,0.07,0.0,0.0,False,False
+2026-12-26,US,Las Vegas,Nevada,36.175,-115.1372,26.71,0,0.59,0.0,0.0,False,False
+2026-12-26,US,Lawrence,Kansas,38.9717,-95.2352,3.09,0,0.06,0.0,0.0,False,False
+2026-12-26,US,Leawood,Kansas,38.9667,-94.6169,2.75,0,0.06,0.0,0.0,False,False
+2026-12-26,US,Lennox,South Dakota,43.3541,-96.892,0.85,0,0.02,0.0,0.0,False,False
+2026-12-26,US,Lewes,Delaware,38.7746,-75.1393,4.08,0,0.09,0.0,0.0,False,False
+2026-12-26,US,Lexington,Kentucky,37.9887,-84.4777,16.0,0,0.35,0.0,0.0,False,False
+2026-12-26,US,Lincoln,Nebraska,40.8,-96.667,4.68,0,0.1,0.0,0.011811023622047244,False,False
+2026-12-26,US,Little Rock,Arkansas,34.7465,-92.2896,11.38,0,0.25,0.0,0.0,False,False
+2026-12-26,US,Littleton,Colorado,39.6133,-105.0166,7.23,0,0.16,0.0,0.0,False,False
+2026-12-26,US,Los Alamos,New Mexico,35.8881,-106.307,1.45,0,0.03,0.0,0.0,False,False
+2026-12-26,US,Los Angeles,California,34.0522,-118.2437,107.29,3,2.38,0.0,0.0,False,False
+2026-12-26,US,Louisville,Kentucky,38.2542,-85.7594,23.29,0,0.52,0.0,0.0,False,False
+2026-12-26,US,Macomb,Michigan,42.7009,-82.9591,4.13,0,0.09,0.0,0.0,False,False
+2026-12-26,US,Madison,Alabama,34.6993,-86.7483,5.13,0,0.11000000000000001,0.0,0.0,False,False
+2026-12-26,US,Madison,Mississippi,32.4618,-90.1154,3.29,0,0.08,0.0,0.0,False,False
+2026-12-26,US,Madison,South Dakota,44.0061,-97.114,0.59,0,0.01,0.0,0.0,False,False
+2026-12-26,US,Madison,Wisconsin,43.073,-89.4012,9.15,0,0.2,0.0,0.0,False,False
+2026-12-26,US,Manchester,New Hampshire,42.9956,-71.4548,3.72,0,0.08,0.0,0.0,False,False
+2026-12-26,US,Marietta,Georgia,33.9526,-84.5499,24.919999999999998,0,0.55,0.0,0.0,False,False
+2026-12-26,US,Memphis,Tennessee,35.1495,-90.049,14.13,0,0.31,0.0,0.0,False,False
+2026-12-26,US,Meridian,Idaho,43.6121,-116.3915,4.32,0,0.09,0.0,0.007874015748031496,False,False
+2026-12-26,US,Mesa,Arizona,33.4223,-111.8226,6.17,0,0.13,0.0,0.0,False,False
+2026-12-26,US,Metairie,Louisiana,29.9841,-90.1528,6.67,0,0.15000000000000002,0.0,0.023622047244094488,False,False
+2026-12-26,US,Miami,Florida,25.7743,-80.1937,119.98,2,2.66,0.0,0.0,False,False
+2026-12-26,US,Middlesboro,Kentucky,36.6084,-83.7166,0.99,0,0.02,0.0,0.0,False,False
+2026-12-26,US,Middletown,Delaware,39.4496,-75.7163,2.08,0,0.05,0.0,0.0,False,False
+2026-12-26,US,Mililani,Hawaii,21.4504,-158.015,3.97,0,0.09,0.0,0.031496062992125984,False,False
+2026-12-26,US,Milwaukee,Wisconsin,43.0389,-87.9065,11.52,0,0.25,0.0,0.0,False,False
+2026-12-26,US,Minneapolis,Minnesota,44.98,-93.2638,23.080000000000002,0,0.51,0.0,0.0,False,False
+2026-12-26,US,Minnetonka,Minnesota,44.9133,-93.5033,2.95,0,0.06,0.0,0.0,False,False
+2026-12-26,US,Missoula,Montana,46.8722,-113.994,1.16,0,0.03,0.0,0.01968503937007874,False,False
+2026-12-26,US,Mobile,Alabama,30.6944,-88.043,7.18,0,0.15000000000000002,0.0,0.0,False,False
+2026-12-26,US,Morgantown,West Virginia,39.6295,-79.9559,4.56,0,0.1,0.0,0.0,False,False
+2026-12-26,US,Morristown,New Jersey,40.7968,-74.4815,8.959999999999999,0,0.2,0.0,0.0,False,False
+2026-12-26,US,Mount Pleasant,South Carolina,32.7941,-79.8626,9.31,0,0.2,0.0,0.0,False,False
+2026-12-26,US,Myrtle Beach,South Carolina,33.6891,-78.8867,10.91,0,0.24,0.0,0.0,False,False
+2026-12-26,US,Naperville,Illinois,41.7859,-88.1473,13.44,0,0.29000000000000004,0.0,0.007874015748031496,False,False
+2026-12-26,US,Naples,Florida,26.1423,-81.796,33.77,0,0.75,0.0,0.0,False,False
+2026-12-26,US,Nashua,New Hampshire,42.7654,-71.4676,3.81,0,0.08,0.0,0.0,False,False
+2026-12-26,US,Nashville,Tennessee,36.1659,-86.7844,31.43,0,0.7,0.0,0.0,False,False
+2026-12-26,US,New Canaan,Connecticut,41.1468,-73.4948,7.37,0,0.16999999999999998,0.0,0.0,False,False
+2026-12-26,US,New Castle,Delaware,39.6595,-75.5636,4.33,0,0.09,0.0,0.0,False,False
+2026-12-26,US,New Orleans,Louisiana,29.9546,-90.0751,14.33,0,0.32,0.0,0.023622047244094488,False,False
+2026-12-26,US,New York,New York,40.7143,-74.006,347.79,36,7.96,2.0,0.0,False,False
+2026-12-26,US,Newark,Delaware,39.6837,-75.7497,4.7700000000000005,0,0.11000000000000001,0.0,0.0,False,False
+2026-12-26,US,Norman,Oklahoma,35.2226,-97.4395,5.0600000000000005,0,0.11000000000000001,0.0,0.0,False,False
+2026-12-26,US,North Las Vegas,Nevada,36.1989,-115.1175,0.93,0,0.02,0.0,0.0,False,False
+2026-12-26,US,Norwalk,Connecticut,41.1176,-73.4079,6.02,0,0.14,0.0,0.0,False,False
+2026-12-26,US,Oakland,California,37.8044,-122.2708,29.66,0,0.65,0.0,0.937007874015748,True,True
+2026-12-26,US,Oklahoma City,Oklahoma,35.4676,-97.5164,10.13,0,0.22000000000000003,0.0,0.0,False,False
+2026-12-26,US,Olathe,Kansas,38.8814,-94.8191,5.12,0,0.11000000000000001,0.0,0.0,False,False
+2026-12-26,US,Omaha,Nebraska,41.2563,-95.9404,10.31,0,0.22999999999999998,0.0,0.011811023622047244,False,False
+2026-12-26,US,Orlando,Florida,28.5383,-81.3792,43.269999999999996,0,0.96,0.0,0.0,False,False
+2026-12-26,US,Overland Park,Kansas,38.9822,-94.6708,9.67,0,0.21000000000000002,0.0,0.0,False,False
+2026-12-26,US,Paducah,Kentucky,37.0834,-88.6,3.69,0,0.08,0.0,0.0,False,False
+2026-12-26,US,Papillion,Nebraska,41.1544,-96.0422,1.61,0,0.03,0.0,0.011811023622047244,False,False
+2026-12-26,US,Park City,Utah,40.6461,-111.498,3.22,0,0.06,0.0,0.03543307086614173,False,False
+2026-12-26,US,Philadelphia,Pennsylvania,39.9524,-75.1636,48.37,0,1.0699999999999998,0.0,0.0,False,False
+2026-12-26,US,Phoenix,Arizona,33.4484,-112.074,20.37,0,0.44999999999999996,0.0,0.0,False,False
+2026-12-26,US,Pittsburgh,Pennsylvania,40.4406,-79.9959,30.080000000000002,0,0.66,0.0,0.0,False,False
+2026-12-26,US,Plymouth,Michigan,42.3714,-83.4702,4.8100000000000005,0,0.11000000000000001,0.0,0.0,False,False
+2026-12-26,US,Plymouth,Minnesota,45.0105,-93.4555,5.4,0,0.12,0.0,0.0,False,False
+2026-12-26,US,Portland,Maine,43.6574,-70.2589,4.01,0,0.09,0.0,0.0,False,False
+2026-12-26,US,Portland,Oregon,45.5234,-122.6762,45.28,0,1.01,0.0,0.45669291338582674,True,True
+2026-12-26,US,Portsmouth,New Hampshire,43.077,-70.7577,2.26,0,0.05,0.0,0.0,False,False
+2026-12-26,US,Princeton,New Jersey,40.3487,-74.659,6.72,0,0.15000000000000002,0.0,0.0,False,False
+2026-12-26,US,Providence,Rhode Island,41.824,-71.4128,6.57,0,0.14,0.0,0.0,False,False
+2026-12-26,US,Raleigh,North Carolina,35.7721,-78.6386,29.78,0,0.66,0.0,0.0,False,False
+2026-12-26,US,Rapid City,South Dakota,44.0805,-103.231,1.43,0,0.03,0.0,0.007874015748031496,False,False
+2026-12-26,US,Reading,Massachusetts,42.5256,-71.0953,42.089999999999996,2,0.9299999999999999,0.0,0.0,False,False
+2026-12-26,US,Reno,Nevada,39.5296,-119.8138,8.8,0,0.2,0.0,0.3622047244094488,True,True
+2026-12-26,US,Richmond,Virginia,37.5538,-77.4603,20.83,0,0.47,0.0,0.0,False,False
+2026-12-26,US,Rock Springs,Wyoming,41.5875,-109.2029,1.48,0,0.03,0.0,0.0,False,False
+2026-12-26,US,Rockville,Maryland,39.084,-77.1528,9.16,0,0.21000000000000002,0.0,0.0,False,False
+2026-12-26,US,Rogers,Arkansas,36.332,-94.1185,4.58,0,0.1,0.0,0.011811023622047244,False,False
+2026-12-26,US,Saint Charles,Missouri,38.7839,-90.4812,4.96,0,0.11000000000000001,0.0,0.0,False,False
+2026-12-26,US,Saint Louis,Missouri,38.6517,-90.2053,22.24,0,0.49,0.0,0.0,False,False
+2026-12-26,US,Saint Paul,Minnesota,44.9444,-93.0933,11.61,0,0.26,0.0,0.0,False,False
+2026-12-26,US,Salem,Oregon,44.9429,-123.0351,4.59,0,0.09,0.0,0.5669291338582677,True,True
+2026-12-26,US,Salt Lake City,Utah,40.7608,-111.891,7.49,0,0.16,0.0,0.05905511811023622,False,False
+2026-12-26,US,San Antonio,Texas,29.4241,-98.4936,33.9,0,0.75,0.0,0.0,False,False
+2026-12-26,US,San Diego,California,32.7157,-117.1647,54.78,0,1.21,0.0,0.0,False,False
+2026-12-26,US,San Francisco,California,37.7749,-122.4194,110.56,3,2.44,0.0,0.9566929133858267,True,True
+2026-12-26,US,San Jose,California,37.3394,-121.895,43.42,0,0.96,0.0,1.0275590551181102,True,True
+2026-12-26,US,Sandy,Utah,40.5916,-111.8841,2.61,0,0.06,0.0,0.027559055118110232,False,False
+2026-12-26,US,Santa Fe,New Mexico,35.687,-105.9378,4.45,0,0.09,0.0,0.0,False,False
+2026-12-26,US,Savannah,Georgia,32.0835,-81.0998,14.13,0,0.31,0.0,0.0,False,False
+2026-12-26,US,Scarborough,Maine,43.5781,-70.3217,2.65,0,0.06,0.0,0.0,False,False
+2026-12-26,US,Scottsdale,Arizona,33.5092,-111.899,16.6,0,0.36,0.0,0.0,False,False
+2026-12-26,US,Seattle,Washington,47.6062,-122.3321,68.3,0,1.51,0.0,0.22834645669291337,True,True
+2026-12-26,US,Sheridan,Wyoming,44.7972,-106.9562,1.83,0,0.04,0.0,0.043307086614173235,False,False
+2026-12-26,US,Shreveport,Louisiana,32.5251,-93.7502,12.870000000000001,0,0.28,0.0,0.0748031496062992,False,False
+2026-12-26,US,Silver Spring,Maryland,38.9907,-77.0261,9.77,0,0.21000000000000002,0.0,0.0,False,False
+2026-12-26,US,Sioux Falls,South Dakota,43.55,-96.7003,2.66,0,0.06,0.0,0.0,False,False
+2026-12-26,US,Sitka,Alaska,57.0532,-135.3309,0.7000000000000001,0,0.02,0.0,0.0905511811023622,False,False
+2026-12-26,US,Somerville,Massachusetts,42.3876,-71.0995,8.06,0,0.18,0.0,0.0,False,False
+2026-12-26,US,South Burlington,Vermont,44.467,-73.171,2.1,0,0.05,0.0,0.011811023622047244,False,False
+2026-12-26,US,South Jordan,Utah,40.5622,-111.9297,4.03,0,0.09,0.0,0.027559055118110232,False,False
+2026-12-26,US,Southaven,Mississippi,34.989,-90.0126,1.85,0,0.04,0.0,0.0,False,False
+2026-12-26,US,Spokane,Washington,47.6569,-117.425,4.24,0,0.09,0.0,0.03543307086614173,False,False
+2026-12-26,US,Springfield,Missouri,37.2153,-93.2982,5.03,0,0.11000000000000001,0.0,0.003937007874015748,False,False
+2026-12-26,US,Stamford,Connecticut,41.0534,-73.5387,7.18,0,0.16,0.0,0.0,False,False
+2026-12-26,US,Staten Island,New York,40.5623,-74.1399,21.99,0,0.48,0.0,0.0,False,False
+2026-12-26,US,Stowe,Vermont,44.4653,-72.6846,1.46,0,0.03,0.0,0.031496062992125984,False,False
+2026-12-26,US,Tacoma,Washington,47.2529,-122.4443,9.89,0,0.22000000000000003,0.0,0.1456692913385827,False,False
+2026-12-26,US,Tampa,Florida,27.9475,-82.4584,30.85,0,0.68,0.0,0.0,False,False
+2026-12-26,US,Tijeras,New Mexico,35.0809,-106.3881,1.25,0,0.03,0.0,0.0,False,False
+2026-12-26,US,Tucson,Arizona,32.2217,-110.9265,17.88,0,0.39,0.0,0.0,False,False
+2026-12-26,US,Tulsa,Oklahoma,36.154,-95.9928,19.9,0,0.43000000000000005,0.0,0.0,False,False
+2026-12-26,US,Vancouver,Washington,45.6387,-122.6615,12.01,0,0.26,0.0,0.43700787401574803,True,True
+2026-12-26,US,Virginia Beach,Virginia,36.8529,-75.978,21.22,0,0.47,0.0,0.0,False,False
+2026-12-26,US,Warwick,Rhode Island,41.7001,-71.4162,2.0500000000000003,0,0.04,0.0,0.0,False,False
+2026-12-26,US,Washington,District of Columbia,38.8951,-77.0364,78.03,2,1.7200000000000002,0.0,0.0,False,False
+2026-12-26,US,Wasilla,Alaska,61.5809,-149.4415,0.46,0,0.01,0.0,0.03543307086614173,False,False
+2026-12-26,US,Waukesha,Wisconsin,43.0117,-88.2315,2.97,0,0.06,0.0,0.0,False,False
+2026-12-26,US,West Chester,Pennsylvania,39.961,-75.608,7.76,0,0.16999999999999998,0.0,0.0,False,False
+2026-12-26,US,West Des Moines,Iowa,41.5772,-93.7113,2.39,0,0.05,0.0,0.0,False,False
+2026-12-26,US,West Fargo,North Dakota,46.875,-96.9004,1.72,0,0.04,0.0,0.0,False,False
+2026-12-26,US,West Lafayette,Indiana,40.4259,-86.9081,4.0600000000000005,0,0.09,0.0,0.0,False,False
+2026-12-26,US,Westfield,New Jersey,40.659,-74.3474,8.2,0,0.18,0.0,0.0,False,False
+2026-12-26,US,Wheeling,West Virginia,40.064,-80.7209,2.5500000000000003,0,0.06,0.0,0.0,False,False
+2026-12-26,US,Whitefish Bay,Wisconsin,43.1133,-87.9001,2.99,0,0.06,0.0,0.0,False,False
+2026-12-26,US,Wichita,Kansas,37.6922,-97.3375,10.27,0,0.22000000000000003,0.0,0.023622047244094488,False,False
+2026-12-26,US,Wilmette,Illinois,42.0722,-87.7228,7.3100000000000005,0,0.15000000000000002,0.0,0.015748031496062992,False,False
+2026-12-26,US,Wilmington,Delaware,39.746,-75.5466,12.3,0,0.27,0.0,0.0,False,False
+2026-12-26,US,Wilmington,North Carolina,34.2356,-77.946,13.91,0,0.31,0.0,0.0,False,False
+2026-12-27,UK,Aberdare,Wales,51.7144,-3.4492,0.93,0,0.0,0.0,0.047244094488188976,False,False
+2026-12-27,UK,Aberdeen,Scotland,57.1437,-2.0981,0.98,0,0.0,0.0,0.003937007874015748,False,False
+2026-12-27,UK,Aboyne,Scotland,57.0755,-2.7802,0.38,0,0.0,0.0,0.011811023622047244,False,False
+2026-12-27,UK,Balerno,Scotland,55.8844,-3.3398,0.46,0,0.0,0.0,0.051181102362204724,False,False
+2026-12-27,UK,Banchory,Scotland,57.0517,-2.4882,0.6,0,0.0,0.0,0.003937007874015748,False,False
+2026-12-27,UK,Barrhead,Scotland,55.7992,-4.3928,0.5,0,0.0,0.0,0.25984251968503935,True,True
+2026-12-27,UK,Belfast,Northern Ireland,54.5968,-5.9254,0.48,0,0.0,0.0,0.023622047244094488,False,False
+2026-12-27,UK,Birmingham,England,52.4814,-1.8998,2.03,0,0.0,0.0,0.0,False,False
+2026-12-27,UK,Brighton,England,50.8284,-0.1395,1.65,0,0.0,0.0,0.0,False,False
+2026-12-27,UK,Bristol,England,51.4552,-2.5966,7.06,0,0.0,0.0,0.015748031496062992,False,False
+2026-12-27,UK,Cardiff,Wales,51.48,-3.18,1.33,0,0.0,0.0,0.05905511811023622,False,False
+2026-12-27,UK,Clarbeston Road,Wales,51.8514,-4.8806,0.45,0,0.0,0.0,0.03543307086614173,False,False
+2026-12-27,UK,Craigavon,Northern Ireland,54.4471,-6.387,0.44,0,0.0,0.0,0.023622047244094488,False,False
+2026-12-27,UK,Cwmbran,Wales,51.6545,-3.0228,0.44,0,0.0,0.0,0.0,False,False
+2026-12-27,UK,Dromara,Northern Ireland,54.3667,-6.0167,0.41,0,0.0,0.0,0.027559055118110232,False,False
+2026-12-27,UK,Dunfermline,Scotland,56.0716,-3.4589,0.99,0,0.0,0.0,0.03937007874015748,False,False
+2026-12-27,UK,Edinburgh,Scotland,55.9521,-3.1965,1.96,0,0.0,0.0,0.011811023622047244,False,False
+2026-12-27,UK,Glasgow,Scotland,55.8652,-4.2576,2.49,0,0.0,0.0,0.13385826771653542,False,False
+2026-12-27,UK,Hove,England,50.8309,-0.1672,2.03,0,0.0,0.0,0.0,False,False
+2026-12-27,UK,Llanidloes,Wales,52.4498,-3.54,0.42,0,0.0,0.0,0.17716535433070865,False,False
+2026-12-27,UK,London,England,51.5085,-0.1257,52.35,1,0.0,0.0,0.0,False,False
+2026-12-27,UK,Manchester,England,53.481,-2.2374,1.94,0,0.0,0.0,0.2125984251968504,True,True
+2026-12-27,UK,Merthyr Tydfil,Wales,51.7479,-3.3778,0.49,0,0.0,0.0,0.047244094488188976,False,False
+2026-12-27,UK,Newry,Northern Ireland,54.1784,-6.3374,0.92,0,0.0,0.0,0.03543307086614173,False,False
+2026-12-27,UK,Port Talbot,Wales,51.5924,-3.7802,0.51,0,0.0,0.0,0.05905511811023622,False,False
+2026-12-27,UK,Sheffield,England,53.383,-1.4659,3.04,0,0.0,0.0,0.0748031496062992,False,False
+2026-12-27,UK,Swansea,Wales,51.6214,-3.9436,0.42,0,0.0,0.0,0.043307086614173235,False,False
+2026-12-27,UK,Swindon,England,51.558,-1.7812,3.7,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Aberdeen,South Dakota,45.4647,-98.4865,0.09,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Albuquerque,New Mexico,35.0845,-106.6511,3.37,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Alexandria,Virginia,38.8048,-77.0469,9.22,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Alpharetta,Georgia,34.0754,-84.2941,2.86,0,0.0,0.0,0.3661417322834646,True,True
+2026-12-27,US,Ames,Iowa,42.0347,-93.6199,0.51,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Anchorage,Alaska,61.2181,-149.9003,0.83,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Ann Arbor,Michigan,42.2776,-83.7409,2.9899999999999998,0,0.0,0.0,0.027559055118110232,False,False
+2026-12-27,US,Annapolis,Maryland,38.9786,-76.4918,2.1,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Appleton,Wisconsin,44.2619,-88.4154,0.66,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Arlington,Virginia,38.881,-77.1043,6.6,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Astoria,New York,40.772,-73.9301,2.95,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Atlanta,Georgia,33.749,-84.388,13.07,0,0.0,0.0,0.3976377952755905,True,True
+2026-12-27,US,Aurora,Colorado,39.7294,-104.8319,1.46,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Austin,Texas,30.2672,-97.7431,16.82,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Baltimore,Maryland,39.2904,-76.6122,4.03,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Bangor,Maine,44.7988,-68.7726,0.32,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Barrington,Rhode Island,41.7407,-71.3087,0.86,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Baton Rouge,Louisiana,30.4433,-91.1875,4.5200000000000005,0,0.0,0.0,0.24015748031496062,True,True
+2026-12-27,US,Beaverton,Oregon,45.4871,-122.8037,1.32,0,0.0,0.0,0.1456692913385827,False,False
+2026-12-27,US,Bellevue,Nebraska,41.1367,-95.8908,0.26,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Bellevue,Washington,47.6104,-122.2007,2.94,0,0.0,0.0,0.19685039370078738,False,False
+2026-12-27,US,Bentonville,Arkansas,36.3728,-94.2088,1.5,0,0.0,0.0,0.01968503937007874,False,False
+2026-12-27,US,Berkley,Massachusetts,41.8459,-71.0828,1.12,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Bethesda,Maryland,38.9807,-77.1003,4.21,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Billings,Montana,45.7833,-108.5007,0.6900000000000001,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Birmingham,Alabama,33.5207,-86.8025,4.04,0,0.0,0.0,0.1456692913385827,False,False
+2026-12-27,US,Bismarck,North Dakota,46.8083,-100.7837,0.29,0,0.0,0.0,0.003937007874015748,False,False
+2026-12-27,US,Bloomfield Hills,Michigan,42.5836,-83.2455,1.98,0,0.0,0.0,0.06299212598425197,False,False
+2026-12-27,US,Bloomington,Indiana,39.1653,-86.5264,1.6,0,0.0,0.0,0.1496062992125984,False,False
+2026-12-27,US,Boca Raton,Florida,26.3587,-80.0831,6.52,0,0.0,0.0,0.15748031496062992,False,False
+2026-12-27,US,Boise,Idaho,43.6135,-116.2034,1.82,0,0.0,0.0,0.06299212598425197,False,False
+2026-12-27,US,Boston,Massachusetts,42.3584,-71.0598,10.79,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Bowling Green,Kentucky,36.9903,-86.4436,0.75,0,0.0,0.0,0.19685039370078738,False,False
+2026-12-27,US,Bozeman,Montana,45.6796,-111.0386,0.53,0,0.0,0.0,0.051181102362204724,False,False
+2026-12-27,US,Broken Arrow,Oklahoma,36.0526,-95.7908,0.9500000000000001,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Bronx,New York,40.8499,-73.8664,4.93,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Brooklyn,New York,40.6501,-73.9496,42.5,3,0.0,0.0,0.0,False,False
+2026-12-27,US,Burlington,Vermont,44.4759,-73.2121,0.39,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Cambridge,Massachusetts,42.3751,-71.1056,3.8600000000000003,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Carmel,Indiana,39.9784,-86.118,2.95,0,0.0,0.0,0.16535433070866143,False,False
+2026-12-27,US,Carson City,Nevada,39.1638,-119.7674,0.24,0,0.0,0.0,0.3464566929133859,True,True
+2026-12-27,US,Casper,Wyoming,42.8666,-106.3131,0.13,0,0.0,0.0,0.007874015748031496,False,False
+2026-12-27,US,Cedar Rapids,Iowa,42.0083,-91.6441,1.0899999999999999,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Chapel Hill,North Carolina,35.9132,-79.0558,2.5300000000000002,0,0.0,0.0,0.2913385826771654,True,True
+2026-12-27,US,Charleston,South Carolina,32.7763,-79.9328,3.4699999999999998,0,0.0,0.0,0.6062992125984252,True,True
+2026-12-27,US,Charleston,West Virginia,38.3498,-81.6326,0.46,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Charlotte,North Carolina,35.2271,-80.8431,11.47,0,0.0,0.0,0.5433070866141733,True,True
+2026-12-27,US,Chattanooga,Tennessee,35.0456,-85.3097,1.99,0,0.0,0.0,0.23228346456692914,True,True
+2026-12-27,US,Chesterfield,Missouri,38.6631,-90.5771,1.67,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Cheyenne,Wyoming,41.14,-104.8202,0.55,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Chicago,Illinois,41.85,-87.65,31.939999999999998,3,0.0,0.0,0.1496062992125984,False,False
+2026-12-27,US,Cincinnati,Ohio,39.1271,-84.5144,8.07,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Cleveland,Ohio,41.4995,-81.6954,1.62,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Cody,Wyoming,44.5263,-109.0565,0.16,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Coeur D'Alene,Idaho,47.6777,-116.7805,0.12,0,0.0,0.0,0.2047244094488189,True,True
+2026-12-27,US,Colorado Springs,Colorado,38.8339,-104.8214,3.16,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Columbia,South Carolina,34.0007,-81.0348,2.5,0,0.0,0.0,0.7716535433070867,True,True
+2026-12-27,US,Columbus,Ohio,39.9612,-82.9988,6.74,0,0.0,0.0,0.007874015748031496,False,False
+2026-12-27,US,Cordova,Alaska,60.5432,-145.7587,0.32,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Cranston,Rhode Island,41.7798,-71.4373,0.45,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Dallas,Texas,32.7831,-96.8067,16.31,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Dayton,Ohio,39.759,-84.1916,2.57,0,0.0,0.0,0.003937007874015748,False,False
+2026-12-27,US,Decatur,Georgia,33.7748,-84.2963,2.17,0,0.0,0.0,0.38188976377952755,True,True
+2026-12-27,US,Denver,Colorado,39.7392,-104.9847,6.1,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Des Moines,Iowa,41.6005,-93.6091,0.74,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Dickinson,North Dakota,46.8792,-102.7896,0.29,0,0.0,0.0,0.007874015748031496,False,False
+2026-12-27,US,Downers Grove,Illinois,41.8089,-88.0112,1.5899999999999999,0,0.0,0.0,0.1496062992125984,False,False
+2026-12-27,US,Doylestown,Pennsylvania,40.3101,-75.1299,1.77,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Dublin,Ohio,40.0992,-83.1141,1.78,0,0.0,0.0,0.007874015748031496,False,False
+2026-12-27,US,Durham,North Carolina,35.994,-78.8986,2.42,0,0.0,0.0,0.22047244094488186,True,True
+2026-12-27,US,Eagle,Idaho,43.6954,-116.354,0.51,0,0.0,0.0,0.06692913385826771,False,False
+2026-12-27,US,Eagle Mountain,Utah,40.3144,-111.9849,0.15,0,0.0,0.0,0.023622047244094488,False,False
+2026-12-27,US,East Greenwich,Rhode Island,41.6604,-71.4559,0.4,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Eden Prairie,Minnesota,44.8547,-93.4708,0.9,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Edmond,Oklahoma,35.6528,-97.4781,4.13,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Eliot,Maine,43.1531,-70.8001,0.25,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Elkhorn,Nebraska,41.345,-96.256,0.65,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Essex Junction,Vermont,44.4906,-73.111,0.26,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Eugene,Oregon,44.0521,-123.0868,1.3800000000000001,0,0.0,0.0,0.2874015748031496,True,True
+2026-12-27,US,Evanston,Illinois,42.0411,-87.6901,1.9100000000000001,0,0.0,0.0,0.015748031496062992,False,False
+2026-12-27,US,Ewa Beach,Hawaii,21.3156,-158.0072,1.8,0,0.0,0.0,0.003937007874015748,False,False
+2026-12-27,US,Exeter,New Hampshire,42.9815,-70.9478,0.4,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Fairbanks,Alaska,64.8378,-147.7164,0.25,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Fairfax,Virginia,38.8462,-77.3064,3.17,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Fairfield,Connecticut,41.1412,-73.2637,1.68,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Fairhope,Alabama,30.523,-87.9033,1.06,0,0.0,0.0,0.5393700787401574,True,True
+2026-12-27,US,Falmouth,Maine,43.7295,-70.242,0.45,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Fargo,North Dakota,46.8772,-96.7898,0.72,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Fayetteville,Arkansas,36.0626,-94.1574,1.04,0,0.0,0.0,0.03543307086614173,False,False
+2026-12-27,US,Fort Collins,Colorado,40.5853,-105.0844,1.52,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Fort Wayne,Indiana,41.1306,-85.1289,2.21,0,0.0,0.0,0.35826771653543305,True,True
+2026-12-27,US,Fort Worth,Texas,32.7254,-97.3208,6.79,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Franklin,Tennessee,35.9251,-86.8689,3.27,0,0.0,0.0,0.452755905511811,True,True
+2026-12-27,US,Gilbert,Arizona,33.3528,-111.789,1.46,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Grand Forks,North Dakota,47.9253,-97.0328,0.09,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Grand Rapids,Michigan,42.9634,-85.6681,3.3,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Great Falls,Montana,47.5002,-111.3008,0.32,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Greenville,South Carolina,34.8526,-82.394,3.88,0,0.0,0.0,0.41732283464566927,True,True
+2026-12-27,US,Greenwich,Connecticut,41.0265,-73.6285,4.5600000000000005,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Gulfport,Mississippi,30.3674,-89.0928,0.72,0,0.0,0.0,0.2755905511811024,True,True
+2026-12-27,US,Hampton,New Hampshire,42.9376,-70.8389,0.65,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Hattiesburg,Mississippi,31.3271,-89.2903,0.39,0,0.0,0.0,0.3267716535433071,True,True
+2026-12-27,US,Henderson,Nevada,36.0397,-114.9819,2.42,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Hoboken,New Jersey,40.744,-74.0324,3.3,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Honolulu,Hawaii,21.3069,-157.8583,9.09,0,0.0,0.0,0.03937007874015748,False,False
+2026-12-27,US,Houston,Texas,29.7633,-95.3633,30.11,0,0.0,0.0,0.007874015748031496,False,False
+2026-12-27,US,Huntington,West Virginia,38.4192,-82.4452,0.55,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Huntsville,Alabama,34.7304,-86.5859,3.21,0,0.0,0.0,0.2559055118110236,True,True
+2026-12-27,US,Hurricane,West Virginia,38.4326,-82.0201,0.29,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Hyde Park,Vermont,44.5939,-72.6165,0.22,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Indianapolis,Indiana,39.7684,-86.158,5.26,0,0.0,0.0,0.12992125984251968,False,False
+2026-12-27,US,Iowa City,Iowa,41.6611,-91.5302,0.8,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Jackson,Mississippi,32.2988,-90.1848,0.43,0,0.0,0.0,0.3700787401574803,True,True
+2026-12-27,US,Jersey City,New Jersey,40.7282,-74.0776,6.359999999999999,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Jonesboro,Arkansas,35.8423,-90.7043,1.04,0,0.0,0.0,0.3543307086614173,True,True
+2026-12-27,US,Kailua,Hawaii,21.4024,-157.7405,1.25,0,0.0,0.0,0.16141732283464566,False,False
+2026-12-27,US,Kalispell,Montana,48.1958,-114.3129,0.39,0,0.0,0.0,0.015748031496062992,False,False
+2026-12-27,US,Kaneohe,Hawaii,21.3999,-157.799,1.15,0,0.0,0.0,0.16141732283464566,False,False
+2026-12-27,US,Kansas City,Missouri,39.0997,-94.5786,3.2,0,0.0,0.0,0.0748031496062992,False,False
+2026-12-27,US,Knoxville,Tennessee,35.9606,-83.9207,4.48,0,0.0,0.0,0.2125984251968504,True,True
+2026-12-27,US,Kuna,Idaho,43.4918,-116.4201,0.8200000000000001,0,0.0,0.0,0.1889763779527559,False,False
+2026-12-27,US,Lafayette,Louisiana,30.2241,-92.0198,2.65,0,0.0,0.0,0.07874015748031496,False,False
+2026-12-27,US,Lake Oswego,Oregon,45.4207,-122.6706,1.9500000000000002,0,0.0,0.0,0.21653543307086615,True,True
+2026-12-27,US,Lancaster,Pennsylvania,40.0379,-76.3055,1.96,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Las Cruces,New Mexico,32.3123,-106.7783,0.76,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Las Vegas,Nevada,36.175,-115.1372,6.53,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Lawrence,Kansas,38.9717,-95.2352,0.76,0,0.0,0.0,0.07874015748031496,False,False
+2026-12-27,US,Leawood,Kansas,38.9667,-94.6169,0.6900000000000001,0,0.0,0.0,0.06692913385826771,False,False
+2026-12-27,US,Lennox,South Dakota,43.3541,-96.892,0.21,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Lewes,Delaware,38.7746,-75.1393,1.0,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Lexington,Kentucky,37.9887,-84.4777,3.92,0,0.0,0.0,0.043307086614173235,False,False
+2026-12-27,US,Lincoln,Nebraska,40.8,-96.667,1.1400000000000001,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Little Rock,Arkansas,34.7465,-92.2896,2.8,0,0.0,0.0,0.5669291338582677,True,True
+2026-12-27,US,Littleton,Colorado,39.6133,-105.0166,1.78,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Los Alamos,New Mexico,35.8881,-106.307,0.36,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Los Angeles,California,34.0522,-118.2437,26.29,1,0.0,0.0,0.0,False,False
+2026-12-27,US,Louisville,Kentucky,38.2542,-85.7594,5.71,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Macomb,Michigan,42.7009,-82.9591,1.02,0,0.0,0.0,0.07874015748031496,False,False
+2026-12-27,US,Madison,Alabama,34.6993,-86.7483,1.27,0,0.0,0.0,0.23622047244094488,True,True
+2026-12-27,US,Madison,Mississippi,32.4618,-90.1154,0.8099999999999999,0,0.0,0.0,0.2913385826771654,True,True
+2026-12-27,US,Madison,South Dakota,44.0061,-97.114,0.15,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Madison,Wisconsin,43.073,-89.4012,2.23,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Manchester,New Hampshire,42.9956,-71.4548,0.9,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Marietta,Georgia,33.9526,-84.5499,6.1,0,0.0,0.0,0.34251968503937,True,True
+2026-12-27,US,Memphis,Tennessee,35.1495,-90.049,3.48,0,0.0,0.0,0.23228346456692914,True,True
+2026-12-27,US,Meridian,Idaho,43.6121,-116.3915,1.06,0,0.0,0.0,0.10236220472440945,False,False
+2026-12-27,US,Mesa,Arizona,33.4223,-111.8226,1.52,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Metairie,Louisiana,29.9841,-90.1528,1.62,0,0.0,0.0,0.11023622047244093,False,False
+2026-12-27,US,Miami,Florida,25.7743,-80.1937,29.4,0,0.0,0.0,0.06299212598425197,False,False
+2026-12-27,US,Middlesboro,Kentucky,36.6084,-83.7166,0.25,0,0.0,0.0,0.2047244094488189,True,True
+2026-12-27,US,Middletown,Delaware,39.4496,-75.7163,0.52,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Mililani,Hawaii,21.4504,-158.015,0.97,0,0.0,0.0,0.027559055118110232,False,False
+2026-12-27,US,Milwaukee,Wisconsin,43.0389,-87.9065,2.81,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Minneapolis,Minnesota,44.98,-93.2638,5.66,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Minnetonka,Minnesota,44.9133,-93.5033,0.73,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Missoula,Montana,46.8722,-113.994,0.3,0,0.0,0.0,0.16535433070866143,False,False
+2026-12-27,US,Mobile,Alabama,30.6944,-88.043,1.77,0,0.0,0.0,0.26771653543307083,True,True
+2026-12-27,US,Morgantown,West Virginia,39.6295,-79.9559,1.1099999999999999,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Morristown,New Jersey,40.7968,-74.4815,2.19,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Mount Pleasant,South Carolina,32.7941,-79.8626,2.2800000000000002,0,0.0,0.0,0.7086614173228346,True,True
+2026-12-27,US,Myrtle Beach,South Carolina,33.6891,-78.8867,2.6799999999999997,0,0.0,0.0,0.8937007874015748,True,True
+2026-12-27,US,Naperville,Illinois,41.7859,-88.1473,3.29,0,0.0,0.0,0.1062992125984252,False,False
+2026-12-27,US,Naples,Florida,26.1423,-81.796,8.28,0,0.0,0.0,0.10236220472440945,False,False
+2026-12-27,US,Nashua,New Hampshire,42.7654,-71.4676,0.92,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Nashville,Tennessee,36.1659,-86.7844,7.710000000000001,0,0.0,0.0,0.5196850393700787,True,True
+2026-12-27,US,New Canaan,Connecticut,41.1468,-73.4948,1.81,0,0.0,0.0,0.0,False,False
+2026-12-27,US,New Castle,Delaware,39.6595,-75.5636,1.06,0,0.0,0.0,0.0,False,False
+2026-12-27,US,New Orleans,Louisiana,29.9546,-90.0751,3.51,0,0.0,0.0,0.11023622047244093,False,False
+2026-12-27,US,New York,New York,40.7143,-74.006,84.74,9,0.0,0.0,0.0,False,False
+2026-12-27,US,Newark,Delaware,39.6837,-75.7497,1.17,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Norman,Oklahoma,35.2226,-97.4395,1.25,0,0.0,0.0,0.0,False,False
+2026-12-27,US,North Las Vegas,Nevada,36.1989,-115.1175,0.23,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Norwalk,Connecticut,41.1176,-73.4079,1.48,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Oakland,California,37.8044,-122.2708,7.25,0,0.0,0.0,0.011811023622047244,False,False
+2026-12-27,US,Oklahoma City,Oklahoma,35.4676,-97.5164,2.5,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Olathe,Kansas,38.8814,-94.8191,1.27,0,0.0,0.0,0.07086614173228346,False,False
+2026-12-27,US,Omaha,Nebraska,41.2563,-95.9404,2.5300000000000002,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Orlando,Florida,28.5383,-81.3792,10.59,0,0.0,0.0,0.043307086614173235,False,False
+2026-12-27,US,Overland Park,Kansas,38.9822,-94.6708,2.37,0,0.0,0.0,0.07086614173228346,False,False
+2026-12-27,US,Paducah,Kentucky,37.0834,-88.6,0.9,0,0.0,0.0,1.110236220472441,True,True
+2026-12-27,US,Papillion,Nebraska,41.1544,-96.0422,0.4,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Park City,Utah,40.6461,-111.498,0.8,0,0.0,0.0,0.11417322834645668,False,False
+2026-12-27,US,Philadelphia,Pennsylvania,39.9524,-75.1636,11.870000000000001,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Phoenix,Arizona,33.4484,-112.074,5.0,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Pittsburgh,Pennsylvania,40.4406,-79.9959,7.37,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Plymouth,Michigan,42.3714,-83.4702,1.17,0,0.0,0.0,0.015748031496062992,False,False
+2026-12-27,US,Plymouth,Minnesota,45.0105,-93.4555,1.32,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Portland,Maine,43.6574,-70.2589,0.97,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Portland,Oregon,45.5234,-122.6762,11.11,0,0.0,0.0,0.16141732283464566,False,False
+2026-12-27,US,Portsmouth,New Hampshire,43.077,-70.7577,0.56,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Princeton,New Jersey,40.3487,-74.659,1.66,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Providence,Rhode Island,41.824,-71.4128,1.62,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Raleigh,North Carolina,35.7721,-78.6386,7.3,0,0.0,0.0,0.19685039370078738,False,False
+2026-12-27,US,Rapid City,South Dakota,44.0805,-103.231,0.36,0,0.0,0.0,0.007874015748031496,False,False
+2026-12-27,US,Reading,Massachusetts,42.5256,-71.0953,10.309999999999999,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Reno,Nevada,39.5296,-119.8138,2.16,0,0.0,0.0,0.19291338582677167,False,False
+2026-12-27,US,Richmond,Virginia,37.5538,-77.4603,5.1,0,0.0,0.0,0.007874015748031496,False,False
+2026-12-27,US,Rock Springs,Wyoming,41.5875,-109.2029,0.36,0,0.0,0.0,0.007874015748031496,False,False
+2026-12-27,US,Rockville,Maryland,39.084,-77.1528,2.23,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Rogers,Arkansas,36.332,-94.1185,1.1099999999999999,0,0.0,0.0,0.055118110236220465,False,False
+2026-12-27,US,Saint Charles,Missouri,38.7839,-90.4812,1.21,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Saint Louis,Missouri,38.6517,-90.2053,5.45,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Saint Paul,Minnesota,44.9444,-93.0933,2.83,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Salem,Oregon,44.9429,-123.0351,1.1400000000000001,0,0.0,0.0,0.15354330708661418,False,False
+2026-12-27,US,Salt Lake City,Utah,40.7608,-111.891,1.83,0,0.0,0.0,0.055118110236220465,False,False
+2026-12-27,US,San Antonio,Texas,29.4241,-98.4936,8.33,0,0.0,0.0,0.0,False,False
+2026-12-27,US,San Diego,California,32.7157,-117.1647,13.41,0,0.0,0.0,0.0,False,False
+2026-12-27,US,San Francisco,California,37.7749,-122.4194,27.08,1,0.0,0.0,0.003937007874015748,False,False
+2026-12-27,US,San Jose,California,37.3394,-121.895,10.64,0,0.0,0.0,0.1496062992125984,False,False
+2026-12-27,US,Sandy,Utah,40.5916,-111.8841,0.65,0,0.0,0.0,0.03543307086614173,False,False
+2026-12-27,US,Santa Fe,New Mexico,35.687,-105.9378,1.1,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Savannah,Georgia,32.0835,-81.0998,3.4699999999999998,0,0.0,0.0,0.38188976377952755,True,True
+2026-12-27,US,Scarborough,Maine,43.5781,-70.3217,0.65,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Scottsdale,Arizona,33.5092,-111.899,4.07,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Seattle,Washington,47.6062,-122.3321,16.74,0,0.0,0.0,0.1811023622047244,False,False
+2026-12-27,US,Sheridan,Wyoming,44.7972,-106.9562,0.45,0,0.0,0.0,0.05905511811023622,False,False
+2026-12-27,US,Shreveport,Louisiana,32.5251,-93.7502,3.15,0,0.0,0.0,0.047244094488188976,False,False
+2026-12-27,US,Silver Spring,Maryland,38.9907,-77.0261,2.39,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Sioux Falls,South Dakota,43.55,-96.7003,0.66,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Sitka,Alaska,57.0532,-135.3309,0.16,0,0.0,0.0,0.08661417322834647,False,False
+2026-12-27,US,Somerville,Massachusetts,42.3876,-71.0995,1.9700000000000002,0,0.0,0.0,0.0,False,False
+2026-12-27,US,South Burlington,Vermont,44.467,-73.171,0.51,0,0.0,0.0,0.0,False,False
+2026-12-27,US,South Jordan,Utah,40.5622,-111.9297,0.97,0,0.0,0.0,0.03543307086614173,False,False
+2026-12-27,US,Southaven,Mississippi,34.989,-90.0126,0.47,0,0.0,0.0,0.19685039370078738,False,False
+2026-12-27,US,Spokane,Washington,47.6569,-117.425,1.06,0,0.0,0.0,0.047244094488188976,False,False
+2026-12-27,US,Springfield,Missouri,37.2153,-93.2982,1.24,0,0.0,0.0,0.08661417322834647,False,False
+2026-12-27,US,Stamford,Connecticut,41.0534,-73.5387,1.77,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Staten Island,New York,40.5623,-74.1399,5.38,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Stowe,Vermont,44.4653,-72.6846,0.36,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Tacoma,Washington,47.2529,-122.4443,2.4299999999999997,0,0.0,0.0,0.25196850393700787,True,True
+2026-12-27,US,Tampa,Florida,27.9475,-82.4584,7.54,0,0.0,0.0,0.023622047244094488,False,False
+2026-12-27,US,Tijeras,New Mexico,35.0809,-106.3881,0.29,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Tucson,Arizona,32.2217,-110.9265,4.38,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Tulsa,Oklahoma,36.154,-95.9928,4.9,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Vancouver,Washington,45.6387,-122.6615,2.94,0,0.0,0.0,0.1811023622047244,False,False
+2026-12-27,US,Virginia Beach,Virginia,36.8529,-75.978,5.21,0,0.0,0.0,0.003937007874015748,False,False
+2026-12-27,US,Warwick,Rhode Island,41.7001,-71.4162,0.51,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Washington,District of Columbia,38.8951,-77.0364,19.13,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Wasilla,Alaska,61.5809,-149.4415,0.11,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Waukesha,Wisconsin,43.0117,-88.2315,0.72,0,0.0,0.0,0.0,False,False
+2026-12-27,US,West Chester,Pennsylvania,39.961,-75.608,1.9,0,0.0,0.0,0.0,False,False
+2026-12-27,US,West Des Moines,Iowa,41.5772,-93.7113,0.6,0,0.0,0.0,0.0,False,False
+2026-12-27,US,West Fargo,North Dakota,46.875,-96.9004,0.42,0,0.0,0.0,0.0,False,False
+2026-12-27,US,West Lafayette,Indiana,40.4259,-86.9081,0.99,0,0.0,0.0,0.05905511811023622,False,False
+2026-12-27,US,Westfield,New Jersey,40.659,-74.3474,2.02,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Wheeling,West Virginia,40.064,-80.7209,0.62,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Whitefish Bay,Wisconsin,43.1133,-87.9001,0.72,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Wichita,Kansas,37.6922,-97.3375,2.52,0,0.0,0.0,0.01968503937007874,False,False
+2026-12-27,US,Wilmette,Illinois,42.0722,-87.7228,1.79,0,0.0,0.0,0.015748031496062992,False,False
+2026-12-27,US,Wilmington,Delaware,39.746,-75.5466,3.01,0,0.0,0.0,0.0,False,False
+2026-12-27,US,Wilmington,North Carolina,34.2356,-77.946,3.42,0,0.0,0.0,0.16929133858267714,False,False

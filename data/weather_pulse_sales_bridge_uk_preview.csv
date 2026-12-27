@@ -1,3 +1,3 @@
 Date,Shipping_City,Shipping_State,Shipping_Country,Platform,Source_Name,SKU,Quantity_Sold,Order_Revenue,Marketing_Action,Rain_Amount,Yesterday_Rain,Max_UV_Index,Logic_Summary
-2026-12-20,blocked,,UK,shopify,web,1K000-200-00012,1,38.31,,0.0,0.0,0.0,
 2026-12-21,blocked,,UK,shopify,web,WM-12005-801-O/S,1,60.01,,0.0,0.0,0.0,
+2026-12-27,blocked,,UK,shopify,web,14M00-790-00012,1,89.4,Scale Umbrellas (Residual Demand),0.169,1.004,0.2,Region UK: Open-Meteo forecast + archive (NWS not used) | Next-24h precip (Open-Meteo 24h model) 0.169 in (umbrella threshold 0.20 in; heavy 0.50 in) | Previous-24h rain (Open-Meteo archive) 0.976 in (residual threshold 0.50 in) | Daily max UV (Open-Meteo) 0.0 (threshold 8) | Triggered by: previous-day rain ≥ 0.50 in
