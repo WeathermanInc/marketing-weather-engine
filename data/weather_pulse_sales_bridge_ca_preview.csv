@@ -1,7 +1,4 @@
 Date,Shipping_City,Shipping_State,Shipping_Country,Platform,Source_Name,SKU,Quantity_Sold,Order_Revenue,Marketing_Action,Rain_Amount,Yesterday_Rain,Max_UV_Index,Logic_Summary
-2026-12-22,blocked,,CA,amazon,,1K00-310-00019,1,31.18,,0.0,0.0,0.0,
-2026-12-22,blocked,,CA,amazon,,1K000-135-00018-FBA,1,24.09,,0.0,0.0,0.0,
-2026-12-22,blocked,,CA,amazon,,FBA3-12005-001-221-51,2,140.08,,0.0,0.0,0.0,
 2026-12-23,blocked,,CA,amazon,,10001-135-00018-FBA,1,54.37,,0.0,0.0,0.0,
 2026-12-23,blocked,,CA,amazon,,FBA-10001-001-00001,1,66.27,,0.0,0.0,0.0,
 2026-12-23,blocked,,CA,amazon,,FBA-14M00-001-00001,1,86.44,,0.0,0.0,0.0,
